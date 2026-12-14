@@ -33,7 +33,19 @@
       const d = km(est[nomes[i]], est[nomes[j]]);
       if (d < 0.45) { const w = andar(d) + 2; add(nomes[i], nomes[j], w, null); add(nomes[j], nomes[i], w, null); }
     }
-    G = { est, adj, linhas };
+    const tipos = {};
+    for (const l of linhas) for (const s of l.stations) { (tipos[s] = tipos[s] || { tipos: new Set(), linhas: [] }); tipos[s].tipos.add(l.tipo); tipos[s].linhas.push(l); }
+    G = { est, adj, linhas, tipos };
+  }
+  // estação mais próxima de um tipo ("Metrô" ou "Trem")
+  function maisPerto(p, tipo) {
+    let best = null;
+    for (const [n, c] of Object.entries(G.est)) {
+      const t = G.tipos[n]; if (!t || !t.tipos.has(tipo)) continue;
+      const d = km(p, c);
+      if (!best || d < best.d) best = { n, d, linhas: t.linhas.filter(l => l.tipo === tipo) };
+    }
+    return best;
   }
 
   function perto(p) {
@@ -94,5 +106,5 @@
     };
   }
 
-  window.Transporte = { montar, planejar, km, andar };
+  window.Transporte = { montar, planejar, km, andar, maisPerto };
 })();

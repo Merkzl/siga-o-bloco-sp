@@ -120,6 +120,34 @@ def ritmo(nome):
             return r
     return "samba"
 
+# ---------- porte (estimado: a lista da Prefeitura não informa público) ----------
+GRANDE_LUGAR = ["av. ipiranga", "av. são luís", "av. sao luis", "av. são luis", "av. são joão", "r. da consolação",
+                "augusta, 1300", "henrique schaumann, 567", "frederico hermann", "lgo. do arouche", "largo do arouche",
+                "pça. da república", "pça.da república", "caetano álvares", "r. treze de maio", "r. 13 de maio",
+                "pateo do collegio", "pateo do colegio", "largo do paissandu"]
+GRANDE_NOME = ["ritaleena", "jegue eletrico", "bastardo", "esfarrapado", "domingo ela nao vai", "minhoqueens", "ilu oba",
+               "explode coracao", "siga bem caminhoneira", "charanga do franca", "bloco 77", "baixo augusta", "acadêmicos do baixo augusta",
+               "kaya na gandaia", "cecilias e buarques", "filhos de gil", "unidos do swing", "pagu", "saia de chita",
+               "vai quem que", "sargento pimenta", "mulheres de chico", "bloco do fico", "amigos da vila mariana",
+               "banda redonda", "banda do trem eletrico", "cordao do sanatorio", "xaranga da pompeia", "salete campari",
+               "eletro afro muricoca", "bixa pare", "afro pioneiros", "samby", "toca raul", "carimbolando", "orquestra voadora"]
+
+def porte(nome, trajeto, cats, hi, hf):
+    t, tr = " " + norm(nome) + " ", norm(trajeto)
+    if "megabloco" in cats:
+        return "mega"
+    if any(w in t for w in GRANDE_NOME) or any(norm(w) in tr for w in GRANDE_LUGAR):
+        return "grande"
+    curto = ("ida e volta" in tr or "vai e volta" in tr or re.search(r"\d+\s*(ao|a)\s*\d+", tr) and tr.count(",") <= 1
+             or tr.count(",") == 0 or "infantil" in cats)
+    try:
+        h = (int(hf[:2]) * 60 + int(hf[3:])) - (int(hi[:2]) * 60 + int(hi[3:]))
+    except Exception:
+        h = 240
+    if curto or h <= 120:
+        return "pequeno"
+    return "medio"
+
 def hhmm(s):
     s = s.strip()
     return s if re.match(r"^\d\d:\d\d$", s) else ""
@@ -149,12 +177,15 @@ def main(path):
             hc=hc, hi=hi, hf=hf, lat=round(g["lat"], 6), lng=round(g["lng"], 6), ap=1 if g.get("approx") else 0,
             c=fixes.get("categorias", {}).get(bid) or categorias(nome, r["Trajeto"]),
             r=fixes.get("ritmos", {}).get(bid) or ritmo(nome)))
+        b = out[-1]
+        b["pt"] = fixes.get("portes", {}).get(bid) or porte(nome, r["Trajeto"], b["c"], hi, hf)
     out.sort(key=lambda b: (b["d"], b["hc"], b["n"]))
     json.dump(out, open(os.path.join(D, "blocos.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     from collections import Counter
     print("blocos:", len(out), "de", len(rows))
     print("categorias:", Counter(c for b in out for c in b["c"]))
     print("ritmos:", Counter(b["r"] for b in out))
+    print("portes:", Counter(b["pt"] for b in out))
     print("aproximados:", sum(b["ap"] for b in out))
 
     est = json.load(open(os.path.join(D, "geo-estacoes.json")))

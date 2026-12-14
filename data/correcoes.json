@@ -1,5 +1,5 @@
 {
-  "_sobre": "Correções aplicadas ao gerar data/blocos.json. 'trajeto': troca de texto no trajeto (erros que já vêm da lista da Prefeitura). 'nomes', 'categorias' e 'ritmos': por ID 2027 do bloco. Categorias: tradicional, megabloco, tematico, lgbt, infantil, afro, mulheres, comunidade. Ritmos: samba, axe, pagode, pop, eletronico, funk, rock, forro, frevo, reggae, sertanejo, latino, fanfarra.",
+  "_sobre": "Correções aplicadas ao gerar data/blocos.json. 'trajeto': troca de texto no trajeto (erros que já vêm da lista da Prefeitura). 'nomes', 'categorias' e 'ritmos': por ID 2027 do bloco. Categorias: tradicional, megabloco, tematico, lgbt, infantil, afro, mulheres, comunidade. Ritmos: samba, axe, pagode, pop, eletronico, funk, rock, forro, frevo, reggae, sertanejo, latino, fanfarra. 'portes': pequeno, medio, grande ou mega.",
   "trajeto": {
     "Emflio": "Emílio",
     "Emilío": "Emílio",
@@ -91,5 +91,8 @@
     "_exemplo_ID": "pop",
     "72": "pop",
     "76": "pop"
+  },
+  "portes": {
+    "_exemplo_ID": "grande"
   }
 }

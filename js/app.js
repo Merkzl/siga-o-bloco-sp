@@ -22,6 +22,14 @@ const RITMOS = {
   samba: "Samba e marchinhas", axe: "Axé", pagode: "Pagode", pop: "Pop", eletronico: "Eletrônica", funk: "Funk e trap",
   rock: "Rock", forro: "Forró", frevo: "Frevo e maracatu", reggae: "Reggae", sertanejo: "Sertanejo", latino: "Latino", fanfarra: "Fanfarra"
 };
+const HORAS = { manha: ["Manhã", "até 12h"], tarde: ["Tarde", "12h às 18h"], noite: ["Noite", "a partir das 18h"] };
+const PORTES = { pequeno: "Pequeno", medio: "Médio", grande: "Grande", mega: "Megabloco" };
+const ACESSO_KM = 0.65; // ~12 min a pé
+const ICON = {
+  metro: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#0455A1"/><path d="M6 17V7h2.2L12 12l3.8-5H18v10h-2.3v-6.2L12 15.6l-3.7-4.8V17z" fill="#fff"/></svg>`,
+  cptm: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#CA016B"/><path d="M8 5h8a2 2 0 0 1 2 2v7a2.5 2.5 0 0 1-2.5 2.5l1.5 2.5h-1.8l-1.4-2.5h-3.6L8.8 19H7l1.5-2.5A2.5 2.5 0 0 1 6 14V7a2 2 0 0 1 2-2zm0 2v4h8V7zm1 6.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zm6 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z" fill="#fff"/></svg>`
+};
+const horaDe = b => { const m = mins(b.hc); return m == null ? "tarde" : m < 720 ? "manha" : m < 1080 ? "tarde" : "noite"; };
 const PERIODOS = { pre: ["Pré-Carnaval", "#0A9FBF"], carnaval: ["Carnaval", "#E3266A"], pos: ["Pós-Carnaval", "#FFB70A"] };
 const WD = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const pd = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
@@ -34,7 +42,8 @@ const kmTxt = d => d < 1 ? Math.round(d * 1000 / 10) * 10 + " m" : d.toFixed(1).
 
 // ---------- estado ----------
 let B = [], byId = {};
-let st = { q: "", day: "", ritmo: "", ba: "", z: new Set(), c: new Set(), per: "", sort: "hora" };
+const novoSt = sort => ({ q: "", day: "", ritmo: "", ba: "", z: new Set(), c: new Set(), h: new Set(), pt: new Set(), tp: new Set(), per: "", sort });
+let st = novoSt("hora");
 let route = store.get("bab-roteiro", []);
 let stay = store.get("bab-stay", 120);
 let mode = store.get("bab-modo", "pe");
@@ -133,17 +142,14 @@ function popupHtml(b) {
 
 // ---------- filtros ----------
 function fillFilters() {
-  const days = [...new Set(B.map(b => b.d))].sort();
-  $("#fday").innerHTML = `<option value="">Todos os dias</option>` + days.map(d => `<option value="${d}">${fd(d)} · ${B.filter(b => b.d === d).length} blocos</option>`).join("");
   $("#fritmo").innerHTML = `<option value="">Todos os ritmos</option>` + Object.entries(RITMOS).map(([k, v]) => `<option value="${k}">${v} (${B.filter(b => b.r === k).length})</option>`).join("");
   $("#fz").innerHTML = ZORD.map(z => `<button type="button" class="chip" aria-pressed="false" data-z="${z}">${ZONAS[z]}</button>`).join("");
   $("#fc").innerHTML = Object.entries(CATS).map(([k, [n, c]]) => `<button type="button" class="chip" aria-pressed="false" data-c="${k}"><i style="background:${c}"></i>${n}</button>`).join("");
-  const tot = B.length;
-  $("#total").textContent = tot;
-  $("#periods").innerHTML = Object.entries(PERIODOS).map(([k, [n, c]]) => {
-    const l = B.filter(b => b.p === k), ds = [...new Set(l.map(b => b.d))].sort();
-    return `<button type="button" class="per" data-per="${k}" aria-pressed="false"><span>${n}<small>${ds.length ? fd(ds[0]).slice(4) + " a " + fd(ds[ds.length - 1]).slice(4) : ""}</small></span><i style="width:${l.length / tot * 100}%;background:${c}"></i><b>${l.length}</b></button>`;
-  }).join("");
+  $("#total").textContent = B.length;
+  $("#fh").innerHTML = Object.entries(HORAS).map(([k, [n, d]]) => `<button type="button" class="chip" aria-pressed="false" data-h="${k}">${n} <small>${d}</small></button>`).join("");
+  $("#fp").innerHTML = Object.entries(PORTES).map(([k, n]) => `<button type="button" class="chip" aria-pressed="false" data-pt="${k}"><span class="porte p-${k}" aria-hidden="true"></span>${n}</button>`).join("");
+  $("#ft").innerHTML = `<button type="button" class="chip" aria-pressed="false" data-tp="metro">${ICON.metro}Perto do metrô</button><button type="button" class="chip" aria-pressed="false" data-tp="cptm">${ICON.cptm}Perto da CPTM</button>`;
+  $("#legend-acc").innerHTML = `${ICON.metro} estação de metrô e ${ICON.cptm} estação de trem da CPTM a até ~12 min a pé da concentração. Porte é estimado.`;
   fillBairros();
 }
 function fillBairros() {
@@ -152,11 +158,29 @@ function fillBairros() {
   if (!list.includes(st.ba)) st.ba = "";
   $("#fbairro").innerHTML = `<option value="">Todos os bairros</option>` + list.map(b => `<option${b === st.ba ? " selected" : ""}>${esc(b)}</option>`).join("");
 }
-function filt() {
+function filt(semDia) {
   const q = norm(st.q.trim());
-  return B.filter(b => (!st.z.size || st.z.has(b.z)) && (!st.c.size || b.c.some(c => st.c.has(c))) && (!st.day || b.d === st.day)
-    && (!st.ritmo || b.r === st.ritmo) && (!st.ba || b.ba === st.ba) && (!st.per || b.p === st.per)
+  return B.filter(b => (!st.z.size || st.z.has(b.z)) && (!st.c.size || b.c.some(c => st.c.has(c)))
+    && (semDia || ((!st.day || b.d === st.day) && (!st.per || b.p === st.per)))
+    && (!st.ritmo || b.r === st.ritmo) && (!st.ba || b.ba === st.ba)
+    && (!st.h.size || st.h.has(b._h)) && (!st.pt.size || st.pt.has(b.pt))
+    && (!st.tp.size || [...st.tp].every(t => t === "metro" ? b._m : b._t))
     && (!q || b._s.includes(q)));
+}
+// ---------- cards de dia ----------
+function renderDays() {
+  const base = filt(true);
+  const dias = [...new Set(B.map(b => b.d))].sort();
+  const cnt = d => base.filter(b => b.d === d).length;
+  let h = `<button type="button" class="dcard all" data-dday="" aria-pressed="${!st.day && !st.per}"><span class="dw">Todos</span><span class="dn">${base.length}</span><span class="dc">blocos</span></button>`;
+  for (const [k, [n, cor]] of Object.entries(PERIODOS)) {
+    const ds = dias.filter(d => B.find(b => b.d === d && b.p === k));
+    if (!ds.length) continue;
+    h += `<div class="dgroup" style="--pc:${cor}"><button type="button" class="dper" data-dper="${k}" aria-pressed="${st.per === k}">${n}</button><div class="dcards">` +
+      ds.map(d => { const x = pd(d), c = cnt(d); return `<button type="button" class="dcard" data-dday="${d}" aria-pressed="${st.day === d}"${c ? "" : " disabled"}><span class="dw">${WD[x.getDay()]}</span><span class="dn">${String(x.getDate()).padStart(2, "0")}</span><span class="dm">${["jan", "fev", "mar"][x.getMonth()] || ""}</span><span class="dc">${c} ${c === 1 ? "bloco" : "blocos"}</span></button>`; }).join("") + `</div></div>`;
+  }
+  const strip = $("#daystrip"), sl = strip.scrollLeft;
+  strip.innerHTML = h; strip.scrollLeft = sl;
 }
 function activeChips() {
   const a = [];
@@ -167,13 +191,18 @@ function activeChips() {
   if (st.ba) a.push(["ba", st.ba]);
   st.z.forEach(z => a.push(["z:" + z, ZONAS[z]]));
   st.c.forEach(c => a.push(["c:" + c, CATS[c][0]]));
+  st.h.forEach(x => a.push(["h:" + x, HORAS[x][0]]));
+  st.pt.forEach(x => a.push(["pt:" + x, "Porte " + PORTES[x].toLowerCase()]));
+  st.tp.forEach(x => a.push(["tp:" + x, x === "metro" ? "Perto do metrô" : "Perto da CPTM"]));
+  const nx = st.z.size + st.c.size + st.h.size + st.pt.size + st.tp.size;
+  $("#more").textContent = nx ? `Mais filtros (${nx})` : "Mais filtros";
   $("#active").innerHTML = a.map(([k, t]) => `<button type="button" data-rm="${esc(k)}" aria-label="Remover filtro ${esc(t)}">${esc(t)} ×</button>`).join("") + (a.length ? `<button type="button" class="clear" data-rm="*">Limpar tudo</button>` : "");
 }
 function syncControls() {
-  $("#q").value = st.q; $("#fday").value = st.day; $("#fritmo").value = st.ritmo; $("#sort").value = st.sort;
+  $("#q").value = st.q; $("#fritmo").value = st.ritmo; $("#sort").value = st.sort;
+  for (const g of ["h", "pt", "tp"]) document.querySelectorAll(`[data-${g}]`).forEach(e => e.setAttribute("aria-pressed", st[g].has(e.dataset[g])));
   document.querySelectorAll("[data-z]").forEach(e => e.setAttribute("aria-pressed", st.z.has(e.dataset.z)));
   document.querySelectorAll("[data-c]").forEach(e => e.setAttribute("aria-pressed", st.c.has(e.dataset.c)));
-  document.querySelectorAll("[data-per]").forEach(e => e.setAttribute("aria-pressed", st.per === e.dataset.per));
   fillBairros();
 }
 
@@ -192,14 +221,22 @@ function card(b) {
     <h3><button type="button" data-open="${b.id}">${esc(b.n)}</button></h3>
     <div class="when">${fd(b.d)} · ${hh(b.hc)} a ${hh(b.hf)}</div>
     <div class="meta">${esc(b.l)} · ${esc(b.ba)}${dist}${b.ap ? ` <span class="approx">· local aproximado</span>` : ""}</div>
+    <div class="facts"><span class="pfact"><span class="porte p-${b.pt}" aria-hidden="true"></span>${b.pt === "mega" ? "Megabloco" : "Porte " + PORTES[b.pt].toLowerCase()}</span>${acesso(b)}</div>
     <div class="card-foot">${starsTxt(b.id)}<button type="button" class="add" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Roteiro"}</button></div>
   </article>`;
+}
+function acesso(b, longo) {
+  const x = [];
+  if (b._m) x.push(`<span class="acc" title="Estação ${esc(b._m.n)} do metrô a ${dur(Transporte.andar(b._m.d))} a pé">${ICON.metro}${longo ? `Metrô ${esc(b._m.n)} · ${dur(Transporte.andar(b._m.d))} a pé` : esc(b._m.n)}</span>`);
+  if (b._t) x.push(`<span class="acc" title="Estação ${esc(b._t.n)} da CPTM a ${dur(Transporte.andar(b._t.d))} a pé">${ICON.cptm}${longo ? `CPTM ${esc(b._t.n)} · ${dur(Transporte.andar(b._t.d))} a pé` : esc(b._t.n)}</span>`);
+  return x.join("");
 }
 const LIMITE_ABERTO = 40;
 function renderList() {
   cur = filt().sort(sorter());
   $("#count").textContent = cur.length === B.length ? `${cur.length} blocos` : `${cur.length} de ${B.length} blocos`;
   activeChips();
+  renderDays();
   drawMarkers(cur);
   const filtrado = st.q || st.day || st.ritmo || st.ba || st.per || st.z.size || st.c.size;
   if (filtrado && cur.length && innerWidth > 900) map.fitBounds(cur.map(b => [b.lat, b.lng]), { maxZoom: 15, padding: [30, 30] });
@@ -255,6 +292,8 @@ function openBloco(id) {
     <div class="times"><div><small>Concentração</small><b>${hh(b.hc)}</b></div><div><small>Desfile</small><b>${hh(b.hi)}</b></div><div><small>Término</small><b>${hh(b.hf)}</b></div></div>
     <dl class="kv"><dt>Concentração</dt><dd>${esc(b.l)}${b.ap ? ` <span class="approx">(local aproximado)</span>` : ""}</dd>
       <dt>Bairro</dt><dd>${esc(b.ba)}</dd><dt>Região</dt><dd>${ZONAS[b.z]} · Subprefeitura ${esc(b.sp)}</dd>
+      <dt>Porte</dt><dd>${b.pt === "mega" ? "Megabloco" : PORTES[b.pt]} <span class="approx">(estimado)</span></dd>
+      ${b._m || b._t ? `<dt>Transporte</dt><dd class="facts">${acesso(b, true)}</dd>` : ""}
       <dt>Trajeto</dt><dd>${esc(b.t)}</dd></dl>
     <div class="rate"><span><b>Sua nota</b></span><div class="stars" role="radiogroup" aria-label="Sua nota para ${esc(b.n)}">${[1, 2, 3, 4, 5].map(i => `<button type="button" role="radio" aria-checked="${mine === i}" aria-label="${i} ${i === 1 ? "estrela" : "estrelas"}" data-star="${i}" class="${i <= mine ? "on" : ""}">★</button>`).join("")}</div>
       <span class="avg" id="m-avg">${s && s.n ? `Média ${s.m.toFixed(1).replace(".", ",")} de ${s.n} ${s.n === 1 ? "avaliação" : "avaliações"}` : "Ainda sem avaliações"}</span></div>
@@ -293,20 +332,37 @@ document.addEventListener("click", e => {
 });
 $("#filters").addEventListener("click", e => {
   const z = e.target.closest("[data-z]"), c = e.target.closest("[data-c]"), r = e.target.closest("[data-rm]");
-  if (z) { st.z.has(z.dataset.z) ? st.z.delete(z.dataset.z) : st.z.add(z.dataset.z); }
+  const g = ["h", "pt", "tp"].map(k => [k, e.target.closest(`[data-${k}]`)]).find(x => x[1]);
+  if (g) { const [k, el] = g, v = el.dataset[k]; st[k].has(v) ? st[k].delete(v) : st[k].add(v); }
+  else if (z) { st.z.has(z.dataset.z) ? st.z.delete(z.dataset.z) : st.z.add(z.dataset.z); }
   else if (c) { st.c.has(c.dataset.c) ? st.c.delete(c.dataset.c) : st.c.add(c.dataset.c); }
   else if (r) {
     const k = r.dataset.rm;
-    if (k === "*") st = { q: "", day: "", ritmo: "", ba: "", z: new Set(), c: new Set(), per: "", sort: st.sort };
-    else if (k.startsWith("z:")) st.z.delete(k.slice(2)); else if (k.startsWith("c:")) st.c.delete(k.slice(2)); else st[k] = "";
+    if (k === "*") st = novoSt(st.sort);
+    else if (k.includes(":")) { const [g, v] = k.split(":"); st[g].delete(v); } else st[k] = "";
   } else if (e.target.id === "more") {
     const x = $("#fx"); x.hidden = !x.hidden; e.target.setAttribute("aria-expanded", !x.hidden); return;
   } else return;
   syncControls(); renderList();
 });
-$("#periods").addEventListener("click", e => { const p = e.target.closest("[data-per]"); if (!p) return; st.per = st.per === p.dataset.per ? "" : p.dataset.per; st.day = ""; syncControls(); renderList(); });
+$("#daystrip").addEventListener("click", e => {
+  const d = e.target.closest("[data-dday]"), p = e.target.closest("[data-dper]");
+  if (d) { st.day = st.day === d.dataset.dday ? "" : d.dataset.dday; st.per = ""; }
+  else if (p) { st.per = st.per === p.dataset.dper ? "" : p.dataset.dper; st.day = ""; }
+  else return;
+  syncControls(); renderList();
+  if (innerWidth <= 900) $("#filters").scrollIntoView({ behavior: "smooth", block: "start" });
+});
+const passo = () => Math.max(240, $("#daystrip").clientWidth * 0.8);
+$("#d-prev").addEventListener("click", () => $("#daystrip").scrollBy({ left: -passo(), behavior: "smooth" }));
+$("#d-next").addEventListener("click", () => $("#daystrip").scrollBy({ left: passo(), behavior: "smooth" }));
+$("#daystrip").addEventListener("keydown", e => {
+  if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+  const bs = [...$("#daystrip").querySelectorAll(".dcard:not([disabled])")], i = bs.indexOf(document.activeElement);
+  if (i < 0) return; e.preventDefault();
+  const n = bs[Math.min(bs.length - 1, Math.max(0, i + (e.key === "ArrowRight" ? 1 : -1)))]; n.focus(); n.scrollIntoView({ block: "nearest", inline: "nearest" });
+});
 let qt; $("#q").addEventListener("input", e => { clearTimeout(qt); qt = setTimeout(() => { st.q = e.target.value; renderList(); }, 180); });
-$("#fday").addEventListener("change", e => { st.day = e.target.value; renderList(); });
 $("#fritmo").addEventListener("change", e => { st.ritmo = e.target.value; renderList(); });
 $("#fbairro").addEventListener("change", e => { st.ba = e.target.value; renderList(); });
 $("#sort").addEventListener("change", e => {
@@ -677,7 +733,7 @@ addEventListener("hashchange", () => { show(); if (!location.hash.startsWith("#b
 
 // ---------- início ----------
 async function start() {
-  if (innerWidth <= 720) { $("#fx").hidden = true; $("#more").setAttribute("aria-expanded", "false"); } else $("#more").setAttribute("aria-expanded", "true");
+  $("#fx").hidden = true; $("#more").setAttribute("aria-expanded", "false");
   initMap();
   $("#rating-mode").textContent = Notas.remoto
     ? "As notas são compartilhadas: todo mundo vê a mesma média."
@@ -686,6 +742,12 @@ async function start() {
   B = blocos.map(b => ({ ...b, _k: b.d + (b.hc || "99") + b.n, _s: norm(b.n + " " + b.l + " " + b.ba + " " + b.t + " " + b.sp) }));
   byId = Object.fromEntries(B.map(b => [b.id, b]));
   Transporte.montar(transp);
+  for (const b of B) {
+    b._h = horaDe(b);
+    const m = Transporte.maisPerto([b.lat, b.lng], "Metrô"), t = Transporte.maisPerto([b.lat, b.lng], "Trem");
+    b._m = !b.ap && m && m.d <= ACESSO_KM ? m : null;
+    b._t = !b.ap && t && t.d <= ACESSO_KM ? t : null;
+  }
   // roteiro compartilhado por link
   const sp = new URLSearchParams(location.search).get("roteiro");
   if (sp) {

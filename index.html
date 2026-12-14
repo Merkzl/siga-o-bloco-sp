@@ -53,7 +53,16 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
         <h1><span id="total">780</span> blocos.<br>Um roteiro só seu.</h1>
         <p>A lista oficial do Carnaval de rua de São Paulo 2027, separada por zona, bairro, categoria e ritmo. Escolha seus blocos e veja como ir de um para o outro a pé ou de metrô e trem.</p>
       </div>
-      <div class="periods" id="periods"></div>
+    </div>
+    <div class="wrap days-in">
+      <div class="days-head">
+        <h2>Escolha o dia</h2>
+        <div class="days-nav">
+          <button type="button" class="arrow" id="d-prev" aria-label="Dias anteriores">‹</button>
+          <button type="button" class="arrow" id="d-next" aria-label="Próximos dias">›</button>
+        </div>
+      </div>
+      <div class="daystrip" id="daystrip" role="group" aria-label="Dias de desfile"></div>
     </div>
     <div class="confetti" aria-hidden="true"></div>
   </div>
@@ -65,7 +74,6 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
           <input id="q" type="search" placeholder="Buscar bloco, rua ou bairro" autocomplete="off">
         </label>
-        <select id="fday" aria-label="Dia"></select>
         <select id="fritmo" aria-label="Ritmo"></select>
         <select id="fbairro" aria-label="Bairro"></select>
         <select id="sort" aria-label="Ordenar">
@@ -73,11 +81,15 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
           <option value="nota">Mais bem avaliados</option>
           <option value="perto">Mais perto de mim</option>
         </select>
-        <button type="button" class="ghost" id="more" aria-expanded="false">Zonas e categorias</button>
+        <button type="button" class="ghost" id="more" aria-expanded="false">Mais filtros</button>
       </div>
-      <div class="fx" id="fx">
+      <div class="fx" id="fx" hidden>
         <div class="frow"><span class="flabel">Zona</span><div class="chips" id="fz"></div></div>
         <div class="frow"><span class="flabel">Categoria</span><div class="chips" id="fc"></div></div>
+        <div class="frow"><span class="flabel">Horário</span><div class="chips" id="fh"></div></div>
+        <div class="frow"><span class="flabel">Porte</span><div class="chips" id="fp"></div></div>
+        <div class="frow"><span class="flabel">Transporte</span><div class="chips" id="ft"></div></div>
+        <p class="legend-acc" id="legend-acc"></p>
       </div>
       <div class="active" id="active"></div>
     </div>
@@ -137,6 +149,10 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
     <h2>De onde vêm os blocos</h2>
     <p>Da lista de blocos inscritos para o Carnaval de Rua 2027 divulgada pela Prefeitura de São Paulo, com data, trajeto e horários de concentração, início e término. A lista ainda é preliminar e pode mudar: confira o canal oficial do bloco antes de sair de casa.</p>
     <p>O ponto no mapa é o começo do trajeto, localizado pelo OpenStreetMap. Quando a rua não foi encontrada, o ponto fica no centro do bairro e o bloco aparece marcado como “local aproximado”. As categorias e os ritmos foram atribuídos pelo nome do bloco e podem ter erros. Achou algum? Avise pelo link no fim da página.</p>
+
+    <h2>Porte e acesso por metrô e trem</h2>
+    <p>A lista da Prefeitura não informa o público de cada bloco. O <b>porte</b> é uma estimativa feita pelo tipo e tamanho do trajeto, pela duração do desfile e pelos blocos conhecidos por reunir muita gente. Megablocos são os dos grandes circuitos, como o Ibirapuera e a Faria Lima.</p>
+    <p>Os ícones de <b>metrô</b> e <b>CPTM</b> aparecem quando há uma estação a até uns 12 minutos a pé do ponto de concentração.</p>
 
     <h2>Como o roteiro calcula o caminho</h2>
     <ul>
