@@ -1,6 +1,6 @@
 # Siga o Bloco SP
 
-Guia aberto dos blocos do Carnaval de rua de São Paulo. O folião filtra os blocos por zona, bairro, categoria, ritmo e dia, vê tudo num mapa, avalia os blocos com até 5 estrelas e monta o próprio roteiro, com o caminho a pé ou de metrô e trem entre um bloco e outro.
+Guia aberto dos blocos do Carnaval de rua de São Paulo. Instagram: [@sigaobloco.sp](https://instagram.com/sigaobloco.sp). O folião filtra os blocos por zona, bairro, categoria, ritmo e dia, vê tudo num mapa, avalia os blocos com até 5 estrelas e monta o próprio roteiro, com o caminho a pé ou de metrô e trem entre um bloco e outro.
 
 Site estático: HTML, CSS e JavaScript puros, sem etapa de build. Funciona no GitHub Pages.
 
