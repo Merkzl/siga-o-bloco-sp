@@ -1,0 +1,6253 @@
+{
+"64": {
+"lat": -23.5721524,
+"lng": -46.7281051,
+"bairro": "Caxingui",
+"via": "Rua Boturoca",
+"rua": "Rua Boturóca",
+"num": ""
+},
+"74": {
+"lat": -23.5755279,
+"lng": -46.7298751,
+"bairro": "Caxingui",
+"via": "Praça Elis Regina",
+"rua": "Praça Elis Regina",
+"num": ""
+},
+"173": {
+"lat": -23.5696729,
+"lng": -46.7103169,
+"bairro": "Caxingui",
+"via": "Rua Estevão Lopes",
+"rua": "Rua Estêvão Lopes",
+"num": ""
+},
+"202": {
+"lat": -23.5696729,
+"lng": -46.7103169,
+"bairro": "Caxingui",
+"via": "Rua Estevão Lopes",
+"rua": "Rua Estêvão Lopes",
+"num": ""
+},
+"261": {
+"lat": -23.5721944,
+"lng": -46.7177598,
+"bairro": "Caxingui",
+"via": "Rua Padre Justino",
+"rua": "Rua Padre Justino",
+"num": ""
+},
+"264": {
+"lat": -23.5912466,
+"lng": -46.7196519,
+"bairro": "Cidade Jardim",
+"via": "Rua Regente León Kaniefsky",
+"rua": "Rua Regente Leon Kaniefsky",
+"num": ""
+},
+"318": {
+"lat": -23.5858733,
+"lng": -46.7343761,
+"bairro": "Caxingui",
+"via": "Rua Plinio Salgado",
+"rua": "Rua Plínio Salgado",
+"num": ""
+},
+"344": {
+"lat": -23.5719124,
+"lng": -46.7066403,
+"bairro": "Caxingui",
+"via": "Avenida Vital Brasil",
+"rua": "Avenida Vital Brasil",
+"num": ""
+},
+"361": {
+"lat": -23.5755279,
+"lng": -46.7298751,
+"bairro": "Caxingui",
+"via": "Praça Elis Regina",
+"rua": "Praça Elis Regina",
+"num": ""
+},
+"374": {
+"lat": -23.5721944,
+"lng": -46.7177598,
+"bairro": "Caxingui",
+"via": "Rua Padre Justino",
+"rua": "Rua Padre Justino",
+"num": ""
+},
+"419": {
+"lat": -23.5755279,
+"lng": -46.7298751,
+"bairro": "Caxingui",
+"via": "Praça Elis Regina",
+"rua": "Praça Elis Regina",
+"num": ""
+},
+"446": {
+"lat": -23.5696729,
+"lng": -46.7103169,
+"bairro": "Caxingui",
+"via": "Rua Estevão Lopes",
+"rua": "Rua Estêvão Lopes",
+"num": ""
+},
+"487": {
+"lat": -23.6078601,
+"lng": -46.724481,
+"bairro": "Morumbi",
+"via": "Rua João Avelino Pinho Mellão 860",
+"rua": "Rua João Avelino Pinho Mellão",
+"num": ""
+},
+"519": {
+"lat": -23.5858733,
+"lng": -46.7343761,
+"bairro": "Caxingui",
+"via": "Rua Plinio Salgado",
+"rua": "Rua Plínio Salgado",
+"num": ""
+},
+"523": {
+"lat": -23.5737644,
+"lng": -46.7194966,
+"bairro": "Caxingui",
+"via": "Rua Santanesia",
+"rua": "Rua Santanésia",
+"num": ""
+},
+"543": {
+"lat": -23.5755279,
+"lng": -46.7298751,
+"bairro": "Caxingui",
+"via": "Praça Elis Regina",
+"rua": "Praça Elis Regina",
+"num": ""
+},
+"562": {
+"lat": -23.5789097,
+"lng": -46.7508718,
+"bairro": "Parque dos Príncipes",
+"via": "Rua Imperatriz Dona Amélia",
+"rua": "Rua Imperatriz Dona Amélia",
+"num": ""
+},
+"581": {
+"lat": -23.584764,
+"lng": -46.7634093,
+"bairro": "Parque dos Príncipes",
+"via": "Praça Zaphira Vieira Leite",
+"rua": "Praça Zaphira Vieira Leite",
+"num": ""
+},
+"583": {
+"lat": -23.5795971,
+"lng": -46.7295238,
+"bairro": "Caxingui",
+"via": "Rua José Alvares Maciel",
+"rua": "Rua José Álvares Maciel",
+"num": ""
+},
+"591": {
+"lat": -23.5698696,
+"lng": -46.7254051,
+"bairro": "Caxingui",
+"via": "Praça Deputado Leão Sampaio",
+"rua": "Praça Deputado Leão Sampaio",
+"num": ""
+},
+"597": {
+"lat": -23.5696729,
+"lng": -46.7103169,
+"bairro": "Caxingui",
+"via": "Rua Estevão Lopes",
+"rua": "Rua Estêvão Lopes",
+"num": ""
+},
+"688": {
+"lat": -23.5696729,
+"lng": -46.7103169,
+"bairro": "Caxingui",
+"via": "Rua Estevão Lopes",
+"rua": "Rua Estêvão Lopes",
+"num": ""
+},
+"726": {
+"lat": -23.5724748,
+"lng": -46.7592743,
+"bairro": "Rio Pequeno",
+"via": "Rua Pedro Correia Soares",
+"rua": "Rua Pedro Correia Soares",
+"num": "227"
+},
+"732": {
+"lat": -23.598357,
+"lng": -46.7883034,
+"bairro": "Jardim Arpoador",
+"via": "Rua Oscar Pedroso Horta",
+"rua": "Rua Oscar Pedroso Horta",
+"num": ""
+},
+"744": {
+"lat": -23.5883003,
+"lng": -46.7355139,
+"bairro": "Caxingui",
+"via": "Avenida Junta Mizumoto",
+"rua": "Rua Junta Mizumoto",
+"num": ""
+},
+"798": {
+"lat": -23.5828961,
+"lng": -46.7919059,
+"bairro": "Jardim Boa Vista",
+"via": "Rua Rose Lacombe",
+"rua": "Rua Rose Lacombe",
+"num": "270"
+},
+"42": {
+"lat": -23.6147824,
+"lng": -46.7250855,
+"bairro": "Paraisópolis",
+"via": "Rua Rudolf Lotze",
+"rua": "Rua Rudolf Lotze",
+"num": "55"
+},
+"281": {
+"lat": -23.6400761,
+"lng": -46.7494453,
+"bairro": "Campo Limpo",
+"via": "Praça Luiza Pera dos Santos",
+"rua": "Praça Luiza Pêra dos Santos",
+"num": ""
+},
+"469": {
+"lat": -23.6619152,
+"lng": -46.7704699,
+"bairro": "Capão Redondo",
+"via": "Avenida Professor Doutor Telêmaco Hippolyto de Macedo Van Langendonck",
+"rua": "Avenida Professor Doutor Telemaco Hippolyto de Macedo Van Langendonck",
+"num": "146"
+},
+"687": {
+"lat": -23.6383976,
+"lng": -46.7706575,
+"bairro": "Campo Limpo",
+"via": "Rua Adão Vieira Branco",
+"rua": "Rua Adão Vieira Branco",
+"num": ""
+},
+"300": {
+"lat": -23.7647883,
+"lng": -46.7122945,
+"bairro": "Cidade Dutra",
+"via": "Rua Menina Dengosa",
+"rua": "Rua Menina Dengosa",
+"num": ""
+},
+"353": {
+"lat": -23.7091944,
+"lng": -46.6989501,
+"bairro": "Cidade Dutra",
+"via": "Praça Escolar",
+"rua": "Praça Escolar",
+"num": ""
+},
+"522": {
+"lat": -23.6835845,
+"lng": -46.7121043,
+"bairro": "Socorro",
+"via": "Rua Doutor Rui Rodrigues Doria",
+"rua": "Rua Doutor Rui Rodrigues Doria",
+"num": ""
+},
+"572": {
+"lat": -23.7165155,
+"lng": -46.6898784,
+"bairro": "Cidade Dutra",
+"via": "Rua Francisco de Caldas",
+"rua": "Rua Francisco de Caldas",
+"num": ""
+},
+"652": {
+"lat": -23.7226551,
+"lng": -46.700055,
+"bairro": "Cidade Dutra",
+"via": "Rua Cassiano dos Santos",
+"rua": "Rua Cassiano dos Santos",
+"num": ""
+},
+"685": {
+"lat": -23.6809807,
+"lng": -46.7072193,
+"bairro": "Socorro",
+"via": "Avenida Ipanema",
+"rua": "Avenida Ipanema",
+"num": ""
+},
+"803": {
+"lat": -23.692473,
+"lng": -46.7114431,
+"bairro": "Socorro",
+"via": "Avenida Francisco de Carvalho",
+"rua": "Avenida Francisco de Carvalho",
+"num": ""
+},
+"804": {
+"lat": -23.7298707,
+"lng": -46.6972272,
+"bairro": "Cidade Dutra",
+"via": "Avenida do Arvoreiro",
+"rua": "Avenida do Arvoreiro",
+"num": ""
+},
+"809": {
+"lat": -23.6825674,
+"lng": -46.7062411,
+"bairro": "Socorro",
+"via": "Praça Vitório Veneto",
+"rua": "",
+"num": ""
+},
+"819": {
+"lat": -23.7298707,
+"lng": -46.6972272,
+"bairro": "Cidade Dutra",
+"via": "Avenida do Arvoreiro",
+"rua": "Avenida do Arvoreiro",
+"num": ""
+},
+"71": {
+"lat": -23.4974596,
+"lng": -46.6834238,
+"bairro": "VIla Prado",
+"via": "Avenida Antônio Munhoz Bonilha",
+"rua": "Avenida Antônio Munhoz Bonilha",
+"num": ""
+},
+"196": {
+"lat": -23.4935934,
+"lng": -46.6700201,
+"bairro": "VIla Prado",
+"via": "Travessa Francisco Adriani",
+"rua": "Travessa Francisco Adriani",
+"num": ""
+},
+"215": {
+"lat": -23.4962951,
+"lng": -46.6693134,
+"bairro": "VIla Prado",
+"via": "Rua Leonor Barbosa Rodrigues",
+"rua": "Rua Leonor Barbosa Rodrigues",
+"num": "308"
+},
+"225": {
+"lat": -23.49639,
+"lng": -46.677869,
+"bairro": "VIla Prado",
+"via": "Rua Benedito Augusto Ferreira",
+"rua": "Rua Benedito Augusto Ferreira",
+"num": ""
+},
+"226": {
+"lat": -23.5083661,
+"lng": -46.6571562,
+"bairro": "Casa Verde",
+"via": "Rua Baroré",
+"rua": "Rua Baroré",
+"num": ""
+},
+"241": {
+"lat": -23.5037233,
+"lng": -46.6548793,
+"bairro": "Jardim São Bento",
+"via": "Avenida Baruel",
+"rua": "Avenida Baruel",
+"num": ""
+},
+"258": {
+"lat": -23.5034565,
+"lng": -46.6564635,
+"bairro": "Casa Verde Alta",
+"via": "Praça Cruz da Esperança",
+"rua": "Praça Cruz da Esperança",
+"num": ""
+},
+"283": {
+"lat": -23.5032004,
+"lng": -46.6715127,
+"bairro": "VIla Prado",
+"via": "Rua Coronel Joaquim de Freitas",
+"rua": "Rua Coronel Joaquim de Freitas",
+"num": ""
+},
+"316": {
+"lat": -23.4944643,
+"lng": -46.6789957,
+"bairro": "VIla Prado",
+"via": "Rua Piracanjuba",
+"rua": "Rua Piracanjuba",
+"num": ""
+},
+"339": {
+"lat": -23.496452,
+"lng": -46.6840476,
+"bairro": "VIla Prado",
+"via": "Rua Antônio Rates",
+"rua": "Rua Antônio Rates",
+"num": ""
+},
+"375": {
+"lat": -23.508852,
+"lng": -46.665544,
+"bairro": "Casa Verde",
+"via": "Praça Delegado Amoroso Neto",
+"rua": "Praça Delegado Amoroso Neto",
+"num": ""
+},
+"395": {
+"lat": -23.4990084,
+"lng": -46.6674355,
+"bairro": "VIla Prado",
+"via": "Rua Carolina Soares",
+"rua": "Rua Carolina Soares",
+"num": ""
+},
+"420": {
+"lat": -23.5065665,
+"lng": -46.6525587,
+"bairro": "Jardim São Bento",
+"via": "Rua Dobrada",
+"rua": "Rua Dobrada",
+"num": "165"
+},
+"545": {
+"lat": -23.4942394,
+"lng": -46.656967,
+"bairro": "Casa Verde Alta",
+"via": "Rua Armando Coelho Silva",
+"rua": "Rua Armando Coelho Silva",
+"num": ""
+},
+"568": {
+"lat": -23.5000273,
+"lng": -46.6585722,
+"bairro": "Casa Verde Alta",
+"via": "Rua Galiléia",
+"rua": "Rua Galiléia",
+"num": ""
+},
+"587": {
+"lat": -23.4796649,
+"lng": -46.654708,
+"bairro": "Vila Amélia",
+"via": "Rua João Roque",
+"rua": "Rua João Roque",
+"num": ""
+},
+"607": {
+"lat": -23.5125916,
+"lng": -46.6562672,
+"bairro": "Casa Verde",
+"via": "Rua Marambaia",
+"rua": "Rua Marambaia",
+"num": "538"
+},
+"651": {
+"lat": -23.4974596,
+"lng": -46.6834238,
+"bairro": "VIla Prado",
+"via": "Avenida Antônio Munhoz Bonilha",
+"rua": "Avenida Antônio Munhoz Bonilha",
+"num": ""
+},
+"656": {
+"lat": -23.4942394,
+"lng": -46.656967,
+"bairro": "Casa Verde Alta",
+"via": "Rua Armando Coelho Silva",
+"rua": "Rua Armando Coelho Silva",
+"num": ""
+},
+"33": {
+"lat": -23.6975723,
+"lng": -46.6621431,
+"bairro": "Pedreira",
+"via": "Rua do Mar Paulista",
+"rua": "Rua do Mar Paulista",
+"num": ""
+},
+"270": {
+"lat": -23.6641795,
+"lng": -46.6736815,
+"bairro": "Jardim Prudência",
+"via": "Rua Fernão Lopes",
+"rua": "Rua Fernão Lopes",
+"num": ""
+},
+"288": {
+"lat": -23.6918772,
+"lng": -46.6591846,
+"bairro": "Pedreira",
+"via": "R.Vicente de Paulo da Silva",
+"rua": "Rua Vicente de Paulo da Silva",
+"num": ""
+},
+"553": {
+"lat": -23.6585064,
+"lng": -46.6665968,
+"bairro": "Jardim Prudência",
+"via": "Avenida Cupecê",
+"rua": "Avenida Cupecê",
+"num": ""
+},
+"753": {
+"lat": -23.6658708,
+"lng": -46.6723429,
+"bairro": "Jardim Prudência",
+"via": "Rua Antônio Gil",
+"rua": "Rua Antônio Gil",
+"num": ""
+},
+"783": {
+"lat": -23.6658708,
+"lng": -46.6723429,
+"bairro": "Jardim Prudência",
+"via": "Rua Antônio Gil",
+"rua": "Rua Antônio Gil",
+"num": ""
+},
+"795": {
+"lat": -23.6687586,
+"lng": -46.6481946,
+"bairro": "Vila Império",
+"via": "Rua das Pavanas",
+"rua": "Rua das Pavanas",
+"num": ""
+},
+"142": {
+"lat": -23.5902848,
+"lng": -46.4080254,
+"bairro": "Cidade Tiradentes",
+"via": "Avenida dos Metalúrgicos",
+"rua": "Avenida dos Metalúrgicos",
+"num": ""
+},
+"287": {
+"lat": -23.5902848,
+"lng": -46.4080254,
+"bairro": "Cidade Tiradentes",
+"via": "Avenida dos Metalúrgicos",
+"rua": "Avenida dos Metalúrgicos",
+"num": ""
+},
+"778": {
+"lat": -23.5902848,
+"lng": -46.4080254,
+"bairro": "Cidade Tiradentes",
+"via": "Avenida dos Metalúrgicos",
+"rua": "Avenida dos Metalúrgicos",
+"num": ""
+},
+"826": {
+"lat": -23.5902848,
+"lng": -46.4080254,
+"bairro": "Cidade Tiradentes",
+"via": "Avenida dos Metalúrgicos",
+"rua": "Avenida dos Metalúrgicos",
+"num": ""
+},
+"836": {
+"lat": -23.5902848,
+"lng": -46.4080254,
+"bairro": "Cidade Tiradentes",
+"via": "Avenida dos Metalúrgicos",
+"rua": "Avenida dos Metalúrgicos",
+"num": ""
+},
+"179": {
+"lat": -23.4953011,
+"lng": -46.4927333,
+"bairro": "Parque Boturussu",
+"via": "Rua Barra de Santa Rosa",
+"rua": "Rua Barra de Santa Rosa",
+"num": ""
+},
+"495": {
+"lat": -23.4886479,
+"lng": -46.4794376,
+"bairro": "Parque Boturussu",
+"via": "Avenida Paranaguá",
+"rua": "Avenida Paranaguá",
+"num": ""
+},
+"56": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"165": {
+"lat": -23.474189,
+"lng": -46.700979,
+"bairro": "Parque Monteiro Soares",
+"via": "Rua Raulino Galdino da Silva",
+"rua": "Rua Raolino Galdino da Silva",
+"num": ""
+},
+"174": {
+"lat": -23.4693197,
+"lng": -46.6714708,
+"bairro": "Brasilândia",
+"via": "Rua Cedro Branco",
+"rua": "Rua Cedro Branco",
+"num": ""
+},
+"211": {
+"lat": -23.465,
+"lng": -46.69,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"250": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"251": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"253": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"257": {
+"lat": -23.4757496,
+"lng": -46.6763353,
+"bairro": "Brasilândia",
+"via": "Rua Inácio Xavier de Carvalho",
+"rua": "Rua Inácio Xavier de Carvalho",
+"num": ""
+},
+"259": {
+"lat": -23.4785766,
+"lng": -46.6953485,
+"bairro": "Parque Monteiro Soares",
+"via": "R.dos Morgados",
+"rua": "Rua dos Morgados",
+"num": ""
+},
+"351": {
+"lat": -23.4874948,
+"lng": -46.6994958,
+"bairro": "Parque Monteiro Soares",
+"via": "Rua Doutor Artur Fajardo",
+"rua": "Rua Doutor Artur Fajardo",
+"num": ""
+},
+"456": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"476": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"477": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"478": {
+"lat": -23.4765138,
+"lng": -46.6892564,
+"bairro": "Brasilândia",
+"via": "Rua Soror Maria Celeste",
+"rua": "Rua Soror Maria Celeste",
+"num": ""
+},
+"508": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"610": {
+"lat": -23.4704331,
+"lng": -46.7067279,
+"bairro": "Freguesia do Ó",
+"via": "Rua Raimundo da Cunha Matos",
+"rua": "Rua Raimundo da Cunha Matos",
+"num": ""
+},
+"644": {
+"lat": -23.4863051,
+"lng": -46.7100533,
+"bairro": "Freguesia do Ó",
+"via": "Rua Praia do Tumiaru",
+"rua": "Rua Praia do Tumiaru",
+"num": ""
+},
+"720": {
+"lat": -23.4934841,
+"lng": -46.6917411,
+"bairro": "Parque Monteiro Soares",
+"via": "Avenida Miguel Conejo",
+"rua": "Avenida Miguel Conejo",
+"num": "1837"
+},
+"824": {
+"lat": -23.4652989,
+"lng": -46.6953702,
+"bairro": "Brasilândia",
+"via": "Avenida Humberto Gomes Maia",
+"rua": "Avenida Humberto Gomes Maia",
+"num": ""
+},
+"118": {
+"lat": -23.5678319,
+"lng": -46.3950693,
+"bairro": "COHAB Juscelino Kubitschek",
+"via": "R.Flamínio Tresti",
+"rua": "Rua Flaminio Tresti",
+"num": "47"
+},
+"126": {
+"lat": -23.545,
+"lng": -46.415,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"48": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua dos Patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"51": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua dos Patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"69": {
+"lat": -23.5873605,
+"lng": -46.6146461,
+"bairro": "Vila Monumento",
+"via": "Rua Oliveira Melo",
+"rua": "Rua Oliveira Melo",
+"num": ""
+},
+"83": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua dos Patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"135": {
+"lat": -23.5804848,
+"lng": -46.6074289,
+"bairro": "Vila Monumento",
+"via": "Rua Benjamin Jafet",
+"rua": "Rua Benjamin Jafet",
+"num": ""
+},
+"190": {
+"lat": -23.6041068,
+"lng": -46.6254175,
+"bairro": "Vila Gumercindo",
+"via": "Praça José Augusto Velloso",
+"rua": "Praça José Augusto Velloso",
+"num": ""
+},
+"191": {
+"lat": -23.5767552,
+"lng": -46.6176731,
+"bairro": "Cambuci",
+"via": "Rua Gaspar Fernandes",
+"rua": "Rua Gaspar Fernandes",
+"num": ""
+},
+"208": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua dos Patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"232": {
+"lat": -23.5865901,
+"lng": -46.6084836,
+"bairro": "Ipiranga",
+"via": "Rua Xavier de Almeida",
+"rua": "Rua Xavier de Almeida",
+"num": ""
+},
+"286": {
+"lat": -23.5957198,
+"lng": -46.5992165,
+"bairro": "Ipiranga",
+"via": "Rua 2 de Julho",
+"rua": "Rua Dois de Julho",
+"num": ""
+},
+"370": {
+"lat": -23.5759689,
+"lng": -46.6074092,
+"bairro": "Vila Monumento",
+"via": "Rua Costa Aguiar",
+"rua": "Rua Costa Aguiar",
+"num": ""
+},
+"467": {
+"lat": -23.6236987,
+"lng": -46.5932813,
+"bairro": "São João Climaco",
+"via": "Rua São Silvestre",
+"rua": "Rua São Silvestre",
+"num": ""
+},
+"502": {
+"lat": -23.6481976,
+"lng": -46.6058203,
+"bairro": "Jardim Imperador (Zona Sul)",
+"via": "Rua João José da Silva",
+"rua": "Rua João José da Silva",
+"num": ""
+},
+"571": {
+"lat": -23.5865901,
+"lng": -46.6084836,
+"bairro": "Ipiranga",
+"via": "Rua Xavier de Almeida",
+"rua": "Rua Xavier de Almeida",
+"num": ""
+},
+"612": {
+"lat": -23.5881369,
+"lng": -46.6062686,
+"bairro": "Ipiranga",
+"via": "R.Costa Aguiar",
+"rua": "Rua Costa Aguiar",
+"num": ""
+},
+"626": {
+"lat": -23.5970115,
+"lng": -46.5959874,
+"bairro": "Ipiranga",
+"via": "Rua Amadis",
+"rua": "Rua Amadis",
+"num": ""
+},
+"629": {
+"lat": -23.5973426,
+"lng": -46.6248815,
+"bairro": "Jardim Aurélia",
+"via": "Rua Rosa de Moraes",
+"rua": "Rua Altino Rosa de Moraes",
+"num": ""
+},
+"632": {
+"lat": -23.5973426,
+"lng": -46.6248815,
+"bairro": "Jardim Aurélia",
+"via": "Rua Rosa de Moraes",
+"rua": "Rua Altino Rosa de Moraes",
+"num": ""
+},
+"657": {
+"lat": -23.5983383,
+"lng": -46.6120024,
+"bairro": "Vila Dom Pedro I",
+"via": "Rua Gama lobo",
+"rua": "Rua Gama Lobo",
+"num": ""
+},
+"725": {
+"lat": -23.5973426,
+"lng": -46.6248815,
+"bairro": "Jardim Aurélia",
+"via": "Rua Rosa de Moraes",
+"rua": "Rua Altino Rosa de Moraes",
+"num": ""
+},
+"730": {
+"lat": -23.648652,
+"lng": -46.5960447,
+"bairro": "Jardim Santa Cruz",
+"via": "Rua Vero de Lima",
+"rua": "Rua Vero de Lima",
+"num": "56"
+},
+"731": {
+"lat": -23.5717925,
+"lng": -46.6155606,
+"bairro": "Cambuci",
+"via": "Rua Engenheiro Prudente",
+"rua": "Rua Engenheiro Prudente",
+"num": ""
+},
+"764": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua Dos patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"773": {
+"lat": -23.5677353,
+"lng": -46.6224807,
+"bairro": "Cambuci",
+"via": "Rua Hermínio Lemos",
+"rua": "Rua Hermínio Lemos",
+"num": ""
+},
+"789": {
+"lat": -23.5993186,
+"lng": -46.5885254,
+"bairro": "Ipiranga",
+"via": "Rua Auriverde",
+"rua": "Rua Auriverde",
+"num": ""
+},
+"794": {
+"lat": -23.62332,
+"lng": -46.5995732,
+"bairro": "São João Climaco",
+"via": "Rua Izonzo",
+"rua": "Rua Izonzo",
+"num": "459"
+},
+"799": {
+"lat": -23.5836561,
+"lng": -46.6093987,
+"bairro": "Vila Monumento",
+"via": "Rua dos Patriotas",
+"rua": "Rua dos Patriotas",
+"num": ""
+},
+"811": {
+"lat": -23.580065,
+"lng": -46.6087853,
+"bairro": "Vila Monumento",
+"via": "Rua dos Sorocabanos",
+"rua": "Rua dos Sorocabanos",
+"num": ""
+},
+"837": {
+"lat": -23.6019698,
+"lng": -46.5939218,
+"bairro": "Ipiranga",
+"via": "Rua Maciel Parente",
+"rua": "Rua Maciel Parente",
+"num": ""
+},
+"137": {
+"lat": -23.5083743,
+"lng": -46.3760615,
+"bairro": "COHAB Itajuípe",
+"via": "R.Estrelas Mil",
+"rua": "Rua Estrelas Mil",
+"num": ""
+},
+"214": {
+"lat": -23.5178001,
+"lng": -46.4029659,
+"bairro": "Jardim Nazaré",
+"via": "Rua Paulo de Miranda",
+"rua": "Rua Paulo de Miranda",
+"num": ""
+},
+"291": {
+"lat": -23.5083743,
+"lng": -46.3760615,
+"bairro": "COHAB Itajuípe",
+"via": "R.Estrelas Mil",
+"rua": "Rua Estrelas Mil",
+"num": ""
+},
+"792": {
+"lat": -23.4991112,
+"lng": -46.4047973,
+"bairro": "Vila Simone",
+"via": "Rua Ilha de São Francisco",
+"rua": "Rua Ilha de São Francisco",
+"num": "155"
+},
+"121": {
+"lat": -23.5647274,
+"lng": -46.470743,
+"bairro": "Jardim Nossa Senhora do Carmo",
+"via": "Rua Elói Porteli",
+"rua": "Rua Elói Porteli",
+"num": ""
+},
+"263": {
+"lat": -23.5480731,
+"lng": -46.4342765,
+"bairro": "COHAB 2",
+"via": "Rua Giácomo Quirino",
+"rua": "Rua Giacomo Quirino",
+"num": ""
+},
+"265": {
+"lat": -23.5435032,
+"lng": -46.4344371,
+"bairro": "COHAB 2",
+"via": "Avenida Nagib Farah Maluf",
+"rua": "Avenida Nagib Farah Maluf",
+"num": "1209"
+},
+"311": {
+"lat": -23.5691464,
+"lng": -46.4807626,
+"bairro": "Parque Savoy City",
+"via": "Rua Coronel Albert de Rochas D’aiglum",
+"rua": "Rua Coronel Albert de Rochas D'Aiglum",
+"num": ""
+},
+"471": {
+"lat": -23.546283,
+"lng": -46.4461643,
+"bairro": "Vila Carmosina",
+"via": "Avenida Córrego do Jacu",
+"rua": "Avenida do Corrego Jacu",
+"num": ""
+},
+"624": {
+"lat": -23.5377829,
+"lng": -46.4612845,
+"bairro": "Vila Campanela São Paulo",
+"via": "Rua Edward Félix de Moraes",
+"rua": "Rua Edward Felix de Moraes",
+"num": ""
+},
+"780": {
+"lat": -23.5493434,
+"lng": -46.4772855,
+"bairro": "Jardim Brasília",
+"via": "Avenida Jean Khoury Farah",
+"rua": "Avenida Jean Khoury Farah",
+"num": ""
+},
+"44": {
+"lat": -23.6575747,
+"lng": -46.6445476,
+"bairro": "Vila Campestre",
+"via": "Rua Guassatungas",
+"rua": "Rua das Guassatungas",
+"num": ""
+},
+"132": {
+"lat": -23.6378325,
+"lng": -46.6393196,
+"bairro": "Vila Guarani",
+"via": "Praça Barão de Japurá",
+"rua": "Praça Barão de Japurá",
+"num": ""
+},
+"255": {
+"lat": -23.6470801,
+"lng": -46.638876,
+"bairro": "Cidade Vargas",
+"via": "Rua Anita Costa",
+"rua": "Rua Anita Costa",
+"num": ""
+},
+"274": {
+"lat": -23.6462516,
+"lng": -46.6646988,
+"bairro": "Jabaquara",
+"via": "Avenida Damasceno Vieira",
+"rua": "Avenida Damasceno Vieira",
+"num": ""
+},
+"304": {
+"lat": -23.6523563,
+"lng": -46.6569696,
+"bairro": "Vila Santa Catarina",
+"via": "Rua Franklin Magalhaes",
+"rua": "Rua Franklin Magalhães",
+"num": ""
+},
+"365": {
+"lat": -23.6442491,
+"lng": -46.6485474,
+"bairro": "Jardim Oriental",
+"via": "Rua Apace",
+"rua": "Rua Apacê",
+"num": ""
+},
+"590": {
+"lat": -23.6416174,
+"lng": -46.6376943,
+"bairro": "Vila Guarani",
+"via": "Rua Lussanvira",
+"rua": "Rua Lussanvira",
+"num": ""
+},
+"694": {
+"lat": -23.6646914,
+"lng": -46.6411416,
+"bairro": "Jabaquara",
+"via": "Rua Leno",
+"rua": "Rua Leno",
+"num": "64"
+},
+"752": {
+"lat": -23.6378325,
+"lng": -46.6393196,
+"bairro": "Vila Guarani",
+"via": "Praça Barão de Japurá",
+"rua": "Praça Barão de Japurá",
+"num": ""
+},
+"111": {
+"lat": -23.4593933,
+"lng": -46.6237819,
+"bairro": "Vila Rosa",
+"via": "Praça Mariquinha Sciascia",
+"rua": "Praça Dona Mariquinha Sciascia",
+"num": "26"
+},
+"194": {
+"lat": -23.4595464,
+"lng": -46.604706,
+"bairro": "Parque Palmas do Tremembé",
+"via": "Rua Manuel Gaya",
+"rua": "Rua Manuel Gaya",
+"num": ""
+},
+"197": {
+"lat": -23.4595464,
+"lng": -46.604706,
+"bairro": "Parque Palmas do Tremembé",
+"via": "Rua Manuel Gaya",
+"rua": "Rua Manuel Gaya",
+"num": ""
+},
+"387": {
+"lat": -23.4534474,
+"lng": -46.5802851,
+"bairro": "Vila Nilo",
+"via": "Rua Antônio Sérgio de Matos",
+"rua": "Rua Antônio Sergio de Matos",
+"num": ""
+},
+"525": {
+"lat": -23.4458584,
+"lng": -46.5774217,
+"bairro": "Jardim Fontalis",
+"via": "Rua Arley Gilberto de Araújo",
+"rua": "Rua Arley Gilberto de Araújo",
+"num": ""
+},
+"576": {
+"lat": -23.485205,
+"lng": -46.5631562,
+"bairro": "Jardim Modelo",
+"via": "Rua Tenente Ângelo Zampero",
+"rua": "Rua Tenente Angelo Zampero",
+"num": ""
+},
+"628": {
+"lat": -23.4754545,
+"lng": -46.5826611,
+"bairro": "Jardim Modelo",
+"via": "Rua São Geraldino",
+"rua": "Rua São Geraldino",
+"num": ""
+},
+"665": {
+"lat": -23.465103,
+"lng": -46.5848132,
+"bairro": "Jardim Modelo",
+"via": "Praça Comendador Alberto de Sousa",
+"rua": "Praça Comendador Alberto de Sousa",
+"num": ""
+},
+"25": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"27": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"29": {
+"lat": -23.5349253,
+"lng": -46.6842096,
+"bairro": "Pompéia",
+"via": "Rua Caraíbas",
+"rua": "Rua Caraíbas",
+"num": ""
+},
+"30": {
+"lat": -23.5320075,
+"lng": -46.700336,
+"bairro": "Bairro Siciliano",
+"via": "Rua Catão",
+"rua": "Rua Catão",
+"num": ""
+},
+"40": {
+"lat": -23.5451645,
+"lng": -46.7559009,
+"bairro": "Parque Continental",
+"via": "Rua Eugênio Pinto Moreira",
+"rua": "Rua Eugênio Pinto Moreira",
+"num": ""
+},
+"79": {
+"lat": -23.5240091,
+"lng": -46.6932654,
+"bairro": "Bairro Siciliano",
+"via": "Rua Faustolo",
+"rua": "Rua Faustolo",
+"num": "809"
+},
+"85": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"90": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"91": {
+"lat": -23.5398974,
+"lng": -46.692447,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Doutor Vicente Tramonte Garcia",
+"rua": "Praça do Samba",
+"num": ""
+},
+"94": {
+"lat": -23.5333211,
+"lng": -46.6723485,
+"bairro": "Pompéia",
+"via": "Rua Minerva",
+"rua": "Rua Minerva",
+"num": ""
+},
+"102": {
+"lat": -23.5292007,
+"lng": -46.6862819,
+"bairro": "Pompéia",
+"via": "Rua Ministro Ferreira Alves",
+"rua": "Rua Ministro Ferreira Alves",
+"num": ""
+},
+"104": {
+"lat": -23.5338023,
+"lng": -46.684565,
+"bairro": "Pompéia",
+"via": "Rua Coronel Melo de Oliveira",
+"rua": "Rua Coronel Melo de Oliveira",
+"num": ""
+},
+"108": {
+"lat": -23.523833,
+"lng": -46.6916322,
+"bairro": "Bairro Siciliano",
+"via": "Rua Faustolo",
+"rua": "Rua Faustolo",
+"num": "640"
+},
+"133": {
+"lat": -23.5254676,
+"lng": -46.69031,
+"bairro": "Bairro Siciliano",
+"via": "Praça Cornélia",
+"rua": "Praça Cornélia",
+"num": ""
+},
+"139": {
+"lat": -23.5366293,
+"lng": -46.6924461,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Rio dos Campos",
+"rua": "Praça Rio dos Campos",
+"num": ""
+},
+"153": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"163": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"167": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"188": {
+"lat": -23.522,
+"lng": -46.7,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"189": {
+"lat": -23.5150394,
+"lng": -46.7200296,
+"bairro": "Vila Anastácio",
+"via": "Praça Padre Arnaldo",
+"rua": "Praça Padre Arnaldo",
+"num": ""
+},
+"195": {
+"lat": -23.5398974,
+"lng": -46.692447,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Doutor Vicente Tramonte Garcia",
+"rua": "Praça do Samba",
+"num": ""
+},
+"229": {
+"lat": -23.5418835,
+"lng": -46.6922318,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Rua Ministro Sinésio Rocha",
+"rua": "Rua Ministro Sinésio Rocha",
+"num": ""
+},
+"237": {
+"lat": -23.539164,
+"lng": -46.683536,
+"bairro": "Sumaré",
+"via": "Avenida Professor Alfonso Bovero",
+"rua": "Avenida Professor Alfonso Bovero",
+"num": ""
+},
+"244": {
+"lat": -23.5291422,
+"lng": -46.7295494,
+"bairro": "Vila Hamburguesa",
+"via": "Rua Carlos Weber",
+"rua": "La Basque",
+"num": "988"
+},
+"246": {
+"lat": -23.5418835,
+"lng": -46.6922318,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Rua Ministro Sinésio Rocha",
+"rua": "Rua Ministro Sinésio Rocha",
+"num": ""
+},
+"254": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"277": {
+"lat": -23.5353436,
+"lng": -46.6959758,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Jesuíno Bandeira",
+"rua": "Praça Jesuíno Bandeira",
+"num": ""
+},
+"284": {
+"lat": -23.529594,
+"lng": -46.6900401,
+"bairro": "Bairro Siciliano",
+"via": "Rua Miranda de Azevedo",
+"rua": "Rua Doutor Miranda de Azevedo",
+"num": ""
+},
+"285": {
+"lat": -23.5366293,
+"lng": -46.6924461,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Rio dos Campos",
+"rua": "Praça Rio dos Campos",
+"num": ""
+},
+"301": {
+"lat": -23.5371664,
+"lng": -46.6922199,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Rua Pedro Lopes",
+"rua": "Rua Pedro Lopes",
+"num": ""
+},
+"305": {
+"lat": -23.5240091,
+"lng": -46.6932654,
+"bairro": "Bairro Siciliano",
+"via": "Rua Faustolo",
+"rua": "Rua Faustolo",
+"num": "809"
+},
+"320": {
+"lat": -23.5371664,
+"lng": -46.6922199,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Rua Pedro Lopes",
+"rua": "Rua Pedro Lopes",
+"num": ""
+},
+"321": {
+"lat": -23.539164,
+"lng": -46.683536,
+"bairro": "Sumaré",
+"via": "Avenida Professor Alfonso Bovero",
+"rua": "Avenida Professor Alfonso Bovero",
+"num": ""
+},
+"340": {
+"lat": -23.5377679,
+"lng": -46.6702094,
+"bairro": "Sumaré",
+"via": "Rua Monte Alegre",
+"rua": "Rua Monte Alegre",
+"num": ""
+},
+"349": {
+"lat": -23.5398974,
+"lng": -46.692447,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Doutor Vicente Tramonte Garcia",
+"rua": "Praça do Samba",
+"num": ""
+},
+"352": {
+"lat": -23.5310959,
+"lng": -46.6615577,
+"bairro": "Barra Funda",
+"via": "R.Lavradio",
+"rua": "Rua Lavradio",
+"num": "381"
+},
+"367": {
+"lat": -23.5254676,
+"lng": -46.69031,
+"bairro": "Bairro Siciliano",
+"via": "Praça Cornélia",
+"rua": "Praça Cornélia",
+"num": ""
+},
+"369": {
+"lat": -23.5227167,
+"lng": -46.7104308,
+"bairro": "Vila Ipojuca",
+"via": "Rua Guaricanga",
+"rua": "Rua Guaricanga",
+"num": "530"
+},
+"373": {
+"lat": -23.5333211,
+"lng": -46.6723485,
+"bairro": "Pompéia",
+"via": "Rua Minerva",
+"rua": "Rua Minerva",
+"num": ""
+},
+"378": {
+"lat": -23.5209824,
+"lng": -46.7077021,
+"bairro": "Água Branca",
+"via": "Praça Reverendo Janos Apostol",
+"rua": "Praça Reverendo János Apostol",
+"num": ""
+},
+"385": {
+"lat": -23.5132838,
+"lng": -46.6958714,
+"bairro": "Água Branca",
+"via": "Rua Renata Crespi",
+"rua": "Rua Vladimir Herzog",
+"num": ""
+},
+"390": {
+"lat": -23.5344103,
+"lng": -46.6852008,
+"bairro": "Pompéia",
+"via": "Rua Tucuna",
+"rua": "Rua Tucuna",
+"num": ""
+},
+"498": {
+"lat": -23.5366293,
+"lng": -46.6924461,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Rio dos Campos",
+"rua": "Praça Rio dos Campos",
+"num": ""
+},
+"506": {
+"lat": -23.5240269,
+"lng": -46.6880511,
+"bairro": "Bairro Siciliano",
+"via": "Rua Faustolo",
+"rua": "Rua Faustolo",
+"num": "281"
+},
+"524": {
+"lat": -23.5225163,
+"lng": -46.7322679,
+"bairro": "Bela Aliança",
+"via": "Praça Doutor José Getúlio de Lima",
+"rua": "Praça Doutor José Getúlio de Lima",
+"num": ""
+},
+"529": {
+"lat": -23.5310959,
+"lng": -46.6615577,
+"bairro": "Barra Funda",
+"via": "R.Lavradio",
+"rua": "Rua Lavradio",
+"num": "381"
+},
+"542": {
+"lat": -23.5353436,
+"lng": -46.6959758,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Jesuino Bandeira",
+"rua": "Praça Jesuíno Bandeira",
+"num": ""
+},
+"559": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"579": {
+"lat": -23.5366293,
+"lng": -46.6924461,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Rio dos Campos",
+"rua": "Praça Rio dos Campos",
+"num": ""
+},
+"582": {
+"lat": -23.5366293,
+"lng": -46.6924461,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Praça Rio dos Campos",
+"rua": "Praça Rio dos Campos",
+"num": ""
+},
+"592": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"635": {
+"lat": -23.5254676,
+"lng": -46.69031,
+"bairro": "Bairro Siciliano",
+"via": "Praça Cornélia",
+"rua": "Praça Cornélia",
+"num": ""
+},
+"650": {
+"lat": -23.539164,
+"lng": -46.683536,
+"bairro": "Sumaré",
+"via": "Avenida Professor Alfonso Bovero",
+"rua": "Avenida Professor Alfonso Bovero",
+"num": ""
+},
+"655": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"698": {
+"lat": -23.5404915,
+"lng": -46.6965726,
+"bairro": "Vila Anglo-Brasileira",
+"via": "Rua Bica de Pedra",
+"rua": "Rua Bica de Pedra",
+"num": ""
+},
+"699": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"721": {
+"lat": -23.5254676,
+"lng": -46.69031,
+"bairro": "Bairro Siciliano",
+"via": "Praça Cornélia",
+"rua": "Praça Cornélia",
+"num": ""
+},
+"747": {
+"lat": -23.5281627,
+"lng": -46.705155,
+"bairro": "Vila Ipojuca",
+"via": "Praça São Crispim",
+"rua": "Praça São Crispim",
+"num": ""
+},
+"750": {
+"lat": -23.5254676,
+"lng": -46.69031,
+"bairro": "Bairro Siciliano",
+"via": "Praça Cornélia",
+"rua": "Praça Cornélia",
+"num": ""
+},
+"759": {
+"lat": -23.5292622,
+"lng": -46.6542837,
+"bairro": "Campos Elísios",
+"via": "Rua Sousa Lima",
+"rua": "Rua Sousa Lima",
+"num": ""
+},
+"760": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"765": {
+"lat": -23.5340278,
+"lng": -46.731179,
+"bairro": "Vila Hamburguesa",
+"via": "Rua Aroaba",
+"rua": "Rua Aroaba",
+"num": ""
+},
+"779": {
+"lat": -23.5268725,
+"lng": -46.6770003,
+"bairro": "Barra Funda",
+"via": "Rua Higino Pellegrini 59",
+"rua": "Rua Higino Pellegrini",
+"num": ""
+},
+"787": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"788": {
+"lat": -23.5132838,
+"lng": -46.6958714,
+"bairro": "Água Branca",
+"via": "Rua Renata Crespi",
+"rua": "Rua Vladimir Herzog",
+"num": ""
+},
+"843": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"392": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"503": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"554": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"557": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"659": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"671": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"676": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"682": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"89": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"689": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"842": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"672": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"817": {
+"lat": -23.5515423,
+"lng": -46.6777105,
+"bairro": "Vila Madalena",
+"via": "Avenida Paulo VI",
+"rua": "Avenida Paulo VI",
+"num": ""
+},
+"802": {
+"lat": -23.5219845,
+"lng": -46.6621449,
+"bairro": "Barra Funda",
+"via": "Avenida Marquês de São Vicente",
+"rua": "Avenida Marquês de São Vicente",
+"num": "230"
+},
+"593": {
+"lat": -23.69,
+"lng": -46.77,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"829": {
+"lat": -23.652423,
+"lng": -46.7504391,
+"bairro": "Jardim São Luís",
+"via": "Rua Macajuba",
+"rua": "Rua Macajuba",
+"num": "17"
+},
+"77": {
+"lat": -23.7038791,
+"lng": -46.788316,
+"bairro": "Jardim São Lourenço",
+"via": "Rua Macieira do Sul",
+"rua": "Rua Macieira do Sul",
+"num": ""
+},
+"223": {
+"lat": -23.6802664,
+"lng": -46.7747649,
+"bairro": "Jardim Ângela",
+"via": "Avenida Visconde do Rio Grande",
+"rua": "Avenida Visconde do Rio Grande",
+"num": ""
+},
+"271": {
+"lat": -23.6622323,
+"lng": -46.7548139,
+"bairro": "Jardim São Luís",
+"via": "Rua Bruno Felisberto Cavinato",
+"rua": "Rua Bruno Felisberto Cavinato",
+"num": ""
+},
+"275": {
+"lat": -23.6585194,
+"lng": -46.7335239,
+"bairro": "Jardim São Luís",
+"via": "Rua Salgueiro do Campo",
+"rua": "Rua Salgueiro do Campo",
+"num": ""
+},
+"280": {
+"lat": -23.6758697,
+"lng": -46.7427369,
+"bairro": "Jardim São Luís",
+"via": "Rua Bento Leite da Silva",
+"rua": "Rua Bento Leite da Silva",
+"num": ""
+},
+"295": {
+"lat": -23.6902877,
+"lng": -46.780471,
+"bairro": "Morro do Índio",
+"via": "Rua Gabriel Carozza",
+"rua": "Rua Gabriel Carozza",
+"num": ""
+},
+"323": {
+"lat": -23.6752211,
+"lng": -46.7488826,
+"bairro": "Jardim São Luís",
+"via": "Viaduto Marisa Letícia",
+"rua": "Viaduto Dona Marisa Letícia",
+"num": ""
+},
+"380": {
+"lat": -23.657987,
+"lng": -46.7550461,
+"bairro": "Jardim São Luís",
+"via": "Rua Amaro Gomes de Andrade",
+"rua": "Rua Amaro Gomes de Andrade",
+"num": ""
+},
+"382": {
+"lat": -23.6752211,
+"lng": -46.7488826,
+"bairro": "Jardim São Luís",
+"via": "Viaduto Marisa Letícia",
+"rua": "Viaduto Dona Marisa Letícia",
+"num": ""
+},
+"406": {
+"lat": -23.6604797,
+"lng": -46.7563556,
+"bairro": "Jardim São Luís",
+"via": "Travessa Jaboatão",
+"rua": "Travessa Jaboatao",
+"num": ""
+},
+"428": {
+"lat": -23.6915497,
+"lng": -46.7572087,
+"bairro": "Jardim Copacabana",
+"via": "Rua Ignácio Limas",
+"rua": "Rua Ignácio Limas",
+"num": ""
+},
+"466": {
+"lat": -23.6800885,
+"lng": -46.7422007,
+"bairro": "Jardim São Luís",
+"via": "Avenida Campo Mourão",
+"rua": "Avenida Campo Mourão",
+"num": ""
+},
+"470": {
+"lat": -23.6912558,
+"lng": -46.7880901,
+"bairro": "Jardim Guarujá",
+"via": "Rua Renato da Cunha",
+"rua": "Rua Renato da Cunha",
+"num": ""
+},
+"485": {
+"lat": -23.6800885,
+"lng": -46.7422007,
+"bairro": "Jardim São Luís",
+"via": "Avenida Campo Mourão",
+"rua": "Avenida Campo Mourão",
+"num": ""
+},
+"599": {
+"lat": -23.6841715,
+"lng": -46.7676667,
+"bairro": "Jardim Copacabana",
+"via": "Rua Ernesto Pasqualucci",
+"rua": "Rua Ernesto Pasqualucci",
+"num": ""
+},
+"609": {
+"lat": -23.69,
+"lng": -46.77,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"637": {
+"lat": -23.6902285,
+"lng": -46.7691794,
+"bairro": "Jardim Copacabana",
+"via": "Rua Santa Rita Sapucaí",
+"rua": "Rua Santa Rita do Sapucaí",
+"num": ""
+},
+"770": {
+"lat": -23.6496143,
+"lng": -46.7371388,
+"bairro": "Jardim São Luís",
+"via": "Rua Inácio dias de Oliveira",
+"rua": "Rua Inácio Dias de Oliveira",
+"num": ""
+},
+"120": {
+"lat": -23.5487034,
+"lng": -46.5682346,
+"bairro": "Vila Azevedo",
+"via": "Rua Serra do Japi",
+"rua": "Rua Serra do Japi",
+"num": "1146"
+},
+"41": {
+"lat": -23.5299378,
+"lng": -46.5670494,
+"bairro": "Parque São Jorge",
+"via": "Rua Santa Catarina",
+"rua": "Rua Santa Catarina",
+"num": ""
+},
+"141": {
+"lat": -23.5327291,
+"lng": -46.5763008,
+"bairro": "Parque São Jorge",
+"via": "Rua Maria José da Costa",
+"rua": "Rua Maria José da Costa",
+"num": "01"
+},
+"161": {
+"lat": -23.5491138,
+"lng": -46.6209181,
+"bairro": "Brás",
+"via": "Rua Caetano Pinto",
+"rua": "Rua Caetano Pinto",
+"num": ""
+},
+"204": {
+"lat": -23.5308629,
+"lng": -46.5973849,
+"bairro": "Belém",
+"via": "Rua José Pinheiro Bezerra",
+"rua": "Rua José Pinheiro Bezerra",
+"num": ""
+},
+"224": {
+"lat": -23.5529067,
+"lng": -46.6218192,
+"bairro": "Brás",
+"via": "Rua Itapira",
+"rua": "Rua Itapira",
+"num": "144"
+},
+"256": {
+"lat": -23.5508922,
+"lng": -46.5973134,
+"bairro": "Mooca",
+"via": "Rua Taquari",
+"rua": "Rua Taquari",
+"num": ""
+},
+"260": {
+"lat": -23.5503315,
+"lng": -46.6112164,
+"bairro": "Mooca",
+"via": "Rua Doutor Almeida Lima",
+"rua": "Rua Doutor Almeida Lima",
+"num": ""
+},
+"294": {
+"lat": -23.55,
+"lng": -46.59,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"326": {
+"lat": -23.5499894,
+"lng": -46.5907639,
+"bairro": "Mooca",
+"via": "Rua Itabaiana",
+"rua": "Rua Itabaiana",
+"num": ""
+},
+"430": {
+"lat": -23.5509254,
+"lng": -46.5746749,
+"bairro": "Cidade Mãe do Céu",
+"via": "Rua Torrinha",
+"rua": "Rua Torrinha",
+"num": ""
+},
+"463": {
+"lat": -23.5688953,
+"lng": -46.5661876,
+"bairro": "Água Rasa",
+"via": "Rua General Argolo",
+"rua": "Rua General Argolo",
+"num": "601"
+},
+"464": {
+"lat": -23.5688953,
+"lng": -46.5661876,
+"bairro": "Água Rasa",
+"via": "Rua General Argolo",
+"rua": "Rua General Argolo",
+"num": "601"
+},
+"541": {
+"lat": -23.5377139,
+"lng": -46.5753679,
+"bairro": "Vila Azevedo",
+"via": "Rua Martins Pena",
+"rua": "Rua Martins Pena",
+"num": ""
+},
+"549": {
+"lat": -23.5429353,
+"lng": -46.5755353,
+"bairro": "Cidade Mãe do Céu",
+"via": "Rua Icem",
+"rua": "Rua Icem",
+"num": "10"
+},
+"560": {
+"lat": -23.561156,
+"lng": -46.5661434,
+"bairro": "Chácara Mafalda",
+"via": "Avenida Vereador Abel Ferreira",
+"rua": "Avenida Vereador Abel Ferreira",
+"num": "1250"
+},
+"623": {
+"lat": -23.5540878,
+"lng": -46.6041092,
+"bairro": "Parque da Mooca",
+"via": "Rua Javari",
+"rua": "Rua Javari",
+"num": "01"
+},
+"627": {
+"lat": -23.5499894,
+"lng": -46.5907639,
+"bairro": "Mooca",
+"via": "Rua Itabaiana",
+"rua": "Rua Itabaiana",
+"num": ""
+},
+"649": {
+"lat": -23.5478607,
+"lng": -46.5721057,
+"bairro": "Vila Azevedo",
+"via": "Rua Coelho Lisboa",
+"rua": "Rua Coelho Lisboa",
+"num": ""
+},
+"668": {
+"lat": -23.5656069,
+"lng": -46.5776939,
+"bairro": "Vila Bertioga",
+"via": "Rua Campo Largo",
+"rua": "Rua Campo Largo",
+"num": ""
+},
+"700": {
+"lat": -23.5441044,
+"lng": -46.6069952,
+"bairro": "Brás",
+"via": "Rua Vieira Martins",
+"rua": "Rua Vieira Martins",
+"num": ""
+},
+"719": {
+"lat": -23.55,
+"lng": -46.59,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"738": {
+"lat": -23.5246302,
+"lng": -46.6160432,
+"bairro": "Canindé",
+"via": "Avenida Bom Jardim",
+"rua": "Avenida Bom Jardim",
+"num": ""
+},
+"756": {
+"lat": -23.5337463,
+"lng": -46.5517376,
+"bairro": "Parque São Jorge",
+"via": "Rua Ingu",
+"rua": "Rua Ingu",
+"num": ""
+},
+"299": {
+"lat": -23.8482526,
+"lng": -46.698145,
+"bairro": "Colônia",
+"via": "Rua Jackson Pollock",
+"rua": "Rua Jackson Pollock",
+"num": ""
+},
+"322": {
+"lat": -23.8300143,
+"lng": -46.7298346,
+"bairro": "Parelheiros",
+"via": "Rua Doutor Dioracy Nascimento",
+"rua": "Rua Doutor Dioracy Nascimento",
+"num": ""
+},
+"784": {
+"lat": -23.8096491,
+"lng": -46.7386165,
+"bairro": "Parelheiros",
+"via": "Rua das Barcaças",
+"rua": "Rua das Barcacas",
+"num": ""
+},
+"790": {
+"lat": -23.8261706,
+"lng": -46.7207481,
+"bairro": "Parelheiros",
+"via": "R.Terezinha do Prado Oliveira",
+"rua": "Rua Terezinha do Prado Oliveira",
+"num": "01"
+},
+"692": {
+"lat": -23.5348345,
+"lng": -46.480514,
+"bairro": "Parque das Paineiras",
+"via": "Rua Crateús",
+"rua": "Rua Cratéus",
+"num": ""
+},
+"23": {
+"lat": -23.5353565,
+"lng": -46.530109,
+"bairro": "Vila Eutália",
+"via": "Rua Gil de Oliveira",
+"rua": "Rua Gil de Oliveira",
+"num": "177"
+},
+"172": {
+"lat": -23.527128,
+"lng": -46.53644,
+"bairro": "Vila Esperança",
+"via": "Rua Mirandinha",
+"rua": "Rua Mirandinha",
+"num": ""
+},
+"176": {
+"lat": -23.5339696,
+"lng": -46.513295,
+"bairro": "Vila Guilhermina",
+"via": "Rua Jordânia",
+"rua": "Rua Jordânia",
+"num": ""
+},
+"178": {
+"lat": -23.5153542,
+"lng": -46.4856069,
+"bairro": "Vila São Francisco",
+"via": "Estrada de Mogi das Cruzes",
+"rua": "Estrada de Mogi das Cruzes",
+"num": ""
+},
+"180": {
+"lat": -23.5305541,
+"lng": -46.5039587,
+"bairro": "Cidade Patriarca",
+"via": "Rua Coruripe",
+"rua": "Rua Coruripe",
+"num": ""
+},
+"181": {
+"lat": -23.5163975,
+"lng": -46.5250915,
+"bairro": "Vila Marieta",
+"via": "Rua Saivá",
+"rua": "Rua Saiva",
+"num": ""
+},
+"185": {
+"lat": -23.550571,
+"lng": -46.5153335,
+"bairro": "Jardim Maringa",
+"via": "Rua Santa Bertila",
+"rua": "Rua Santa Bertila",
+"num": ""
+},
+"213": {
+"lat": -23.550571,
+"lng": -46.5153335,
+"bairro": "Jardim Maringa",
+"via": "Rua Santa Bertila",
+"rua": "Rua Santa Bertila",
+"num": ""
+},
+"240": {
+"lat": -23.5419127,
+"lng": -46.5058187,
+"bairro": "Jardim Triana",
+"via": "Avenida Professor Xavier de Lima",
+"rua": "Avenida Professor Xavier de Lima",
+"num": ""
+},
+"272": {
+"lat": -23.5332451,
+"lng": -46.4840985,
+"bairro": "Cidade Rui Barbosa",
+"via": "Rua Luziania",
+"rua": "Rua Luziânia",
+"num": ""
+},
+"290": {
+"lat": -23.5064948,
+"lng": -46.532738,
+"bairro": "Chacara Cruzeiro do Sul",
+"via": "Praça Barra do Ouro",
+"rua": "Praça Barra do Ouro",
+"num": ""
+},
+"298": {
+"lat": -23.5029079,
+"lng": -46.5215204,
+"bairro": "Engenheiro Goulart",
+"via": "Rua dos Professores",
+"rua": "Rua dos Professores",
+"num": ""
+},
+"308": {
+"lat": -23.510152,
+"lng": -46.5304637,
+"bairro": "Chacara Cruzeiro do Sul",
+"via": "Rua São Florêncio",
+"rua": "Rua São Florêncio",
+"num": ""
+},
+"347": {
+"lat": -23.5492634,
+"lng": -46.5005607,
+"bairro": "Vila Nhocuné",
+"via": "Rua Maestro Jorge Galati",
+"rua": "Rua Maestro Jorge Galati",
+"num": ""
+},
+"398": {
+"lat": -23.5438192,
+"lng": -46.528956,
+"bairro": "Vila Eutália",
+"via": "Rua Félix Otero",
+"rua": "Rua Felix de Otero",
+"num": ""
+},
+"459": {
+"lat": -23.5253922,
+"lng": -46.528435,
+"bairro": "Vila Esperança",
+"via": "Rua Maria Carlota",
+"rua": "Rua Maria Carlota",
+"num": ""
+},
+"490": {
+"lat": -23.5438192,
+"lng": -46.528956,
+"bairro": "Vila Eutália",
+"via": "Rua Félix Otero",
+"rua": "Rua Felix de Otero",
+"num": ""
+},
+"496": {
+"lat": -23.5016882,
+"lng": -46.5298309,
+"bairro": "Engenheiro Goulart",
+"via": "Rua Miguel Garcia",
+"rua": "Rua Miguel Garcia",
+"num": ""
+},
+"534": {
+"lat": -23.5246338,
+"lng": -46.5444424,
+"bairro": "Vila Laís",
+"via": "Rua Padre João",
+"rua": "Rua Padre João",
+"num": ""
+},
+"589": {
+"lat": -23.5250973,
+"lng": -46.5137411,
+"bairro": "Vila Granada",
+"via": "Rua Maestro José Tescari",
+"rua": "Rua Maestro José Tescari",
+"num": ""
+},
+"631": {
+"lat": -23.5457941,
+"lng": -46.4827227,
+"bairro": "COHAB Padre Manoel da Nobrega",
+"via": "Rua Padre Manuel Barreto",
+"rua": "Rua Padre Manuel Barreto",
+"num": ""
+},
+"634": {
+"lat": -23.5247637,
+"lng": -46.527403,
+"bairro": "Vila Esperança",
+"via": "Rua Isabel",
+"rua": "Rua Isabel",
+"num": "185"
+},
+"727": {
+"lat": -23.5146225,
+"lng": -46.5264769,
+"bairro": "Vila Marieta",
+"via": "Rua Paulo Marques",
+"rua": "Rua Paulo Marques",
+"num": ""
+},
+"736": {
+"lat": -23.5443143,
+"lng": -46.5288731,
+"bairro": "Vila Eutália",
+"via": "Rua Olímpio Brás de Sousa",
+"rua": "Rua Olimpio Bras de Sousa",
+"num": ""
+},
+"740": {
+"lat": -23.5360175,
+"lng": -46.5336943,
+"bairro": "Vila Aricanduva",
+"via": "Avenida Marcondes de Brito",
+"rua": "Avenida Marcondes de Brito",
+"num": ""
+},
+"551": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"584": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"633": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"646": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"669": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"696": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"723": {
+"lat": -23.4065056,
+"lng": -46.7551091,
+"bairro": "Perus",
+"via": "Avenida Doutor Sylvio de Campos",
+"rua": "Avenida Doutor Sylvio de Campos",
+"num": ""
+},
+"771": {
+"lat": -23.4100239,
+"lng": -46.7545657,
+"bairro": "Perus",
+"via": "Rua Gonçalves de Andrade",
+"rua": "Rua Gonçalves de Andrade",
+"num": ""
+},
+"776": {
+"lat": -23.4329586,
+"lng": -46.792088,
+"bairro": "Chácara Jaraguá",
+"via": "Rua Salvador Albano",
+"rua": "Rua Salvador Albano",
+"num": ""
+},
+"754": {
+"lat": -23.5835348,
+"lng": -46.6748838,
+"bairro": "Vila Olímpia",
+"via": "Rua Professor Tamandaré Toledo",
+"rua": "Rua Professor Tamandaré Toledo",
+"num": "14"
+},
+"26": {
+"lat": -23.5598099,
+"lng": -46.6965652,
+"bairro": "Vila Madalena",
+"via": "Rua Vupabussu",
+"rua": "Rua Vupabussu",
+"num": ""
+},
+"53": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"61": {
+"lat": -23.5553476,
+"lng": -46.6897408,
+"bairro": "Vila Madalena",
+"via": "Rua Wisard",
+"rua": "Rua Wisard",
+"num": ""
+},
+"67": {
+"lat": -23.56058,
+"lng": -46.6903252,
+"bairro": "Vila Madalena",
+"via": "Rua Inácio Pereira da Rocha",
+"rua": "Ô de Casa Hostel",
+"num": "385"
+},
+"78": {
+"lat": -23.5624833,
+"lng": -46.6896797,
+"bairro": "Vila Madalena",
+"via": "Rua Simão Alvares",
+"rua": "Rua Simão Álvares",
+"num": ""
+},
+"82": {
+"lat": -23.5622468,
+"lng": -46.6934892,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Garcia Velho",
+"rua": "Rua Padre Garcia Velho",
+"num": ""
+},
+"105": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"113": {
+"lat": -23.55987,
+"lng": -46.687197,
+"bairro": "Vila Madalena",
+"via": "Rua Belmiro Braga",
+"rua": "Rua Belmiro Braga",
+"num": ""
+},
+"114": {
+"lat": -23.5525786,
+"lng": -46.6818477,
+"bairro": "Vila Madalena",
+"via": "Rua Cristiano Viana",
+"rua": "Rua Cristiano Viana",
+"num": ""
+},
+"129": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": "149"
+},
+"143": {
+"lat": -23.5535279,
+"lng": -46.6905664,
+"bairro": "Vila Madalena",
+"via": "Rua Girassol",
+"rua": "Rua Girassol",
+"num": ""
+},
+"146": {
+"lat": -23.5568994,
+"lng": -46.6922463,
+"bairro": "Vila Madalena",
+"via": "Rua Mourato Coelho",
+"rua": "Rua Mourato Coelho",
+"num": ""
+},
+"151": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"154": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"155": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"162": {
+"lat": -23.55987,
+"lng": -46.687197,
+"bairro": "Vila Madalena",
+"via": "Rua Belmiro Braga",
+"rua": "Rua Belmiro Braga",
+"num": ""
+},
+"166": {
+"lat": -23.5602205,
+"lng": -46.6779748,
+"bairro": "Vila Madalena",
+"via": "Rua João Moura",
+"rua": "Rua João Moura",
+"num": "595"
+},
+"168": {
+"lat": -23.5835348,
+"lng": -46.6748838,
+"bairro": "Vila Olímpia",
+"via": "Rua Professor Tamandaré Toledo",
+"rua": "Rua Professor Tamandaré Toledo",
+"num": "14"
+},
+"169": {
+"lat": -23.5835348,
+"lng": -46.6748838,
+"bairro": "Vila Olímpia",
+"via": "Rua Professor Tamandaré Toledo",
+"rua": "Rua Professor Tamandaré Toledo",
+"num": "14"
+},
+"182": {
+"lat": -23.566774,
+"lng": -46.6973563,
+"bairro": "Vila Madalena",
+"via": "Rua João Elias Saada",
+"rua": "Rua João Elias Saada",
+"num": ""
+},
+"187": {
+"lat": -23.5671769,
+"lng": -46.696204,
+"bairro": "Vila Madalena",
+"via": "Rua Campo Alegre",
+"rua": "Rua Campo Alegre",
+"num": ""
+},
+"199": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"203": {
+"lat": -23.5506817,
+"lng": -46.689171,
+"bairro": "Sumarezinho",
+"via": "Rua Nova Veneza 149",
+"rua": "Rua Nova Veneza",
+"num": ""
+},
+"205": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"212": {
+"lat": -23.5531533,
+"lng": -46.6860768,
+"bairro": "Vila Madalena",
+"via": "Rua Cipriano Jucá",
+"rua": "Rua Cipriano Juca",
+"num": ""
+},
+"216": {
+"lat": -23.5661491,
+"lng": -46.6884589,
+"bairro": "Jardim Europa",
+"via": "Rua Antonio Bicudo",
+"rua": "Rua Antônio Bicudo",
+"num": ""
+},
+"217": {
+"lat": -23.5661491,
+"lng": -46.6884589,
+"bairro": "Jardim Europa",
+"via": "Rua Antonio Bicudo",
+"rua": "Rua Antônio Bicudo",
+"num": ""
+},
+"239": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"243": {
+"lat": -23.5506521,
+"lng": -46.6912313,
+"bairro": "Sumarezinho",
+"via": "Rua Harmonia",
+"rua": "Rua Harmonia",
+"num": ""
+},
+"262": {
+"lat": -23.5593773,
+"lng": -46.6867263,
+"bairro": "Vila Madalena",
+"via": "Rua Horacio Lane",
+"rua": "Rua Horácio Lane",
+"num": ""
+},
+"268": {
+"lat": -23.5609659,
+"lng": -46.6867782,
+"bairro": "Vila Madalena",
+"via": "Rua Mateus Grou",
+"rua": "Rua Mateus Grou",
+"num": "645"
+},
+"296": {
+"lat": -23.5576558,
+"lng": -46.6796472,
+"bairro": "Vila Madalena",
+"via": "Rua João Moura",
+"rua": "Rua João Moura",
+"num": ""
+},
+"297": {
+"lat": -23.5576558,
+"lng": -46.6796472,
+"bairro": "Vila Madalena",
+"via": "Rua João Moura",
+"rua": "Rua João Moura",
+"num": ""
+},
+"307": {
+"lat": -23.5598099,
+"lng": -46.6965652,
+"bairro": "Vila Madalena",
+"via": "Rua Vupabussu",
+"rua": "Rua Vupabussu",
+"num": ""
+},
+"313": {
+"lat": -23.5576558,
+"lng": -46.6796472,
+"bairro": "Vila Madalena",
+"via": "Rua João Moura",
+"rua": "Rua João Moura",
+"num": ""
+},
+"314": {
+"lat": -23.5576558,
+"lng": -46.6796472,
+"bairro": "Vila Madalena",
+"via": "Rua João Moura",
+"rua": "Rua João Moura",
+"num": ""
+},
+"325": {
+"lat": -23.5661491,
+"lng": -46.6884589,
+"bairro": "Jardim Europa",
+"via": "Rua Antonio Bicudo",
+"rua": "Rua Antônio Bicudo",
+"num": ""
+},
+"327": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"328": {
+"lat": -23.567068,
+"lng": -46.6964271,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho 799",
+"rua": "Bar das Batidas",
+"num": "799"
+},
+"329": {
+"lat": -23.5598099,
+"lng": -46.6965652,
+"bairro": "Vila Madalena",
+"via": "Rua Vupabussu",
+"rua": "Rua Vupabussu",
+"num": ""
+},
+"330": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"336": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"338": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"354": {
+"lat": -23.5613305,
+"lng": -46.6837058,
+"bairro": "Vila Madalena",
+"via": "Rua Joaquim Antunes",
+"rua": "Rua Joaquim Antunes",
+"num": ""
+},
+"355": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"356": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"357": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"358": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"360": {
+"lat": -23.5660023,
+"lng": -46.698169,
+"bairro": "Vila Madalena",
+"via": "Rua Ferreira de Araújo",
+"rua": "Rua Ferreira de Araújo",
+"num": ""
+},
+"362": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"379": {
+"lat": -23.5641602,
+"lng": -46.6844031,
+"bairro": "Jardim Europa",
+"via": "Rua Mateus Grou",
+"rua": "Rua Mateus Grou",
+"num": ""
+},
+"384": {
+"lat": -23.5563954,
+"lng": -46.6874672,
+"bairro": "Vila Madalena",
+"via": "Rua Aspicuelta",
+"rua": "Rua Aspicuelta",
+"num": ""
+},
+"386": {
+"lat": -23.5563954,
+"lng": -46.6874672,
+"bairro": "Vila Madalena",
+"via": "Rua Aspicuelta",
+"rua": "Rua Aspicuelta",
+"num": ""
+},
+"389": {
+"lat": -23.5535279,
+"lng": -46.6905664,
+"bairro": "Vila Madalena",
+"via": "Rua Girassol",
+"rua": "Rua Girassol",
+"num": ""
+},
+"391": {
+"lat": -23.5835348,
+"lng": -46.6748838,
+"bairro": "Vila Olímpia",
+"via": "Rua Tamandaré Toledo",
+"rua": "Rua Professor Tamandaré Toledo",
+"num": "190"
+},
+"393": {
+"lat": -23.5553476,
+"lng": -46.6897408,
+"bairro": "Vila Madalena",
+"via": "Rua Wisard",
+"rua": "Rua Wisard",
+"num": ""
+},
+"399": {
+"lat": -23.5488198,
+"lng": -46.7037014,
+"bairro": "Vila Beatriz",
+"via": "Rua Vitorino de Carvalho",
+"rua": "Rua Vitorino de Carvalho",
+"num": ""
+},
+"400": {
+"lat": -23.5535279,
+"lng": -46.6905664,
+"bairro": "Vila Madalena",
+"via": "Rua Girassol",
+"rua": "Rua Girassol",
+"num": ""
+},
+"401": {
+"lat": -23.5613305,
+"lng": -46.6837058,
+"bairro": "Vila Madalena",
+"via": "Rua Joaquim Antunes",
+"rua": "Rua Joaquim Antunes",
+"num": ""
+},
+"404": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"411": {
+"lat": -23.5557551,
+"lng": -46.6903468,
+"bairro": "Vila Madalena",
+"via": "R.Fidalga",
+"rua": "Rua Fidalga",
+"num": ""
+},
+"422": {
+"lat": -23.5613478,
+"lng": -46.6784235,
+"bairro": "Vila Madalena",
+"via": "Rua Lisboa",
+"rua": "Rua Lisboa",
+"num": ""
+},
+"424": {
+"lat": -23.5613478,
+"lng": -46.6784235,
+"bairro": "Vila Madalena",
+"via": "Rua Lisboa",
+"rua": "Rua Lisboa",
+"num": ""
+},
+"443": {
+"lat": -23.56058,
+"lng": -46.6903252,
+"bairro": "Vila Madalena",
+"via": "Rua Inácio Pereira da Rocha",
+"rua": "Ô de Casa Hostel",
+"num": "385"
+},
+"444": {
+"lat": -23.56058,
+"lng": -46.6903252,
+"bairro": "Vila Madalena",
+"via": "Rua Inácio Pereira da Rocha",
+"rua": "Ô de Casa Hostel",
+"num": "385"
+},
+"445": {
+"lat": -23.56058,
+"lng": -46.6903252,
+"bairro": "Vila Madalena",
+"via": "Rua Inácio Pereira da Rocha",
+"rua": "Ô de Casa Hostel",
+"num": "385"
+},
+"460": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"492": {
+"lat": -23.5613305,
+"lng": -46.6837058,
+"bairro": "Vila Madalena",
+"via": "Rua Joaquim Antunes",
+"rua": "Rua Joaquim Antunes",
+"num": ""
+},
+"501": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"505": {
+"lat": -23.5613305,
+"lng": -46.6837058,
+"bairro": "Vila Madalena",
+"via": "Rua Joaquim Antunes",
+"rua": "Rua Joaquim Antunes",
+"num": ""
+},
+"511": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"547": {
+"lat": -23.5961565,
+"lng": -46.683629,
+"bairro": "Vila Olímpia",
+"via": "Rua Caetano Velasco",
+"rua": "Rua Caetano Velasco",
+"num": ""
+},
+"552": {
+"lat": -23.5622549,
+"lng": -46.6805211,
+"bairro": "Vila Madalena",
+"via": "Rua Francisco Leitão",
+"rua": "Rua Francisco Leitão",
+"num": ""
+},
+"555": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"556": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"561": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"563": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"564": {
+"lat": -23.5623146,
+"lng": -46.6997243,
+"bairro": "Vila Madalena",
+"via": "Rua Anna Campos Mellão",
+"rua": "Rua Anna Campos Mellão",
+"num": ""
+},
+"565": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"566": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"569": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"570": {
+"lat": -23.5506521,
+"lng": -46.6912313,
+"bairro": "Sumarezinho",
+"via": "Rua Harmonia",
+"rua": "Rua Harmonia",
+"num": ""
+},
+"594": {
+"lat": -23.5622549,
+"lng": -46.6805211,
+"bairro": "Vila Madalena",
+"via": "Rua Francisco Leitão",
+"rua": "Rua Francisco Leitão",
+"num": ""
+},
+"596": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"608": {
+"lat": -23.5540146,
+"lng": -46.7023475,
+"bairro": "Vila Beatriz",
+"via": "Praça Coronel Custódio Fernandes Pinheiro",
+"rua": "Praça Coronel Custódio Fernandes Pinheiro",
+"num": ""
+},
+"611": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"617": {
+"lat": -23.5883333,
+"lng": -46.6830827,
+"bairro": "Vila Olímpia",
+"via": "R.Lopes Neto",
+"rua": "Rua Lopes Neto",
+"num": "206"
+},
+"618": {
+"lat": -23.5507997,
+"lng": -46.655684,
+"bairro": "Consolação",
+"via": "Rua da Consolação",
+"rua": "Rua da Consolação",
+"num": ""
+},
+"619": {
+"lat": -23.5534293,
+"lng": -46.6886137,
+"bairro": "Vila Madalena",
+"via": "Rua Original",
+"rua": "Rua Original",
+"num": ""
+},
+"658": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": "149"
+},
+"661": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": ""
+},
+"662": {
+"lat": -23.5622549,
+"lng": -46.6805211,
+"bairro": "Vila Madalena",
+"via": "Rua Francisco Leitão",
+"rua": "Rua Francisco Leitão",
+"num": ""
+},
+"664": {
+"lat": -23.5799736,
+"lng": -46.680515,
+"bairro": "Jardim Europa",
+"via": "Rua Capitão Francisco Padilha",
+"rua": "Rua Capitão Francisco Padilha",
+"num": ""
+},
+"673": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"675": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"677": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": ""
+},
+"680": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"686": {
+"lat": -23.5557551,
+"lng": -46.6903468,
+"bairro": "Vila Madalena",
+"via": "Rua Fidalga",
+"rua": "Rua Fidalga",
+"num": ""
+},
+"695": {
+"lat": -23.5557551,
+"lng": -46.6903468,
+"bairro": "Vila Madalena",
+"via": "Rua Fidalga",
+"rua": "Rua Fidalga",
+"num": ""
+},
+"741": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"743": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"746": {
+"lat": -23.5605416,
+"lng": -46.7012401,
+"bairro": "Vila Beatriz",
+"via": "Avenida Professor Frederico Hermann Júnior",
+"rua": "Av. Prof. Frederico Hermann Júnior",
+"num": "555"
+},
+"777": {
+"lat": -23.5535279,
+"lng": -46.6905664,
+"bairro": "Vila Madalena",
+"via": "Rua Girassol",
+"rua": "Rua Girassol",
+"num": ""
+},
+"796": {
+"lat": -23.5557551,
+"lng": -46.6903468,
+"bairro": "Vila Madalena",
+"via": "Rua Fidalga",
+"rua": "Rua Fidalga",
+"num": ""
+},
+"800": {
+"lat": -23.5622549,
+"lng": -46.6805211,
+"bairro": "Vila Madalena",
+"via": "Rua Francisco Leitão",
+"rua": "Rua Francisco Leitão",
+"num": ""
+},
+"801": {
+"lat": -23.5525786,
+"lng": -46.6818477,
+"bairro": "Vila Madalena",
+"via": "Rua Cristiano Viana",
+"rua": "Rua Cristiano Viana",
+"num": ""
+},
+"808": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"810": {
+"lat": -23.5961565,
+"lng": -46.683629,
+"bairro": "Vila Olímpia",
+"via": "Rua Caetano Velasco",
+"rua": "Rua Caetano Velasco",
+"num": ""
+},
+"816": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": ""
+},
+"818": {
+"lat": -23.5553476,
+"lng": -46.6897408,
+"bairro": "Vila Madalena",
+"via": "Rua Wisard",
+"rua": "Rua Wisard",
+"num": ""
+},
+"820": {
+"lat": -23.5557551,
+"lng": -46.6903468,
+"bairro": "Vila Madalena",
+"via": "Rua Fidalga",
+"rua": "Rua Fidalga",
+"num": ""
+},
+"827": {
+"lat": -23.5525786,
+"lng": -46.6818477,
+"bairro": "Vila Madalena",
+"via": "Rua Cristiano Viana",
+"rua": "Rua Cristiano Viana",
+"num": ""
+},
+"834": {
+"lat": -23.5667335,
+"lng": -46.6964987,
+"bairro": "Vila Madalena",
+"via": "Rua Padre Carvalho",
+"rua": "Rua Padre Carvalho",
+"num": ""
+},
+"828": {
+"lat": -23.552213,
+"lng": -46.6880457,
+"bairro": "Vila Madalena",
+"via": "Rua Filinto de Almeida",
+"rua": "Rua Filinto de Almeida",
+"num": "149"
+},
+"538": {
+"lat": -23.567,
+"lng": -46.69,
+"bairro": "",
+"via": "Rua Por do Sol",
+"rua": "",
+"num": "",
+"approx": true
+},
+"359": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"844": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"845": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"846": {
+"lat": -23.5917837,
+"lng": -46.6812467,
+"bairro": "Vila Olímpia",
+"via": "Avenida Brigadeiro Faria Lima",
+"rua": "Avenida Brigadeiro Faria Lima",
+"num": "4100"
+},
+"847": {
+"lat": -23.5626761,
+"lng": -46.6791985,
+"bairro": "Vila Madalena",
+"via": "Rua Henrique Schaumann",
+"rua": "Rua Henrique Schaumann",
+"num": "567"
+},
+"103": {
+"lat": -23.4779321,
+"lng": -46.7123404,
+"bairro": "Pirituba",
+"via": "Rua Jenny Bonilha Costivelli",
+"rua": "Rua Jenny Bonilha Costivelli",
+"num": ""
+},
+"150": {
+"lat": -23.4968207,
+"lng": -46.748362,
+"bairro": "São Domingos",
+"via": "Rua Adalberto Melo Lucena",
+"rua": "Rua Adalberto Melo Lucena",
+"num": ""
+},
+"309": {
+"lat": -23.4538697,
+"lng": -46.7394489,
+"bairro": "Jaraguá",
+"via": "Rua Vicente Amato Sobrinho",
+"rua": "Rua Vicente Amato Sobrinho",
+"num": "61"
+},
+"363": {
+"lat": -23.4538697,
+"lng": -46.7394489,
+"bairro": "Jaraguá",
+"via": "Rua Vicente Amato Sobrinho",
+"rua": "Rua Vicente Amato Sobrinho",
+"num": "61"
+},
+"432": {
+"lat": -23.450258,
+"lng": -46.7318078,
+"bairro": "Parque Nações Unidas",
+"via": "Rua Jacintho Pereira",
+"rua": "Rua Jacintho Pereira",
+"num": ""
+},
+"434": {
+"lat": -23.450258,
+"lng": -46.7318078,
+"bairro": "Parque Nações Unidas",
+"via": "Rua Jacintho Pereira",
+"rua": "Rua Jacintho Pereira",
+"num": ""
+},
+"436": {
+"lat": -23.450258,
+"lng": -46.7318078,
+"bairro": "Parque Nações Unidas",
+"via": "Rua Jacintho Pereira",
+"rua": "Rua Jacintho Pereira",
+"num": ""
+},
+"440": {
+"lat": -23.450258,
+"lng": -46.7318078,
+"bairro": "Parque Nações Unidas",
+"via": "Rua Jacintho Pereira",
+"rua": "Rua Jacintho Pereira",
+"num": ""
+},
+"510": {
+"lat": -23.4850834,
+"lng": -46.7103403,
+"bairro": "Piqueri",
+"via": "Rua Nova Era",
+"rua": "Rua Nova Era",
+"num": ""
+},
+"621": {
+"lat": -23.4964506,
+"lng": -46.7208243,
+"bairro": "Piqueri",
+"via": "Praça Jardim Felicidade",
+"rua": "Praça Chaquib Fandi Kalil",
+"num": ""
+},
+"663": {
+"lat": -23.443655,
+"lng": -46.7128906,
+"bairro": "Jardim Pirituba",
+"via": "Rua Joaquim Pimentel",
+"rua": "Rua Joaquim Pimentel",
+"num": ""
+},
+"666": {
+"lat": -23.4951007,
+"lng": -46.7170752,
+"bairro": "Piqueri",
+"via": "Rua Bernardo Coelho",
+"rua": "Rua Bernardo Coelho",
+"num": ""
+},
+"684": {
+"lat": -23.4432786,
+"lng": -46.7349838,
+"bairro": "Parada de Taípas",
+"via": "Rua Angelo da Silva",
+"rua": "Rua Ângelo da Silva",
+"num": ""
+},
+"733": {
+"lat": -23.4428704,
+"lng": -46.7120505,
+"bairro": "Parada de Taípas",
+"via": "Travessa Lázaro Merono",
+"rua": "Travessa Lázaro Merono",
+"num": ""
+},
+"774": {
+"lat": -23.4850834,
+"lng": -46.7103403,
+"bairro": "Piqueri",
+"via": "Rua Nova Era",
+"rua": "Rua Nova Era",
+"num": ""
+},
+"75": {
+"lat": -23.4942011,
+"lng": -46.4328009,
+"bairro": "São Miguel",
+"via": "Rua Cumarú",
+"rua": "Rua Cumaru",
+"num": ""
+},
+"230": {
+"lat": -23.4969858,
+"lng": -46.428196,
+"bairro": "Jardim Ipê",
+"via": "Avenida Doutor José Aristodemos Pinotti",
+"rua": "Avenida Deputado Doutor José Aristodemo Pinotti",
+"num": ""
+},
+"315": {
+"lat": -23.4969858,
+"lng": -46.428196,
+"bairro": "Jardim Ipê",
+"via": "Avenida Doutor José Aristodemos Pinotti",
+"rua": "Avenida Deputado Doutor José Aristodemo Pinotti",
+"num": ""
+},
+"324": {
+"lat": -23.4986205,
+"lng": -46.4523708,
+"bairro": "Vila Jacuí",
+"via": "Praça Fortunato da Silveira",
+"rua": "Praça Fortunato da Silveira",
+"num": ""
+},
+"442": {
+"lat": -23.4986205,
+"lng": -46.4523708,
+"bairro": "Vila Jacuí",
+"via": "Praça Fortunato da Silveira",
+"rua": "Praça Fortunato da Silveira",
+"num": ""
+},
+"448": {
+"lat": -23.4986205,
+"lng": -46.4523708,
+"bairro": "Vila Jacuí",
+"via": "Praça Fortunato da Silveira",
+"rua": "Praça Fortunato da Silveira",
+"num": ""
+},
+"451": {
+"lat": -23.4986205,
+"lng": -46.4523708,
+"bairro": "Vila Jacuí",
+"via": "Praça Fortunato da Silveira",
+"rua": "Praça Fortunato da Silveira",
+"num": ""
+},
+"512": {
+"lat": -23.4986205,
+"lng": -46.4523708,
+"bairro": "Vila Jacuí",
+"via": "Praça Fortunato da Silveira",
+"rua": "Praça Fortunato da Silveira",
+"num": ""
+},
+"674": {
+"lat": -23.495,
+"lng": -46.445,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"729": {
+"lat": -23.5107459,
+"lng": -46.4767153,
+"bairro": "Limoeiro",
+"via": "Rua Agenor Rocha",
+"rua": "Rua Agenor Rocha",
+"num": ""
+},
+"749": {
+"lat": -23.4992877,
+"lng": -46.4300098,
+"bairro": "São Miguel",
+"via": "Rua José Ferreira Crespo",
+"rua": "Rua José Ferreira Crespo",
+"num": ""
+},
+"762": {
+"lat": -23.4910215,
+"lng": -46.4179144,
+"bairro": "Vila Grão Mogol",
+"via": "Rua Adão Manoel da Silva",
+"rua": "Rua Adão Manoel da Silva",
+"num": ""
+},
+"805": {
+"lat": -23.4841277,
+"lng": -46.3887359,
+"bairro": "Vila Aymoré",
+"via": "Rua Geraldo Machado",
+"rua": "Rua Geraldo Machado",
+"num": ""
+},
+"772": {
+"lat": -23.476131,
+"lng": -46.6268672,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": ""
+},
+"539": {
+"lat": -23.476131,
+"lng": -46.6268672,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": ""
+},
+"630": {
+"lat": -23.4881262,
+"lng": -46.6468795,
+"bairro": "Imirim",
+"via": "Rua Pedro Romero",
+"rua": "Rua Pedro Romero",
+"num": ""
+},
+"28": {
+"lat": -23.4933796,
+"lng": -46.6367493,
+"bairro": "Alto de Santana",
+"via": "Rua Santo Egídio",
+"rua": "Rua Santo Egidio",
+"num": ""
+},
+"95": {
+"lat": -23.479231,
+"lng": -46.6279638,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": "6600"
+},
+"125": {
+"lat": -23.5014951,
+"lng": -46.6363536,
+"bairro": "Santana",
+"via": "Rua Coronel Lúcio Rosales",
+"rua": "Rua Coronel Lúcio Rosales",
+"num": ""
+},
+"368": {
+"lat": -23.4793425,
+"lng": -46.628062,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": "6580"
+},
+"394": {
+"lat": -23.5014951,
+"lng": -46.6363536,
+"bairro": "Santana",
+"via": "Rua Coronel Lúcio Rosales",
+"rua": "Rua Coronel Lúcio Rosales",
+"num": ""
+},
+"412": {
+"lat": -23.476131,
+"lng": -46.6268672,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": ""
+},
+"416": {
+"lat": -23.4718604,
+"lng": -46.6370497,
+"bairro": "Lauzane Paulista",
+"via": "Praça Doutor Policarpo de Magalhães Viotti",
+"rua": "Praça Doutor Policarpo de Magalhães Viotti",
+"num": ""
+},
+"450": {
+"lat": -23.476131,
+"lng": -46.6268672,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": ""
+},
+"457": {
+"lat": -23.476131,
+"lng": -46.6268672,
+"bairro": "Vila Aurora",
+"via": "Avenida Engenheiro Caetano Álvares",
+"rua": "Avenida Engenheiro Caetano Alvares",
+"num": ""
+},
+"482": {
+"lat": -23.4950186,
+"lng": -46.6128364,
+"bairro": "Vila Paulicéia",
+"via": "Rua Viri",
+"rua": "Rua Viri",
+"num": ""
+},
+"573": {
+"lat": -23.4950186,
+"lng": -46.6128364,
+"bairro": "Vila Paulicéia",
+"via": "Rua Viri",
+"rua": "Rua Viri",
+"num": ""
+},
+"647": {
+"lat": -23.4918573,
+"lng": -46.6150506,
+"bairro": "Jardim São Paulo",
+"via": "Rua Castro Maia",
+"rua": "Rua Castro Maia",
+"num": ""
+},
+"713": {
+"lat": -23.4922872,
+"lng": -46.6278849,
+"bairro": "Alto de Santana",
+"via": "Praça Doutor Antônio Mercado",
+"rua": "Praça Doutor Antônio Mercado",
+"num": "20"
+},
+"728": {
+"lat": -23.4862766,
+"lng": -46.615169,
+"bairro": "Vila Paulicéia",
+"via": "Avenida Águas de São Pedro",
+"rua": "Avenida Águas de São Pedro",
+"num": ""
+},
+"815": {
+"lat": -23.5015371,
+"lng": -46.6272156,
+"bairro": "Santana",
+"via": "Rua Salete",
+"rua": "Rua Salete",
+"num": ""
+},
+"716": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"31": {
+"lat": -23.635,
+"lng": -46.695,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"152": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"156": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"303": {
+"lat": -23.6347777,
+"lng": -46.7123212,
+"bairro": "Granja Julieta",
+"via": "Rua Doutor Aramis Ataíde",
+"rua": "Rua Doutor Aramis Ataíde",
+"num": ""
+},
+"521": {
+"lat": -23.6608869,
+"lng": -46.693084,
+"bairro": "Jardim Marajoara",
+"via": "Rua Frei Canisio",
+"rua": "Rua Frei Canísio",
+"num": "30"
+},
+"558": {
+"lat": -23.6286384,
+"lng": -46.700248,
+"bairro": "Chácara Santo Antônio",
+"via": "Rua Amaro Guerra",
+"rua": "Rua Amaro Guerra",
+"num": ""
+},
+"574": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"604": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"614": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"622": {
+"lat": -23.6261843,
+"lng": -46.6698556,
+"bairro": "Brooklin Velho",
+"via": "Rua Cristóvão Pereira",
+"rua": "Rua Cristóvão Pereira",
+"num": ""
+},
+"797": {
+"lat": -23.6286384,
+"lng": -46.700248,
+"bairro": "Chácara Santo Antônio",
+"via": "Rua Amaro Guerra",
+"rua": "Rua Amaro Guerra",
+"num": ""
+},
+"832": {
+"lat": -23.6241779,
+"lng": -46.6709881,
+"bairro": "Brooklin Velho",
+"via": "Rua República do Iraque",
+"rua": "Rua República do Iraque",
+"num": ""
+},
+"683": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"678": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"812": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"814": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"848": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"849": {
+"lat": -23.6355542,
+"lng": -46.7174323,
+"bairro": "Granja Julieta",
+"via": "Rua Laguna",
+"rua": "Rua Laguna",
+"num": ""
+},
+"282": {
+"lat": -23.5981465,
+"lng": -46.4783623,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Domiziano Rossi",
+"rua": "Rua Domiziano Rossi",
+"num": ""
+},
+"405": {
+"lat": -23.6005067,
+"lng": -46.4631977,
+"bairro": "São Mateus",
+"via": "Rua Forte do Triunfo",
+"rua": "Rua Forte do Triunfo",
+"num": ""
+},
+"493": {
+"lat": -23.6005067,
+"lng": -46.4631977,
+"bairro": "São Mateus",
+"via": "Rua Forte do Triunfo",
+"rua": "Rua Forte do Triunfo",
+"num": ""
+},
+"509": {
+"lat": -23.6280595,
+"lng": -46.441693,
+"bairro": "São Rafael",
+"via": "Rua Cruzes de Pedra",
+"rua": "Rua Cruzes de Pedra",
+"num": ""
+},
+"516": {
+"lat": -23.5958067,
+"lng": -46.4812704,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Cônego José Maria Fernandes",
+"rua": "Rua Cônego José Maria Fernandes",
+"num": ""
+},
+"520": {
+"lat": -23.5895179,
+"lng": -46.483291,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Sebastião de Mendonça",
+"rua": "Rua Sebastião de Mendonça",
+"num": ""
+},
+"598": {
+"lat": -23.6329786,
+"lng": -46.4579153,
+"bairro": "São Rafael",
+"via": "Travessa Malva Pavão",
+"rua": "Travessa Malva Pavão",
+"num": "67"
+},
+"620": {
+"lat": -23.5958067,
+"lng": -46.4812704,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Cônego José Maria Fernandes",
+"rua": "Rua Cônego José Maria Fernandes",
+"num": ""
+},
+"724": {
+"lat": -23.6223239,
+"lng": -46.4394717,
+"bairro": "São Rafael",
+"via": "Rua de Servidão",
+"rua": "Rua de Servidão",
+"num": ""
+},
+"734": {
+"lat": -23.5969985,
+"lng": -46.4896991,
+"bairro": "Jardim Imperador",
+"via": "Rua Vercinio Pereira de Souza",
+"rua": "Rua Vercínio Pereira de Souza",
+"num": ""
+},
+"782": {
+"lat": -23.6007807,
+"lng": -46.4783256,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Carlos Vivaldi",
+"rua": "Rua Carlos Vivaldi",
+"num": ""
+},
+"793": {
+"lat": -23.6007807,
+"lng": -46.4783256,
+"bairro": "Loteamento Alameda do Carmo",
+"via": "Rua Carlos Vivaldi",
+"rua": "Rua Carlos Vivaldi",
+"num": ""
+},
+"403": {
+"lat": -23.6134208,
+"lng": -46.4862833,
+"bairro": "Sapopemba",
+"via": "Rua Charles Best",
+"rua": "Rua Armando Barbosa",
+"num": ""
+},
+"766": {
+"lat": -23.5881786,
+"lng": -46.5248379,
+"bairro": "Vila Bancária",
+"via": "Rua Estevão de Loreto",
+"rua": "Rua Estevão de Loreto",
+"num": ""
+},
+"806": {
+"lat": -23.5989148,
+"lng": -46.5233715,
+"bairro": "Vila Tolstói",
+"via": "Rua Carolina Maria de Jesus",
+"rua": "Rua Carolina Maria de Jesus",
+"num": ""
+},
+"813": {
+"lat": -23.6096133,
+"lng": -46.5199975,
+"bairro": "Iguaçu",
+"via": "Rua Marcondes Machado",
+"rua": "Rua Marcondes Machado",
+"num": "14"
+},
+"170": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"639": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"641": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"201": {
+"lat": -23.5536906,
+"lng": -46.6600747,
+"bairro": "Consolação",
+"via": "Rua da Consolação",
+"rua": "Rua da Consolação",
+"num": "2101"
+},
+"613": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"22": {
+"lat": -23.5453129,
+"lng": -46.6416952,
+"bairro": "República",
+"via": "Rua Sete de Abril",
+"rua": "Rua Sete de Abril",
+"num": ""
+},
+"24": {
+"lat": -23.5601826,
+"lng": -46.6453468,
+"bairro": "Morro dos Ingleses",
+"via": "Praça Dom Orione",
+"rua": "Praça Dom Orione",
+"num": ""
+},
+"62": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"34": {
+"lat": -23.5508658,
+"lng": -46.6422536,
+"bairro": "República",
+"via": "Praça General Craveiro Lopes",
+"rua": "Praça General Craveiro Lopes",
+"num": ""
+},
+"36": {
+"lat": -23.5556409,
+"lng": -46.6480884,
+"bairro": "Bixiga",
+"via": "Rua Manoel Dutra",
+"rua": "Rua Manoel Dutra",
+"num": ""
+},
+"39": {
+"lat": -23.5460543,
+"lng": -46.6351061,
+"bairro": "Glicério",
+"via": "Rua São Bento",
+"rua": "Rua São Bento",
+"num": ""
+},
+"43": {
+"lat": -23.5295465,
+"lng": -46.6373593,
+"bairro": "Bairro da Luz",
+"via": "Rua Correia de Melo",
+"rua": "Rua Correia de Melo",
+"num": ""
+},
+"207": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"47": {
+"lat": -23.5552371,
+"lng": -46.6352907,
+"bairro": "Glicério",
+"via": "Praça da Liberdade",
+"rua": "Praça da Liberdade",
+"num": ""
+},
+"54": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"55": {
+"lat": -23.5456482,
+"lng": -46.6345646,
+"bairro": "Glicério",
+"via": "Praça Antônio Prado",
+"rua": "Praça Antônio Prado",
+"num": ""
+},
+"57": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"60": {
+"lat": -23.5625071,
+"lng": -46.6212061,
+"bairro": "Cambuci",
+"via": "Largo do Cambuci",
+"rua": "Largo do Cambuci",
+"num": ""
+},
+"65": {
+"lat": -23.5236399,
+"lng": -46.6395772,
+"bairro": "Bairro da Luz",
+"via": "Rua Matarazzo",
+"rua": "Rua Matarazzo",
+"num": ""
+},
+"418": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"507": {
+"lat": -23.5428969,
+"lng": -46.6386512,
+"bairro": "República",
+"via": "Largo do Paissandu",
+"rua": "Largo do Paissandú",
+"num": ""
+},
+"72": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"73": {
+"lat": -23.5400727,
+"lng": -46.653164,
+"bairro": "Santa Cecília",
+"via": "Rua Martim Francisco",
+"rua": "Rua Martim Francisco",
+"num": ""
+},
+"76": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"276": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"81": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"88": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"92": {
+"lat": -23.5494127,
+"lng": -46.6349423,
+"bairro": "Glicério",
+"via": "Rua Quintino Bocaiuva",
+"rua": "Rua Quintino Bocaiuva",
+"num": ""
+},
+"80": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"96": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"98": {
+"lat": -23.5396024,
+"lng": -46.6515487,
+"bairro": "Santa Cecília",
+"via": "Rua Fortunato",
+"rua": "Rua Fortunato",
+"num": ""
+},
+"99": {
+"lat": -23.5396024,
+"lng": -46.6515487,
+"bairro": "Santa Cecília",
+"via": "Rua Fortunato",
+"rua": "Rua Fortunato",
+"num": ""
+},
+"127": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"101": {
+"lat": -23.5437391,
+"lng": -46.6455171,
+"bairro": "Vila Buarque",
+"via": "Rua Bento Freitas",
+"rua": "Rua Bento Freitas",
+"num": ""
+},
+"112": {
+"lat": -23.5400727,
+"lng": -46.653164,
+"bairro": "Santa Cecília",
+"via": "Rua Martim Francisco",
+"rua": "Rua Martim Francisco",
+"num": ""
+},
+"115": {
+"lat": -23.5442838,
+"lng": -46.6526487,
+"bairro": "Higienópolis",
+"via": "Rua General Jardim",
+"rua": "Rua General Jardim",
+"num": ""
+},
+"116": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"119": {
+"lat": -23.5462497,
+"lng": -46.6399461,
+"bairro": "República",
+"via": "Rua Conselheiro Crispiniano",
+"rua": "Rua Conselheiro Crispiniano",
+"num": ""
+},
+"122": {
+"lat": -23.5437391,
+"lng": -46.6455171,
+"bairro": "Vila Buarque",
+"via": "Rua Bento Freitas",
+"rua": "Rua Bento Freitas",
+"num": ""
+},
+"123": {
+"lat": -23.5294119,
+"lng": -46.652493,
+"bairro": "Campos Elísios",
+"via": "Rua Lopes de Oliveira",
+"rua": "Rua Lopes de Oliveira",
+"num": ""
+},
+"124": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"233": {
+"lat": -23.5349499,
+"lng": -46.6601573,
+"bairro": "Santa Cecília",
+"via": "Rua Conselheiro Brotero",
+"rua": "Rua Conselheiro Brotero",
+"num": ""
+},
+"130": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"131": {
+"lat": -23.5428969,
+"lng": -46.6386512,
+"bairro": "República",
+"via": "Largo do Paissandu",
+"rua": "Largo do Paissandú",
+"num": ""
+},
+"134": {
+"lat": -23.5408388,
+"lng": -46.6529159,
+"bairro": "Santa Cecília",
+"via": "Rua Aureliano Coutinho",
+"rua": "Rua Aureliano Coutinho",
+"num": ""
+},
+"136": {
+"lat": -23.5466548,
+"lng": -46.6421,
+"bairro": "República",
+"via": "Praça Dom José Gaspar",
+"rua": "Praça Dom José Gaspar",
+"num": ""
+},
+"138": {
+"lat": -23.5536906,
+"lng": -46.6600747,
+"bairro": "Consolação",
+"via": "Rua da Consolação",
+"rua": "Rua da Consolação",
+"num": "2101"
+},
+"140": {
+"lat": -23.5419059,
+"lng": -46.6437814,
+"bairro": "República",
+"via": "Avenida Vieira de Carvalho",
+"rua": "Avenida Vieira de Carvalho",
+"num": ""
+},
+"164": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"171": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"186": {
+"lat": -23.5298533,
+"lng": -46.6435438,
+"bairro": "Campos Elísios",
+"via": "Alameda Cleveland",
+"rua": "Alameda Cleveland",
+"num": ""
+},
+"200": {
+"lat": -23.5527629,
+"lng": -46.6440471,
+"bairro": "Vila Buarque",
+"via": "Rua São Domingos",
+"rua": "Rua São Domingos",
+"num": ""
+},
+"206": {
+"lat": -23.5574942,
+"lng": -46.6480148,
+"bairro": "Bixiga",
+"via": "Rua Coração da Europa",
+"rua": "Rua Coração da Europa",
+"num": ""
+},
+"63": {
+"lat": -23.5462797,
+"lng": -46.6412493,
+"bairro": "República",
+"via": "Rua Doutor Braulio Gomes",
+"rua": "Rua Doutor Bráulio Gomes",
+"num": ""
+},
+"209": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"210": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"46": {
+"lat": -23.5282697,
+"lng": -46.6563223,
+"bairro": "Campos Elísios",
+"via": "Rua Doutor Sérgio Meira",
+"rua": "Rua Doutor Sérgio Meira",
+"num": ""
+},
+"222": {
+"lat": -23.560958,
+"lng": -46.63485,
+"bairro": "Liberdade",
+"via": "Rua Galvão Bueno",
+"rua": "Rua Galvão Bueno",
+"num": ""
+},
+"227": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"312": {
+"lat": -23.5396024,
+"lng": -46.6515487,
+"bairro": "Santa Cecília",
+"via": "Rua Fortunato",
+"rua": "Rua Fortunato",
+"num": ""
+},
+"221": {
+"lat": -23.560958,
+"lng": -46.63485,
+"bairro": "Liberdade",
+"via": "Rua Galvão Bueno",
+"rua": "Rua Galvão Bueno",
+"num": ""
+},
+"100": {
+"lat": -23.5400727,
+"lng": -46.653164,
+"bairro": "Santa Cecília",
+"via": "Rua Martim Francisco",
+"rua": "Rua Martim Francisco",
+"num": ""
+},
+"238": {
+"lat": -23.5437391,
+"lng": -46.6455171,
+"bairro": "Vila Buarque",
+"via": "Rua Bento Freitas",
+"rua": "Rua Bento Freitas",
+"num": ""
+},
+"242": {
+"lat": -23.5313424,
+"lng": -46.65256,
+"bairro": "Campos Elísios",
+"via": "Rua Vitorino Carmilo",
+"rua": "Rua Vitorino Carmilo",
+"num": ""
+},
+"245": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"247": {
+"lat": -23.5572673,
+"lng": -46.6436262,
+"bairro": "Bixiga",
+"via": "Rua Maria José",
+"rua": "Rua Maria José",
+"num": ""
+},
+"249": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça da República",
+"rua": "Praça da República",
+"num": ""
+},
+"252": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"267": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"455": {
+"lat": -23.5400727,
+"lng": -46.653164,
+"bairro": "Santa Cecília",
+"via": "Rua Martim Francisco",
+"rua": "Rua Martim Francisco",
+"num": ""
+},
+"273": {
+"lat": -23.5473904,
+"lng": -46.6342256,
+"bairro": "Glicério",
+"via": "R.Quinze de novembro",
+"rua": "Rua Quinze de Novembro",
+"num": ""
+},
+"269": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"278": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"279": {
+"lat": -23.5339468,
+"lng": -46.6551696,
+"bairro": "Santa Cecília",
+"via": "Praça Marechal Deodoro",
+"rua": "Elevado Presidente João Goulart",
+"num": ""
+},
+"289": {
+"lat": -23.5407314,
+"lng": -46.6547408,
+"bairro": "Santa Cecília",
+"via": "Rua Barão de Tatui",
+"rua": "Rua Barão de Tatuí",
+"num": ""
+},
+"292": {
+"lat": -23.5579071,
+"lng": -46.6443752,
+"bairro": "Bixiga",
+"via": "Rua Conselheiro Ramalho",
+"rua": "Rua Conselheiro Ramalho",
+"num": ""
+},
+"293": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça da República",
+"rua": "Praça da República",
+"num": ""
+},
+"302": {
+"lat": -23.5285515,
+"lng": -46.6575431,
+"bairro": "Campos Elísios",
+"via": "Rua Barra funda",
+"rua": "Rua Barra Funda",
+"num": ""
+},
+"306": {
+"lat": -23.5215188,
+"lng": -46.6567546,
+"bairro": "Campos Elísios",
+"via": "Rua Padre Luis Alves de Siqueira",
+"rua": "Rua Padre Luís Alves de Siqueira",
+"num": ""
+},
+"310": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"32": {
+"lat": -23.5541483,
+"lng": -46.6475142,
+"bairro": "Bixiga",
+"via": "Rua Santo Antônio",
+"rua": "Rua Santo Antônio",
+"num": ""
+},
+"317": {
+"lat": -23.5388192,
+"lng": -46.6532021,
+"bairro": "Santa Cecília",
+"via": "Rua Imaculada Conceição",
+"rua": "Rua Imaculada Conceição",
+"num": ""
+},
+"228": {
+"lat": -23.5268132,
+"lng": -46.6601348,
+"bairro": "Barra Funda",
+"via": "Rua Barra Funda",
+"rua": "Fabrique",
+"num": "1071"
+},
+"337": {
+"lat": -23.5345066,
+"lng": -46.6510146,
+"bairro": "Campos Elísios",
+"via": "Rua Apa",
+"rua": "Rua Apa",
+"num": ""
+},
+"341": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"342": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"343": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"345": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"346": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"348": {
+"lat": -23.5285515,
+"lng": -46.6575431,
+"bairro": "Campos Elísios",
+"via": "Rua Barra Funda",
+"rua": "Rua Barra Funda",
+"num": ""
+},
+"335": {
+"lat": -23.5285515,
+"lng": -46.6575431,
+"bairro": "Campos Elísios",
+"via": "Rua Barra Funda",
+"rua": "Rua Barra Funda",
+"num": ""
+},
+"364": {
+"lat": -23.5552635,
+"lng": -46.6420296,
+"bairro": "República",
+"via": "Rua Jaceguai",
+"rua": "Rua Jaceguaí",
+"num": ""
+},
+"366": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"371": {
+"lat": -23.5579071,
+"lng": -46.6443752,
+"bairro": "Bixiga",
+"via": "Rua Conselheiro Ramalho",
+"rua": "Rua Conselheiro Ramalho",
+"num": ""
+},
+"372": {
+"lat": -23.5462453,
+"lng": -46.6334888,
+"bairro": "Glicério",
+"via": "Rua Boa Vista",
+"rua": "Rua Boa Vista",
+"num": ""
+},
+"376": {
+"lat": -23.5398554,
+"lng": -46.6534661,
+"bairro": "Santa Cecília",
+"via": "Rua Baronesa de Itu",
+"rua": "Rua Baronesa de Itu",
+"num": "42"
+},
+"377": {
+"lat": -23.5557767,
+"lng": -46.640972,
+"bairro": "Bixiga",
+"via": "Rua Professor Laerte Ramos de Carvalho",
+"rua": "Rua Professor Laerte Ramos de Carvalho",
+"num": ""
+},
+"381": {
+"lat": -23.5575802,
+"lng": -46.6437741,
+"bairro": "Bixiga",
+"via": "Rua Conselheiro Carrão",
+"rua": "Rua Conselheiro Carrão",
+"num": ""
+},
+"383": {
+"lat": -23.5400727,
+"lng": -46.653164,
+"bairro": "Santa Cecília",
+"via": "Rua Martim Francisco",
+"rua": "Rua Martim Francisco",
+"num": ""
+},
+"396": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"397": {
+"lat": -23.5293571,
+"lng": -46.6399919,
+"bairro": "Bairro da Luz",
+"via": "Rua José Paulino",
+"rua": "Rua José Paulino",
+"num": "577"
+},
+"402": {
+"lat": -23.559551,
+"lng": -46.6495906,
+"bairro": "Morro dos Ingleses",
+"via": "Rua Rocha",
+"rua": "Rua Rocha",
+"num": ""
+},
+"408": {
+"lat": -23.5465373,
+"lng": -46.6461043,
+"bairro": "Vila Buarque",
+"via": "Rua Dr.Teodoro Baima",
+"rua": "Rua Doutor Teodoro Baima",
+"num": ""
+},
+"410": {
+"lat": -23.5428969,
+"lng": -46.6386512,
+"bairro": "República",
+"via": "Largo do Paissandu",
+"rua": "Largo do Paissandú",
+"num": ""
+},
+"413": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"414": {
+"lat": -23.5203482,
+"lng": -46.6556049,
+"bairro": "Campos Elísios",
+"via": "Rua dos Americanos",
+"rua": "Rua dos Americanos",
+"num": ""
+},
+"417": {
+"lat": -23.5322591,
+"lng": -46.6560482,
+"bairro": "Barra Funda",
+"via": "Rua Lopes de Oliveira",
+"rua": "Rua Lopes de Oliveira",
+"num": "610"
+},
+"236": {
+"lat": -23.5418282,
+"lng": -46.6421728,
+"bairro": "República",
+"via": "Rua Pedro Américo",
+"rua": "Rua Pedro Américo",
+"num": ""
+},
+"423": {
+"lat": -23.5345066,
+"lng": -46.6510146,
+"bairro": "Campos Elísios",
+"via": "Rua Apa",
+"rua": "Rua Apa",
+"num": "50"
+},
+"426": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça República",
+"rua": "Praça da República",
+"num": ""
+},
+"435": {
+"lat": -23.5452769,
+"lng": -46.6503048,
+"bairro": "Higienópolis",
+"via": "Rua Doutor Vila Nova",
+"rua": "Rua Doutor Vila Nova",
+"num": ""
+},
+"449": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"93": {
+"lat": -23.5349499,
+"lng": -46.6601573,
+"bairro": "Santa Cecília",
+"via": "Rua Conselheiro Brotero",
+"rua": "Rua Conselheiro Brotero",
+"num": ""
+},
+"458": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"461": {
+"lat": -23.5446399,
+"lng": -46.6466036,
+"bairro": "Vila Buarque",
+"via": "Rua Rego Freitas",
+"rua": "Rua Rego Freitas",
+"num": ""
+},
+"468": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"472": {
+"lat": -23.5387796,
+"lng": -46.659076,
+"bairro": "Santa Cecília",
+"via": "Rua Baronesa de Itu",
+"rua": "Rua Baronesa de Itu",
+"num": ""
+},
+"473": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"474": {
+"lat": -23.5407314,
+"lng": -46.6547408,
+"bairro": "Santa Cecília",
+"via": "Rua Barão de Tatuí",
+"rua": "Rua Barão de Tatuí",
+"num": ""
+},
+"475": {
+"lat": -23.5460543,
+"lng": -46.6351061,
+"bairro": "Glicério",
+"via": "Rua São Bento",
+"rua": "Rua São Bento",
+"num": ""
+},
+"486": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"489": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"500": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça da República",
+"rua": "Praça da República",
+"num": ""
+},
+"504": {
+"lat": -23.5293571,
+"lng": -46.6399919,
+"bairro": "Bairro da Luz",
+"via": "Rua José Paulino",
+"rua": "Rua José Paulino",
+"num": "577"
+},
+"528": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"530": {
+"lat": -23.5419059,
+"lng": -46.6437814,
+"bairro": "República",
+"via": "Avenida Vieira de Carvalho",
+"rua": "Avenida Vieira de Carvalho",
+"num": ""
+},
+"531": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"532": {
+"lat": -23.5601826,
+"lng": -46.6453468,
+"bairro": "Morro dos Ingleses",
+"via": "Praça Dom Orione",
+"rua": "Praça Dom Orione",
+"num": ""
+},
+"550": {
+"lat": -23.5557971,
+"lng": -46.6346419,
+"bairro": "Glicério",
+"via": "Beco dos Aflitos",
+"rua": "Rua dos Aflitos",
+"num": ""
+},
+"535": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"536": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"537": {
+"lat": -23.5339468,
+"lng": -46.6551696,
+"bairro": "Santa Cecília",
+"via": "Praça Marechal Deodoro",
+"rua": "Elevado Presidente João Goulart",
+"num": ""
+},
+"540": {
+"lat": -23.5601826,
+"lng": -46.6453468,
+"bairro": "Morro dos Ingleses",
+"via": "Praça Dom Orione",
+"rua": "Praça Dom Orione",
+"num": ""
+},
+"546": {
+"lat": -23.5490105,
+"lng": -46.6321937,
+"bairro": "Glicério",
+"via": "Rua Roberto Simonsen",
+"rua": "Rua Roberto Simonsen",
+"num": ""
+},
+"533": {
+"lat": -23.5452769,
+"lng": -46.6503048,
+"bairro": "Higienópolis",
+"via": "Rua Doutor Vila Nova",
+"rua": "Rua Doutor Vila Nova",
+"num": ""
+},
+"567": {
+"lat": -23.5453556,
+"lng": -46.6499878,
+"bairro": "Higienópolis",
+"via": "Rua Major Sertório",
+"rua": "Rua Major Sertório",
+"num": ""
+},
+"575": {
+"lat": -23.5597281,
+"lng": -46.6441467,
+"bairro": "Bixiga",
+"via": "Rua Fortaleza",
+"rua": "Rua Fortaleza",
+"num": ""
+},
+"577": {
+"lat": -23.5449466,
+"lng": -46.643246,
+"bairro": "República",
+"via": "Avenida Sao Luis",
+"rua": "Avenida São Luís",
+"num": ""
+},
+"578": {
+"lat": -23.5349499,
+"lng": -46.6601573,
+"bairro": "Santa Cecília",
+"via": "Rua Conselheiro Brotero",
+"rua": "Rua Conselheiro Brotero",
+"num": ""
+},
+"580": {
+"lat": -23.5428969,
+"lng": -46.6386512,
+"bairro": "República",
+"via": "Largo do Paissandu",
+"rua": "Largo do Paissandú",
+"num": ""
+},
+"585": {
+"lat": -23.5440188,
+"lng": -46.6372918,
+"bairro": "República",
+"via": "Avenida São João",
+"rua": "Avenida São João",
+"num": ""
+},
+"586": {
+"lat": -23.5462453,
+"lng": -46.6334888,
+"bairro": "Glicério",
+"via": "Rua Boa Vista",
+"rua": "Rua Boa Vista",
+"num": ""
+},
+"588": {
+"lat": -23.5466548,
+"lng": -46.6421,
+"bairro": "República",
+"via": "Praça Dom José Gaspar",
+"rua": "Praça Dom José Gaspar",
+"num": ""
+},
+"595": {
+"lat": -23.5462453,
+"lng": -46.6334888,
+"bairro": "Glicério",
+"via": "Rua Boa Vista",
+"rua": "Rua Boa Vista",
+"num": ""
+},
+"600": {
+"lat": -23.5293571,
+"lng": -46.6399919,
+"bairro": "Bairro da Luz",
+"via": "Rua José Paulino",
+"rua": "Rua José Paulino",
+"num": "577"
+},
+"601": {
+"lat": -23.5337276,
+"lng": -46.6523013,
+"bairro": "Campos Elísios",
+"via": "Praça Olavo Bilac",
+"rua": "Praça Olavo Bilac",
+"num": ""
+},
+"602": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"603": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"605": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"606": {
+"lat": -23.5442838,
+"lng": -46.6526487,
+"bairro": "Higienópolis",
+"via": "Rua General Jardim",
+"rua": "Rua General Jardim",
+"num": ""
+},
+"625": {
+"lat": -23.5428969,
+"lng": -46.6386512,
+"bairro": "República",
+"via": "Largo do Paissandu",
+"rua": "Largo do Paissandú",
+"num": ""
+},
+"636": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"638": {
+"lat": -23.5622464,
+"lng": -46.6490193,
+"bairro": "Morro dos Ingleses",
+"via": "Rua Almirante Marques Leão",
+"rua": "Rua Almirante Marques de Leão",
+"num": ""
+},
+"643": {
+"lat": -23.5306802,
+"lng": -46.6571097,
+"bairro": "Santa Cecília",
+"via": "Rua Brigadeiro Galvão",
+"rua": "Rua Brigadeiro Galvão",
+"num": ""
+},
+"645": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"648": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"679": {
+"lat": -23.5557767,
+"lng": -46.640972,
+"bairro": "Bixiga",
+"via": "Rua Professor Laerte Ramos de Carvalho",
+"rua": "Rua Professor Laerte Ramos de Carvalho",
+"num": ""
+},
+"681": {
+"lat": -23.560958,
+"lng": -46.63485,
+"bairro": "Liberdade",
+"via": "Rua Galvão Bueno",
+"rua": "Rua Galvão Bueno",
+"num": ""
+},
+"693": {
+"lat": -23.5466548,
+"lng": -46.6421,
+"bairro": "República",
+"via": "Praça Dom José Gaspar",
+"rua": "Praça Dom José Gaspar",
+"num": ""
+},
+"697": {
+"lat": -23.5552635,
+"lng": -46.6420296,
+"bairro": "República",
+"via": "Rua Jaceguai",
+"rua": "Rua Jaceguaí",
+"num": ""
+},
+"701": {
+"lat": -23.5387796,
+"lng": -46.659076,
+"bairro": "Santa Cecília",
+"via": "Rua Baronesa de Itu",
+"rua": "Rua Baronesa de Itu",
+"num": ""
+},
+"702": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"705": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"706": {
+"lat": -23.5552635,
+"lng": -46.6420296,
+"bairro": "República",
+"via": "Rua Jaceguai",
+"rua": "Rua Jaceguaí",
+"num": ""
+},
+"708": {
+"lat": -23.5552635,
+"lng": -46.6420296,
+"bairro": "República",
+"via": "Rua Jaceguai",
+"rua": "Rua Jaceguaí",
+"num": ""
+},
+"709": {
+"lat": -23.5552635,
+"lng": -46.6420296,
+"bairro": "República",
+"via": "Rua Jaceguai",
+"rua": "Rua Jaceguaí",
+"num": ""
+},
+"711": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"712": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"714": {
+"lat": -23.5617672,
+"lng": -46.6459147,
+"bairro": "Morro dos Ingleses",
+"via": "Escadaria do Bexiga",
+"rua": "Escadaria do Bexiga",
+"num": ""
+},
+"715": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"717": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"718": {
+"lat": -23.5565675,
+"lng": -46.6454355,
+"bairro": "Bixiga",
+"via": "Rua Rui Barbosa",
+"rua": "Rua Rui Barbosa",
+"num": ""
+},
+"722": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça da República",
+"rua": "Praça da República",
+"num": ""
+},
+"735": {
+"lat": -23.5419059,
+"lng": -46.6437814,
+"bairro": "República",
+"via": "Avenida Vieira de Carvalho",
+"rua": "Avenida Vieira de Carvalho",
+"num": ""
+},
+"737": {
+"lat": -23.5285515,
+"lng": -46.6575431,
+"bairro": "Campos Elísios",
+"via": "Rua Barra Funda",
+"rua": "Rua Barra Funda",
+"num": ""
+},
+"739": {
+"lat": -23.5301066,
+"lng": -46.6593433,
+"bairro": "Santa Cecília",
+"via": "R.Camarajibe",
+"rua": "Rua Camarajibe",
+"num": ""
+},
+"745": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"748": {
+"lat": -23.5677353,
+"lng": -46.6224807,
+"bairro": "Cambuci",
+"via": "R.Hermínio Lemos",
+"rua": "Rua Hermínio Lemos",
+"num": ""
+},
+"755": {
+"lat": -23.5553074,
+"lng": -46.6573215,
+"bairro": "Consolação",
+"via": "Rua Augusta",
+"rua": "Rua Augusta",
+"num": "1300"
+},
+"757": {
+"lat": -23.5431712,
+"lng": -46.6425205,
+"bairro": "República",
+"via": "Praça da República",
+"rua": "Praça da República",
+"num": ""
+},
+"761": {
+"lat": -23.5339468,
+"lng": -46.6551696,
+"bairro": "Santa Cecília",
+"via": "Praça Marechal Deodoro",
+"rua": "Elevado Presidente João Goulart",
+"num": ""
+},
+"763": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"775": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"785": {
+"lat": -23.54113,
+"lng": -46.6469615,
+"bairro": "Campos Elísios",
+"via": "Largo do Arouche",
+"rua": "Largo do Arouche",
+"num": ""
+},
+"786": {
+"lat": -23.556508,
+"lng": -46.6485906,
+"bairro": "Bixiga",
+"via": "Rua São Vicente",
+"rua": "Rua São Vicente",
+"num": ""
+},
+"791": {
+"lat": -23.5581099,
+"lng": -46.646476,
+"bairro": "Bixiga",
+"via": "Rua Treze de Maio",
+"rua": "Rua Treze de Maio",
+"num": ""
+},
+"821": {
+"lat": -23.5290144,
+"lng": -46.6515735,
+"bairro": "Campos Elísios",
+"via": "Alameda Barão de Limeira",
+"rua": "Alameda Barão de Limeira",
+"num": "1524"
+},
+"822": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"823": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"825": {
+"lat": -23.560958,
+"lng": -46.63485,
+"bairro": "Liberdade",
+"via": "Rua Galvão Bueno",
+"rua": "Rua Galvão Bueno",
+"num": ""
+},
+"831": {
+"lat": -23.5386273,
+"lng": -46.6431718,
+"bairro": "Santa Ifigênia",
+"via": "Rua General Osorio",
+"rua": "Rua General Osório",
+"num": ""
+},
+"833": {
+"lat": -23.5306802,
+"lng": -46.6571097,
+"bairro": "Santa Cecília",
+"via": "Rua Brigadeiro Galvão",
+"rua": "Rua Brigadeiro Galvão",
+"num": ""
+},
+"835": {
+"lat": -23.5405392,
+"lng": -46.6377513,
+"bairro": "Santa Ifigênia",
+"via": "Avenida Ipiranga",
+"rua": "Avenida Ipiranga",
+"num": ""
+},
+"839": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"840": {
+"lat": -23.5480201,
+"lng": -46.6330228,
+"bairro": "Glicério",
+"via": "Pateo do Colegio",
+"rua": "Pateo do Collegio",
+"num": ""
+},
+"841": {
+"lat": -23.5466548,
+"lng": -46.6421,
+"bairro": "República",
+"via": "Praça Dom José Gaspar",
+"rua": "Praça Dom José Gaspar",
+"num": ""
+},
+"615": {
+"lat": -23.5293571,
+"lng": -46.6399919,
+"bairro": "Bairro da Luz",
+"via": "Rua José Paulino",
+"rua": "Rua José Paulino",
+"num": "577"
+},
+"160": {
+"lat": -23.5396024,
+"lng": -46.6515487,
+"bairro": "Santa Cecília",
+"via": "Rua Fortunato",
+"rua": "Rua Fortunato",
+"num": ""
+},
+"851": {
+"lat": -23.5568602,
+"lng": -46.6614121,
+"bairro": "Consolação",
+"via": "Avenida Paulista",
+"rua": "Avenida Paulista",
+"num": ""
+},
+"70": {
+"lat": -23.4953978,
+"lng": -46.6054204,
+"bairro": "Vila Isolina Mazzei",
+"via": "Rua Quedas",
+"rua": "Rua Quedas",
+"num": "500"
+},
+"97": {
+"lat": -23.5104857,
+"lng": -46.5946496,
+"bairro": "Jardim Japão",
+"via": "Praça Dos Trotadores",
+"rua": "Praça dos Trotadores",
+"num": ""
+},
+"462": {
+"lat": -23.4978535,
+"lng": -46.5763904,
+"bairro": "Jardim Japão",
+"via": "Rua Kobe",
+"rua": "Rua Kobe",
+"num": ""
+},
+"465": {
+"lat": -23.4978535,
+"lng": -46.5763904,
+"bairro": "Jardim Japão",
+"via": "Rua Kobe",
+"rua": "Rua Kobe",
+"num": ""
+},
+"616": {
+"lat": -23.5172864,
+"lng": -46.6114002,
+"bairro": "Bairro da Coroa",
+"via": "Rua Amazonas da Silva",
+"rua": "Rua Amazonas da Silva",
+"num": ""
+},
+"660": {
+"lat": -23.5104857,
+"lng": -46.5946496,
+"bairro": "Jardim Japão",
+"via": "Praça Dos Trotadores",
+"rua": "Praça dos Trotadores",
+"num": ""
+},
+"769": {
+"lat": -23.5068217,
+"lng": -46.6069816,
+"bairro": "Bairro da Coroa",
+"via": "Rua Marieta da Silva",
+"rua": "Rua Marieta da Silva",
+"num": ""
+},
+"157": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"690": {
+"lat": -23.6124822,
+"lng": -46.6373193,
+"bairro": "Chácara Inglesa",
+"via": "Rua Gravi",
+"rua": "Rua Gravi",
+"num": ""
+},
+"691": {
+"lat": -23.5896328,
+"lng": -46.640393,
+"bairro": "Vila Mariana",
+"via": "Rua Doutor Álvaro Alvim",
+"rua": "Rua Doutor Álvaro Alvim",
+"num": ""
+},
+"653": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"758": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"52": {
+"lat": -23.5972049,
+"lng": -46.6412988,
+"bairro": "Vila Clementino",
+"via": "Rua Marselhesa",
+"rua": "Rua Marselhesa",
+"num": ""
+},
+"59": {
+"lat": -23.5972049,
+"lng": -46.6412988,
+"bairro": "Vila Clementino",
+"via": "Rua Marselhesa",
+"rua": "Rua Marselhesa",
+"num": ""
+},
+"84": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"86": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"87": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"107": {
+"lat": -23.6040893,
+"lng": -46.6312208,
+"bairro": "Chácara Inglesa",
+"via": "Rua Luís Góis",
+"rua": "Rua Luis Góis",
+"num": ""
+},
+"109": {
+"lat": -23.5794697,
+"lng": -46.6327239,
+"bairro": "Jardim da Glória",
+"via": "Praça Rosa Alves da Silva",
+"rua": "Praça Rosa Alves da Silva",
+"num": ""
+},
+"110": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"117": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"128": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"144": {
+"lat": -23.6183696,
+"lng": -46.6535057,
+"bairro": "Planalto Paulista",
+"via": "Alameda dos Guaicanas",
+"rua": "Alameda dos Guaicanãs",
+"num": ""
+},
+"145": {
+"lat": -23.5834974,
+"lng": -46.6508954,
+"bairro": "Moema",
+"via": "Rua Caravelas",
+"rua": "Rua Caravelas",
+"num": ""
+},
+"147": {
+"lat": -23.5896328,
+"lng": -46.640393,
+"bairro": "Vila Mariana",
+"via": "Rua Doutor Álvaro Alvim",
+"rua": "Rua Doutor Álvaro Alvim",
+"num": ""
+},
+"148": {
+"lat": -23.5896328,
+"lng": -46.640393,
+"bairro": "Vila Mariana",
+"via": "Rua Doutor Álvaro Alvim",
+"rua": "Rua Doutor Álvaro Alvim",
+"num": ""
+},
+"149": {
+"lat": -23.5819843,
+"lng": -46.6453185,
+"bairro": "Paraíso",
+"via": "Rua Pelotas",
+"rua": "Rua Pelotas",
+"num": "500"
+},
+"175": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"177": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"198": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"231": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"248": {
+"lat": -23.610223,
+"lng": -46.6465227,
+"bairro": "Mirandópolis",
+"via": "Avenida Odila",
+"rua": "Avenida Odila",
+"num": ""
+},
+"319": {
+"lat": -23.5999289,
+"lng": -46.6487911,
+"bairro": "Mirandópolis",
+"via": "Rua Agostinho Rodrigues Filho",
+"rua": "Rua Agostinho Rodrigues Filho",
+"num": ""
+},
+"331": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"332": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"333": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"334": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"388": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"415": {
+"lat": -23.609023,
+"lng": -46.6582203,
+"bairro": "Indianópolis",
+"via": "Avenida Jurema",
+"rua": "Avenida Jurema",
+"num": ""
+},
+"421": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"425": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"429": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"433": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"481": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"483": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"484": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"488": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"491": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"494": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"497": {
+"lat": -23.5822445,
+"lng": -46.6567033,
+"bairro": "Moema",
+"via": "Avenida Pedro Álvares Cabral",
+"rua": "Avenida Pedro Álvares Cabral",
+"num": ""
+},
+"544": {
+"lat": -23.5831947,
+"lng": -46.6299076,
+"bairro": "Jardim da Glória",
+"via": "Rua Dona Brigida",
+"rua": "Rua Dona Brígida",
+"num": ""
+},
+"548": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"667": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"707": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"742": {
+"lat": -23.5922013,
+"lng": -46.624503,
+"bairro": "Jardim Vila Mariana",
+"via": "Rua Garapeba",
+"rua": "Rua Garapeba",
+"num": ""
+},
+"767": {
+"lat": -23.5932137,
+"lng": -46.6511923,
+"bairro": "Indianópolis",
+"via": "Rua Leopoldo de Bulhões",
+"rua": "Rua Leopoldo de Bulhões",
+"num": ""
+},
+"768": {
+"lat": -23.5932137,
+"lng": -46.6511923,
+"bairro": "Indianópolis",
+"via": "Rua Leopoldo de Bulhões",
+"rua": "Rua Leopoldo de Bulhões",
+"num": ""
+},
+"781": {
+"lat": -23.595,
+"lng": -46.64,
+"bairro": "",
+"via": "",
+"rua": "",
+"num": "",
+"approx": true
+},
+"807": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"830": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"838": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"850": {
+"lat": -23.5982925,
+"lng": -46.6708829,
+"bairro": "Indianópolis",
+"via": "Avenida Helio Pellegrino",
+"rua": "Avenida Hélio Pellegrino",
+"num": "200"
+},
+"266": {
+"lat": -23.5857405,
+"lng": -46.577142,
+"bairro": "Parque Vila Prudente",
+"via": "Rua José dos Reis",
+"rua": "Rua José dos Reis",
+"num": ""
+},
+"654": {
+"lat": -23.5857405,
+"lng": -46.577142,
+"bairro": "Parque Vila Prudente",
+"via": "Rua José dos Reis",
+"rua": "Rua José dos Reis",
+"num": ""
+},
+"751": {
+"lat": -23.561156,
+"lng": -46.5661434,
+"bairro": "Chácara Mafalda",
+"via": "Avenida Vereador Abel Ferreira",
+"rua": "Avenida Vereador Abel Ferreira",
+"num": "1250"
+}
+}

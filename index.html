@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bloco a Bloco SP · Guia dos blocos do Carnaval de rua de São Paulo</title>
+<meta name="description" content="Todos os blocos do Carnaval de rua de São Paulo 2027 num lugar só. Filtre por zona, bairro, categoria e ritmo, avalie os blocos e monte seu roteiro com a rota a pé ou de transporte público.">
+<meta property="og:title" content="Bloco a Bloco SP">
+<meta property="og:description" content="Todos os blocos do Carnaval de rua de SP. Monte seu roteiro com rota a pé e de metrô.">
+<meta property="og:image" content="assets/logo-completo.png">
+<meta name="theme-color" content="#E8336D">
+<link rel="icon" href="assets/favicon.png">
+<script>
+// aplica o tema antes de desenhar a página
+try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@600;800&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.css">
+<link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#blocos" aria-label="Bloco a Bloco SP, início">
+      <span class="sticker"><img src="assets/logo-mark.png" alt="" width="44" height="44"></span>
+      <span class="word">Bloco a Bloco <b>SP</b></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#blocos" data-nav="blocos">Blocos</a>
+      <a href="#roteiro" data-nav="roteiro"><span class="long">Meu roteiro</span><span class="short">Roteiro</span> <span class="badge" id="cnt">0</span></a>
+      <a href="#sobre" data-nav="sobre">Sobre</a>
+    </nav>
+    <button class="icon-btn" id="tema" type="button" aria-label="Alternar tema claro e escuro">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ========== BLOCOS ========== -->
+<section id="v-blocos" class="view">
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <h1><span id="total">780</span> blocos.<br>Um roteiro só seu.</h1>
+        <p>A lista oficial do Carnaval de rua de São Paulo 2027, separada por zona, bairro, categoria e ritmo. Escolha seus blocos e veja como ir de um para o outro a pé ou de metrô e trem.</p>
+      </div>
+      <div class="periods" id="periods"></div>
+    </div>
+    <div class="confetti" aria-hidden="true"></div>
+  </div>
+
+  <div class="filters" id="filters">
+    <div class="wrap">
+      <div class="frow main">
+        <label class="search"><span class="sr">Buscar</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="q" type="search" placeholder="Buscar bloco, rua ou bairro" autocomplete="off">
+        </label>
+        <select id="fday" aria-label="Dia"></select>
+        <select id="fritmo" aria-label="Ritmo"></select>
+        <select id="fbairro" aria-label="Bairro"></select>
+        <select id="sort" aria-label="Ordenar">
+          <option value="hora">Ordenar por dia e hora</option>
+          <option value="nota">Mais bem avaliados</option>
+          <option value="perto">Mais perto de mim</option>
+        </select>
+        <button type="button" class="ghost" id="more" aria-expanded="false">Zonas e categorias</button>
+      </div>
+      <div class="fx" id="fx">
+        <div class="frow"><span class="flabel">Zona</span><div class="chips" id="fz"></div></div>
+        <div class="frow"><span class="flabel">Categoria</span><div class="chips" id="fc"></div></div>
+      </div>
+      <div class="active" id="active"></div>
+    </div>
+  </div>
+
+  <div class="wrap split">
+    <div class="list-col">
+      <div class="list-head">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="seg mobile-only" role="group" aria-label="Ver como">
+          <button type="button" id="ver-lista" aria-pressed="true">Lista</button>
+          <button type="button" id="ver-mapa" aria-pressed="false">Mapa</button>
+        </div>
+      </div>
+      <div id="out"></div>
+    </div>
+    <div class="map-col" id="map-col">
+      <div id="map" class="map" role="region" aria-label="Mapa dos blocos"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ROTEIRO ========== -->
+<section id="v-roteiro" class="view" hidden>
+  <div class="wrap">
+    <div class="rhead">
+      <div>
+        <h1>Meu roteiro</h1>
+        <p class="sub">Seus blocos em ordem de dia e hora, com o caminho e o tempo entre um e outro.</p>
+      </div>
+      <div class="ropts">
+        <label>Fico em cada bloco
+          <select id="stay">
+            <option value="60">1h</option><option value="90">1h30</option><option value="120">2h</option><option value="180">3h</option><option value="0">até o fim</option>
+          </select>
+        </label>
+        <div class="seg" role="group" aria-label="Mostrar no mapa">
+          <button type="button" id="m-pe" aria-pressed="true">A pé</button>
+          <button type="button" id="m-tp" aria-pressed="false">Transporte público</button>
+        </div>
+      </div>
+    </div>
+    <div class="days" id="days" role="tablist" aria-label="Dias do roteiro"></div>
+    <div class="rgrid">
+      <div id="rlist"></div>
+      <div class="rmap-wrap"><div id="rmap" class="map" role="region" aria-label="Mapa do roteiro"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SOBRE ========== -->
+<section id="v-sobre" class="view" hidden>
+  <div class="wrap prose">
+    <h1>Sobre o Bloco a Bloco</h1>
+    <p class="lead">Um guia aberto e gratuito dos blocos do Carnaval de rua de São Paulo. Sem cadastro e sem anúncio.</p>
+
+    <h2>De onde vêm os blocos</h2>
+    <p>Da lista de blocos inscritos para o Carnaval de Rua 2027 divulgada pela Prefeitura de São Paulo, com data, trajeto e horários de concentração, início e término. A lista ainda é preliminar e pode mudar: confira o canal oficial do bloco antes de sair de casa.</p>
+    <p>O ponto no mapa é o começo do trajeto, localizado pelo OpenStreetMap. Quando a rua não foi encontrada, o ponto fica no centro do bairro e o bloco aparece marcado como “local aproximado”. As categorias e os ritmos foram atribuídos pelo nome do bloco e podem ter erros. Achou algum? Avise pelo link no fim da página.</p>
+
+    <h2>Como o roteiro calcula o caminho</h2>
+    <ul>
+      <li><b>A pé:</b> a rota segue as ruas, calculada pelo serviço de rotas do OpenStreetMap.</li>
+      <li><b>Transporte público:</b> o site procura as estações de metrô e trem mais próximas de cada bloco e calcula o caminho pelas linhas do Metrô e da CPTM, com baldeações. Ônibus não entram na conta. Para o trajeto exato, inclusive de ônibus, use o botão “Abrir no Google Maps”.</li>
+      <li>No Carnaval há ruas fechadas, estações lotadas e horários especiais. Use os tempos como estimativa.</li>
+    </ul>
+
+    <h2>Avaliações</h2>
+    <p>Qualquer pessoa pode dar de 1 a 5 estrelas para um bloco, uma vez por aparelho, e mudar a nota quando quiser. A média aparece no card do bloco.</p>
+    <p class="note" id="rating-mode"></p>
+
+    <h2>Seus dados</h2>
+    <p>O roteiro, o tema e suas notas ficam guardados no seu navegador. A sua localização só é usada quando você pede “mais perto de mim” e não sai do seu aparelho.</p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="sticker sm"><img src="assets/logo-mark.png" alt="" width="32" height="32"></span>
+    <p>Bloco a Bloco SP · dados da Prefeitura de São Paulo (lista de blocos 2027) · mapa © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a> · <a href="https://github.com/merkzl/bloco-a-bloco-sp/issues">sugerir correção</a></p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <button class="icon-btn close" type="button" data-close aria-label="Fechar">×</button>
+    <div id="m-body"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="js/config.js"></script>
+<script src="js/transporte.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

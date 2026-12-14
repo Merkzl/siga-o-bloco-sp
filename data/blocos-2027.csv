@@ -1,0 +1,781 @@
+nº,Subprefeitura,ID 2027,Bloco,Data desfile,Período,Trajeto,Horário Início Concentração,Horário Início Desfile,Horário Término Desfile
+1,Butantã,64,Te Pego no Cantinho,14/02/2027,Pós Carnaval,"R. Boturoca, R. Iquiririm, R. Castor da Silva, R. Nobre Vieira, Pça. Rotary Club do Butantã",13:00,14:00,18:00
+2,Butantã,74,Zabumbeabá,07/02/2027,Período Carnaval,"Pça. Elis Regina, R. João Álvares Maciel, R. João Firvida Blanco, R. José Álvares Maciel, Pça. Elis Regina",13:00,14:00,18:00
+3,Butantã,173,Bloco Chama o Síndico,06/02/2027,Período Carnaval,"R. Estevão Lopes, R. Gaspar Moreira, R. Cel. Palmércio de Rezende, R. Camargo, Av. Valdemar Ferreira, R. Armando Fairbanks (Beco da USP)",13:00,14:00,18:00
+4,Butantã,202,Bloco S/A,13/02/2027,Pós Carnaval,"R. Estevão Lopes, R. Gaspar Moreira, R. Estevão Lopes, R. Gaspar Moreira, R. Cel. Palimércio de Rezende, Av. Valdemar Ferreira",14:00,15:00,18:00
+5,Butantã,261,Bloco da Cambona,07/02/2027,Período Carnaval,"R. Padre Justino, R. Maria Emilia Leonel, R. Capitão Paulo Carrilho, Pça. do Morro do Querosene",14:00,15:00,18:00
+6,Butantã,264,Perdendo a Linha,30/01/2027,Pré Carnaval,"R. Reg. León Kaniefsky, R. dos 3 Irmãos, R. Amélia Corrêa Fontes Guimarães, R. José Jannarelli, R. Reg. León Kaniefsky",13:00,14:00,18:00
+7,Butantã,318,Bloco Kazunji,14/02/2027,Pós Carnaval,"Av. Junta Mizomoto, R. Kohey Yokohama, R. Plinio Salgado",13:00,14:00,18:00
+8,Butantã,344,Bantantã Folia & Festa de Rua,29/01/2027,Pré Carnaval,"Av. Vital Brasil, R. Estevão Lopes, R. Gaspar Moreira, R. Monte Castelo, R. Catequese, Av.Valdemar Ferreira",16:00,20:30,22:30
+9,Butantã,361,Bloco Gal ToTal,31/01/2027,Pré Carnaval,Pça. Elis Regina,13:00,15:00,18:00
+10,Butantã,374,Bloco Pira Jussara,06/02/2027,Período Carnaval,"R. Padre Justino, R. Maria Emília Leonel, R. Capitão Paulo Carrilho, Pça. do Morro do Querosene, R. Dr. Cícero de Alencar",13:00,14:00,18:00
+11,Butantã,419,O Bloco Sabbath,06/02/2027,Período Carnaval,"Pça. Elis Regina, R. Pereira do Lago, R. João Firvida Blanco, R. João Álvares Maciel, Pça. Elis Regina.",13:00,15:00,18:00
+12,Butantã,446,Bloco da Piranha,30/01/2027,Pré Carnaval,"R. Estevão Lopes, R. Gaspar Moreira, R. Cel. Palmércio de Rezende, R. Camargo, Av. Valdemar Ferreira, R. Armando Fairbanks (Beco da USP)",13:00,14:00,18:00
+13,Butantã,487,Bloco da Cambona,07/02/2027,Período Carnaval,R. João Avelino Pinho Mellão 860 ao 814 (vai e volta),10:00,11:00,15:00
+14,Butantã,519,Bloco do Pirata,09/02/2027,Período Carnaval,"Av. Junta Mizomoto, R. Kohey Yokohama, R. Plinio Salgado",13:00,15:00,18:00
+15,Butantã,523,Bloco do Bartantã,08/02/2027,Período Carnaval,"R. Santanesia, R. Manuel Joaquim Pera, R. José Maria Cerdeira Diz, R. Augusto Perroni, Av. Benjamim Mansur, R. Nicolau Pereira Lima, R. Augusto Perroni, R. Santanesia",13:00,14:00,18:00
+16,Butantã,543,Baque Livre,14/02/2027,Pós Carnaval,"Pça. Elis Regina, R. Jose Maciel, R. João Fervida, Pça Araripe de Faria, R.Pereira do Lago",13:00,14:00,18:00
+17,Butantã,562,Bloco Velha Guarda Butantã,13/02/2027,Pós Carnaval,"R. Imperatriz Dona Amélia, R. João Pessoa de Queiroz, R. Willy Fischer, Av. José Joaquim Seabra, R. Imperatriz Dona Amélia",12:00,13:00,17:00
+18,Butantã,581,Bloco infantil Vem Erê!,31/01/2027,Pré Carnaval,Pça. Zaphira Vieira Leite,11:00,12:00,14:00
+19,Butantã,583,Bloco das Danietes,14/02/2027,Pós Carnaval,"R. José Alvares Maciel, Pça. Elis Regina, R. João Firvida Blanco",14:00,15:00,17:30
+20,Butantã,591,Bloco Raposo Travadis,06/02/2027,Período Carnaval,"Pça Deputado Leão Sampaio, R. Corinto, R. Edgar Machado Sant´ana, Pça. Laerte Garcia Rosa",11:00,12:00,15:00
+21,Butantã,597,Bloco Amplificado,06/02/2027,Período Carnaval,"R. Estevão Lopes, R. Gaspar Moreira, R. Cel. Palmércio de Rezende, R. Camargo, Av. Valdemar Ferreira, R. Armando Fairbanks (Beco da USP)",10:00,11:00,15:00
+22,Butantã,688,Bloco Meu Deus Que Sururu,30/01/2027,Pré Carnaval,"R. Estevão Lopes, R. Gaspar Moreira, R. Cel. Palmércio de Rezende, R. Camargo, Av. Valdemar Ferreira",11:00,12:00,15:00
+23,Butantã,726,Mensageiros do Reggae,06/02/2027,Período Carnaval,"R. Pedro Correia Soares, 227 ao 137",13:00,13:15,18:00
+24,Butantã,732,Bloco 9 Goteira,07/02/2027,Período Carnaval,"R. Frei Claude Arbeville, R. Padre Jorge Benci, R. Oscar Pedroso Horta, R. Juraci Gomes dos Santos",13:00,14:00,18:00
+25,Butantã,744,Só Chora Quem Ama,07/02/2027,Período Carnaval,"Av. Junta Mizumoto, R. Dom Henrique Mourão, R. Dona Layr Costa Rego, R. Junta Mizumoto",13:00,14:00,18:00
+26,Butantã,798,Bloco do Mandela,09/02/2027,Período Carnaval,"R. Rose Lacombe, 270 ao 186 (ida e volta)",13:00,14:00,18:00
+27,Campo Limpo,42,I Love Paraisópolis Skate,14/02/2027,Pós Carnaval,"R. Rudolf Lotze, 55 ao 350",13:00,14:00,17:00
+28,Campo Limpo,281,Associação Recreativa e Cultural Bloco Carnavalesco União Dos Bairros,14/02/2027,Pós Carnaval,"Pça. Luiza Pera dos Santos, R. Eurico de Azevedo Marques, R. Lucílio de Almeida, Pça. João Pais Malio",13:00,14:00,18:00
+29,Campo Limpo,469,Bloco Galera da Rampa,31/01/2027,Pré Carnaval,"Av. Prof. Dr. Telêmaco Hippolyto de Macedo Van Langendonck, 146 (lado oposto da adega itaoca)",13:00,14:00,18:00
+30,Campo Limpo,687,Academicos de São Giovani,09/02/2027,Período Carnaval,"R. Manuel Pedro de Almeida, R. Adão Vieira Branco",12:00,13:00,17:00
+31,Capela do Socorro,300,Núcleo Folia - Venha Conosco,14/02/2027,Pós Carnaval,"R. Menina Dengosa, R. Crepúsculo dos Deuses",12:00,13:00,17:00
+32,Capela do Socorro,353,Bloco Veterano Cidade Dutra,30/01/2027,Pré Carnaval,"Pça. Escolar, R.Padre José Garzotti, Av. Senador Teotônio Vilela, R. Acuti, R. Guaruva, R. Mataripe, R. Guaruva, R. Acuti, Av. Senador Teotônio Vilela,Pça. Escolar",13:00,14:00,18:00
+33,Capela do Socorro,522,Bloco Carnavalesco Atrás do Copo,14/02/2027,Pós Carnaval,"R. Dr. Rui Rodrigues Doria, R. das Paineiras",13:00,14:30,18:00
+34,Capela do Socorro,572,G.R.C.E.S Unidos do J.D Primavera,07/02/2027,Período Carnaval,"R. Francisco de Caldas, R. Frutuoso Barbosa, Av. Lourenço Cabreira, Pça. João Beiçola da Silva",14:00,15:00,18:00
+35,Capela do Socorro,652,INTEGRAFOLIA,30/01/2027,Pré Carnaval,"R. Cassiano dos Santos, R. Hamilton Veloso da Silva, R. João dos Santos Araújo, R. Benicio José da Fonseca, R. Cassiano dos Santos",09:00,10:00,14:00
+36,Capela do Socorro,685,Bloco de Veleiros - É pequeno mas vai crescer!,30/01/2027,Pré Carnaval,"Av. Ipanema, Pça. Aníbal Figueiredo Albuquerque, Av. Leblon",13:00,13:15,18:00
+37,Capela do Socorro,803,Bloco Família Spacial,06/02/2027,Período Carnaval,Av. Francisco de Carvalho,14:00,15:00,16:00
+38,Capela do Socorro,804,Bloco do Axé,09/02/2027,Período Carnaval,Av. do Arvoreiro x R. Archote do Peru x Av. Loureiro Rosa (ida e volta),14:30,15:30,18:00
+39,Capela do Socorro,809,Bloco do Padre,06/02/2027,Período Carnaval,"Praça Vitório Veneto, R. Antonio Lucas de Oliveira,Av Ipanema, Av. Cel Octaviano de Freitas Costa; R. Antenor Bettarello Praça Vitório Veneto",09:00,11:00,14:00
+40,Capela do Socorro,819,Batuque do Vale,06/02/2027,Período Carnaval,Av. do Arvoreiro entre a R. Archote do Peru e Av. Loureiro Rosa (ida e volta),12:00,13:00,17:00
+41,Casa Verde,71,Bloco Carnavalesco Lule,30/01/2027,Pré Carnaval,"Av. Antônio Munhoz Bonilha, R. Marcelino de Camargo, R. Natercia, R. Rodolfo Teófilo, Av. Antônio Munhoz Bonilha",13:00,14:00,18:00
+42,Casa Verde,196,Bloco dos Coleira,06/02/2027,Período Carnaval,"Tv. Francisco Adriani, R. Baltazar Abadal, R. André Bolsena, R. Baltazar Abadal, Tv. Francisco Adriani",12:00,13:00,17:00
+43,Casa Verde,215,GRCE é Nós Que Tá,14/02/2027,Pós Carnaval,"R. Leonor Barbosa Rodrigues, 308 ao 420",13:00,14:00,18:00
+44,Casa Verde,225,Bloco Em Cima da Hora Futebol e Samba,13/02/2027,Pós Carnaval,"R. Benedito Augusto Ferreira, R. Alvaro Silva, Av. Clavásio Alves da Silva, Av. Dep. Emilío Carlos, Av. Antônio Munhoz Bonilha, R. Benedito Augusto Ferreira",13:00,14:00,18:00
+45,Casa Verde,226,Donos da Percussão,08/02/2027,Período Carnaval,"R. Baroré, R. Marino Félix, R. da Pça. do Centenário, R. Baroré",13:00,14:00,18:00
+46,Casa Verde,241,Raízes de Casa Verde,13/02/2027,Pós Carnaval,"Av. Baruel, R. Lençois, R. Manuel Garcia, R. Prof. Castro Pereira, Pça. Bartolomeu Fernandes de Faria",14:00,15:00,18:00
+47,Casa Verde,258,GR Casa Verde,30/01/2027,Pré Carnaval,"Pça. Cruz da Esperança, Av. Baruel, R. Lençóis, R. Manoel Garcia, R. Urbano Duarte, Pça. Cruz da Esperança",11:00,12:00,16:00
+48,Casa Verde,283,Bloco Amigos do Gelo,30/01/2027,Pré Carnaval,"R. Cel. Joaquim de Freitas, Pça. Canaã, R. Rocha Lima, R. Madalena de Madureira, Pça. do Sossego, R. Carolina Soares, R. Cel. Joaquim de Freitas, Pça. Canaã",13:00,14:30,18:00
+49,Casa Verde,316,Trembala,06/02/2027,Período Carnaval,"R. Piracanjuba, R. Rodolfo Machado, R. Itaú, Av. Antonio Munhoz Bonilha (ida e volta pelo mesmo trajeto)",13:00,14:00,18:00
+50,Casa Verde,339,Associação Bloco Carnavalesco Água Ardente,30/01/2027,Pré Carnaval,"R. Antônio Rates, Av. Inajar de Souza, R. Silvério de Carvalho, R. João Pires Coelho, R. São Leonardo, R. Antônio Rates",14:00,15:00,18:00
+51,Casa Verde,375,Bloco do Amorozo,06/02/2027,Período Carnaval,Pça. Delegado Amoroso Neto,13:00,14:00,18:00
+52,Casa Verde,395,Afose Vozes do Orun,30/01/2027,Pré Carnaval,"R. Carolina Soares, R. Rocha Lima, R. Cel. Joaquim de Freitas, Pça. Antonio Velasco",10:00,11:00,13:00
+53,Casa Verde,420,Caldeirão do Samba da Dobrada,14/02/2027,Pós Carnaval,"R. Dobrada, 165 ao 03",13:00,14:00,18:00
+54,Casa Verde,545,Adega do Miro,31/01/2027,Pré Carnaval,"R. Dr. Gabbriel Covelli, R. Armando Coelho Silva",13:00,14:00,18:00
+55,Casa Verde,568,Bloco Feito a mão,09/02/2027,Período Carnaval,"R. Galiléia, R. José Rangel de Camargo",13:00,15:15,18:00
+56,Casa Verde,587,Bras Pereira Banda Show,06/02/2027,Período Carnaval,"R. João Roque, R. Miguel Roque, R. Aida Gomes de Toledo, R. Carolina Roque, R. João Roque",13:00,14:00,18:00
+57,Casa Verde,607,Turma do Barril,08/02/2027,Período Carnaval,"R. Marambaia, 538 ao 640",13:00,14:00,18:00
+58,Casa Verde,651,Associação Cultural Recreativa Velha Guarda Portelinha,06/02/2027,Período Carnaval,"Av. Antônio Munhoz Bonilha, (ida e volta)",13:00,14:00,18:00
+59,Casa Verde,656,Bloco só pra ter o que fazer,09/02/2027,Período Carnaval,"R. Antônio Cavazzam, R. Armando Coelho Silva, R. Gabriel Covelhi, R. Anisio Moreira,R. Antônio Cavazzam",13:00,14:00,17:00
+60,Cidade Ademar,33,Xeró NuZoi,06/02/2027,Período Carnaval,"R. do Mar Paulista, entre R. Matsuichi Wada e R. Córrego Azul",13:00,13:30,18:00
+61,Cidade Ademar,270,PikaOpeNoSamba,14/02/2027,Pós Carnaval,"R. Fernão Lopes, R. Constantino Maroqui",13:00,14:00,18:00
+62,Cidade Ademar,288,Vampirão dos Paredão,06/02/2027,Período Carnaval,"R.Vicente de Paulo da Silva,R. Felício Roscito",12:00,13:00,17:00
+63,Cidade Ademar,553,Cordão da Padilha,06/02/2027,Período Carnaval,"R. Francisco Teles Dourrado, Av. Cupecê, R. das Flechas, R.Gentil Leite Martins,R. Abatira",13:00,14:00,18:00
+64,Cidade Ademar,753,Bloco do Fim do Mundo,08/02/2027,Período Carnaval,"R. Antônio Gil, entre R. Frei Francisco de Sampaio e R. Paulo Izzo",09:00,10:00,12:00
+65,Cidade Ademar,783,Loucos por Dança,07/02/2027,Período Carnaval,"R. Antônio Gil, Travessa Alberto Rio Branco, R. Ailson Simões",13:15,14:30,18:00
+66,Cidade Ademar,795,Imperatriz da Sul,07/02/2027,Período Carnaval,"R. das Pavanas, R. Florentino Blanco, R. das Pavanas",13:00,14:00,18:00
+67,Cidade Tiradentes,142,Amigos da Fiel Tiradentes,31/01/2027,Pré Carnaval,"Av. dos Metalúrgicos, R. Iguarapé da Missão",13:00,14:00,16:00
+68,Cidade Tiradentes,287,Bloco Afro Axé Kalifa,31/01/2027,Pré Carnaval,"Av. dos Metalúrgicos, R. Iguarapé da Missão",15:00,16:00,18:00
+69,Cidade Tiradentes,778,Localiza Aí BB,07/02/2027,Período Carnaval,"Av. dos Metalúrgicos, R. Iguarapé da Missão",14:00,15:00,17:00
+70,Cidade Tiradentes,826,Bloquinho Magn's,06/02/2027,Período Carnaval,"Av. dos Metalúrgicos, R. Iguarapé da Missão",13:00,14:00,16:00
+71,Cidade Tiradentes,836,Bloco Rua do Meio a Natal nóis,06/02/2027,Período Carnaval,"Av. dos Metalúrgicos, R. Iguarapé da Missão",15:00,16:00,18:00
+72,Ermelino Matarazzo,179,G.R.C.S Bloco Garoterror,30/01/2027,Pré Carnaval,"R. Barra de Santa Rosa, Av. Caiçara do Rio do Vento, R. Pindai, R. Lagoa Nova, R. Aprigio, R. Barra de Santa Rosa, Av. Olavo Egídio de Souza Aranha, Av. Caiçara do Rio do Vento, R. Barra de Santa Rosa",13:00,14:00,18:00
+73,Ermelino Matarazzo,495,Afoxé Omi Aiye,14/02/2027,Pós Carnaval,"Av. Paranaguá, Av. Milene Elias, Pça. Benedito Ramos Rodrigues",14:00,15:00,18:00
+74,Freguesia/Brasilândia,56,Associação Recreativa e Cultural Bloco Carnavalesco Akió,09/02/2027,Período Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",13:00,14:00,17:00
+75,Freguesia/Brasilândia,165,Cordão do Congo,30/01/2027,Pré Carnaval,"R. Raulino Galdino da Silva, R. Mathias Arrudão, Av. Tomás Rabelo Silva, R. Manuel de Souza Azevedo, R. Xavier da Silva Ferrão, R. Maria Názaro da Silva, R. Manoel de Souza Azevedo",14:00,15:00,18:00
+76,Freguesia/Brasilândia,174,Descaxota,07/02/2027,Período Carnaval,"R. Puxixana, R. Cedro Branco, R. Dep. Fernando Ferreira, R. Ouvido José Santana",13:00,14:00,18:00
+77,Freguesia/Brasilândia,211,Mi Interna Que tô Loko,30/01/2027,Pré Carnaval,R. Macururé (ida e volta),13:00,14:00,18:00
+78,Freguesia/Brasilândia,250,Bloco Urubó,31/01/2027,Pré Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",12:00,13:00,15:00
+79,Freguesia/Brasilândia,251,Bloco Urubó,06/02/2027,Período Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",13:00,14:00,18:00
+80,Freguesia/Brasilândia,253,Bloco Urubó,07/02/2027,Período Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",13:00,14:00,18:00
+81,Freguesia/Brasilândia,257,Bloco Calçada do Samba do Jd. Almanara - ZN,14/02/2027,Pós Carnaval,"R. Inácio Xavier de Carvalho, R. Carlos Dias Fernandes, R. Emflio Kemp, R. Oscar Rosas Ribeiro, R. Inácio Xavier de Carvalho",14:00,15:00,18:00
+82,Freguesia/Brasilândia,259,Bloco Comunidade 100% Iracema,07/02/2027,Período Carnaval,"R.dos Morgados,R. Abílio Primo Nallin,R. Valério Ramos, R. Juan de Badajóz, R. Artur Noronha, R. Montreal, R. Teresinha SPagna Lobo, Av. Ministro Petrônio Portela, R.dos Morgados",14:00,15:00,18:00
+83,Freguesia/Brasilândia,351,Assombrosos do Ó,13/02/2027,Pós Carnaval,"R. Dr. Artur Fajardo, R. Ministro Petrônio Portela, R. Calixto de Almeida, R. Gal. José de Andrade, Pça. do Quarto Centenário, R. Nazário Pagani, R.Calixto de Almeida, Av. Petrônio Portela, R. Dr. Artur Farjado",14:00,15:00,18:00
+84,Freguesia/Brasilândia,456,Associação Recreativa e Cultural Bloco Carnavalesco Akió,30/01/2027,Pré Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",13:00,14:00,17:00
+85,Freguesia/Brasilândia,476,Bloco Jah é,31/01/2027,Pré Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",15:00,16:00,18:00
+86,Freguesia/Brasilândia,477,Bloco Jah é,09/02/2027,Período Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",15:00,16:00,18:00
+87,Freguesia/Brasilândia,478,Bloco Jah é,14/02/2027,Pós Carnaval,"R. Ernesto Maietta, R. Carlos Correa, R. Soror Maria Celeste",14:00,15:00,18:00
+88,Freguesia/Brasilândia,508,Bloco AYO,09/02/2027,Período Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",11:00,12:00,14:00
+89,Freguesia/Brasilândia,610,Cordão do Balaio do Canjico,13/02/2027,Pós Carnaval,"R. Raimundo da Cunha Matos, Av. Elisio Teixeira Leite, R. Frota Moreira, R. João Melo da Camara, R. Januário dos Santos, R. Afonso de Carvalho, R. Ion Andresco, R. Carlos Guido, Av. Elisio Teixeira Leite, R. Manoel de Souza Azevedo",14:00,15:00,18:00
+90,Freguesia/Brasilândia,644,JBAS IéRIO Alegrando as Ruas e Corações,07/02/2027,Período Carnaval,"R. Praia do Tumiaru, R. Aurora Paulistana, R. João Fernandes Braga, R. Antônio Gomes de Oliveira, R. Praia do Tumiaru",13:00,14:00,18:00
+91,Freguesia/Brasilândia,720,Bloco Urubozinho,30/01/2027,Pré Carnaval,"Av. Miguel Conejo, 1837 a Av. Miguel Conejo, 797",09:00,10:00,13:00
+92,Freguesia/Brasilândia,824,Granada da Brasilândia,06/02/2027,Período Carnaval,Av. Humberto Gomes Maia,14:00,15:00,18:00
+93,Guaianases,118,Bloco Copo Quebrado,09/02/2027,Período Carnaval,"R.Flamínio Tresti, 47",13:00,13:00,17:00
+94,Guaianases,126,Bloco Carnaroseira,14/02/2027,Pós Carnaval,R. Carlo Mannelli (entre R. Vicente Ruffo e R. Paolo Fabrizi),12:00,13:00,17:00
+95,Ipiranga,48,Bloco Cachorro Caramelo,14/02/2027,Pós Carnaval,R. dos Patriotas entre R. Bom Pastor e Av.Nazaré,13:00,14:00,17:00
+96,Ipiranga,51,Bloco Fala Comigo BB,13/02/2027,Pós Carnaval,R. dos Patriotas entre R. Bom Pastor e Av.Nazaré,13:00,14:00,18:00
+97,Ipiranga,69,Bloco Vem Com Que Tem Se Não Tem Vem Também,13/02/2027,Pós Carnaval,"R. Oliveira Melo, R. Debret, R. Oliveira Melo",12:00,13:00,17:00
+98,Ipiranga,83,Bloco Me Viram no Ipiranga,06/02/2027,Período Carnaval,"R. dos Patriotas, R. Bom Pastor, R. Xavier Curado, R. Costa Aguiar, R. Oliveira Alves, R. Bom Pastor e R. dos Patriotas",09:00,10:00,14:00
+99,Ipiranga,135,Bloco Da Vaca,14/02/2027,Pós Carnaval,"R. Benjamin Jafet, R. Cipriano Barata, R. Tabor, R. Costa Aguiar, Rua Benjamin Jafet.",13:00,14:00,18:00
+100,Ipiranga,190,Carna GAMF,31/01/2027,Pré Carnaval,Pça. José Augusto Velloso,13:00,14:00,18:00
+101,Ipiranga,191,Bloquinho Atitude,30/01/2027,Pré Carnaval,"R. Gaspar Fernandes, R. Eng. Prudente, R. Ari Cajado, R. Ouvidor Portugal, R. Frederico Von Martius",14:00,15:00,18:00
+102,Ipiranga,208,Bloco Estação Folia,09/02/2027,Período Carnaval,"R. dos Patriotas,R. Eng. Ranulfo Pinheiro Lima",13:00,14:00,18:00
+103,Ipiranga,232,Bloco Tomojunto,13/02/2027,Pós Carnaval,"R. Xavier de Almeida, R. Xavier Curado, R. Costa Aguiar, R. Oliveira Alves, R. Cipriano Barata, R. Xavier Curado, R. Xavier de Almeida",13:00,14:00,18:00
+104,Ipiranga,286,Bloco Doidin pra virar Jacaré,06/02/2027,Período Carnaval,"R. 2 de Julho, R. Cipriano Barata, R. Brigadeiro Jordão, R. Agostinho Gomes, R. 2 de Julho",13:00,14:00,18:00
+105,Ipiranga,370,Bloco do Fico,31/01/2027,Pré Carnaval,"R. Costa Aguiar, R. General Lecor, R. Cipriano Barata, R. Almirante Lobo",13:00,14:00,18:00
+106,Ipiranga,467,Bloco Folia Sem Fim,14/02/2027,Pós Carnaval,"R. São Silvestre, R. São João Climaco, R. São Silvestre, R. Tamuatá, R. Boiçununga, R. Saparas, R. São Silvestre",13:00,14:00,18:00
+107,Ipiranga,502,Acadêmicos do Parque Bristol,14/02/2027,Pós Carnaval,"R. João José da Silva, R. Afonso Rodrigues Adorno, R. Antônio José Vaz",13:00,14:00,18:00
+108,Ipiranga,571,Bloco Tomojuntinho,13/02/2027,Pós Carnaval,"R. Xavier de Almeida, R. Xavier Curado, R. Costa Aguiar, R. Oliveira Alves, R. Cipriano Barata, R. Xavier Curado, R. Xavier de Almeida",09:00,10:00,13:00
+109,Ipiranga,612,Bloco Amigas do Vinho,07/02/2027,Período Carnaval,R.Costa Aguiar,13:00,14:00,18:00
+110,Ipiranga,626,Bloco do Onze,30/01/2027,Pré Carnaval,"R. Amadis, R. Ubarana, R. Auriverde, R. Vemag, R. Alvaro Fragoso, R. Aida, R. Roberto Koch, R. Aida",13:00,14:00,18:00
+111,Ipiranga,629,Cavaleiros Doçu,06/02/2027,Período Carnaval,"R. Rosa de Moraes entre R. Alexandre Aliperti, R. Foz do Jutaí",09:00,10:00,13:00
+112,Ipiranga,632,Bloco Cavaleiros Doçu,30/01/2027,Pré Carnaval,"R. Rosa de Moraes entre R. Alexandre Aliperti, R. Foz do Jutaí",12:00,13:00,17:00
+113,Ipiranga,657,Prescrição de Rua,07/02/2027,Período Carnaval,"R. Gama lobo, R. Dona Leopoldina, R. Vinte e oito de setembro, R. Vieira de Almeida, R. Gama Lobo",13:00,14:00,18:00
+114,Ipiranga,725,MALUCOS DA teteia,07/02/2027,Período Carnaval,R. Rosa de Moraes,13:00,14:00,18:00
+115,Ipiranga,730,Vem que Vem Liviero,07/02/2027,Período Carnaval,"R. Vero de Lima, 56 ao 88 (ida e volta)",10:00,11:00,15:00
+116,Ipiranga,731,G.R.B.R.C.Estrela de Santa Luzia,08/02/2027,Período Carnaval,"R. Eng. Prudente, R. José Maria de Azevedo, R. Clodomiro Pereira, R. Lenine, R. Antônio Augusto Louveiro, R. Dom Duarte Leopoldo",14:00,15:00,18:00
+117,Ipiranga,764,Folia no Matagal,09/02/2027,Período Carnaval,"R. Dos patriotas, R. Bom Pastor, R. Xavier Curado,R. Costa Aguiar, R. Oliveira Alves, R. Xavier Curado, R. Xavier de Almeida",10:00,11:00,15:00
+118,Ipiranga,773,Bloco do Bendito Samba Clube,07/02/2027,Período Carnaval,R. Hermínio Lemos,12:00,13:00,17:00
+119,Ipiranga,789,Bloco do Coroa,13/02/2027,Pós Carnaval,"R. Auriverde, R. Colorado, R. Lício de Miranda, R. Brás de Pina, R. Auriverde, Av. Carioca",13:00,14:00,18:00
+120,Ipiranga,794,Bloco do boi,06/02/2027,Período Carnaval,"R. Izonzo, 459 ao 397",12:00,13:00,17:00
+121,Ipiranga,799,Vozes Mulheres,06/02/2027,Período Carnaval,"R. dos Patriotas, Av. Nazaré, R. Bom Pastor",13:00,14:00,18:00
+122,Ipiranga,811,Bloquinho Maria Maluquinha,06/02/2027,Período Carnaval,R. dos Sorocabanos,10:00,11:00,15:00
+123,Ipiranga,837,Pilões Folia,06/02/2027,Período Carnaval,R. Maciel Parente,12:00,13:00,17:00
+124,Itaim Paulista,137,Bloco Vez e Voz,13/02/2027,Pós Carnaval,"R.Estrelas Mil, R. Chuva na Montanha, R. Espelho Mágico",13:00,14:00,18:00
+125,Itaim Paulista,214,Carnaval de Quebrada,09/02/2027,Período Carnaval,"R. Paulo de Miranda, R. Geronimo Barbosa da Silva, R. Teodoro de Assis, R. Placido Parreira de Lima, R. Jose Felipe do Amaral, R. Paulo de Miranda",14:00,15:00,18:00
+126,Itaim Paulista,291,Bloco Carnavalesco Cultural Caramba do Caramba,07/02/2027,Período Carnaval,"R.Estrelas Mil, R. Chuva na Montanha, R. Espelho Mágico",12:00,13:00,17:00
+127,Itaim Paulista,792,Conecta Neuro PCD,06/02/2027,Período Carnaval,"R. Ilha de São Francisco, 155 ao 242 (ida e volta)",14:00,15:00,18:00
+128,Itaquera,121,Bloco Vai Que Cola,09/02/2027,Período Carnaval,"R. Elói Porteli, R. Francisco Jorge Da Silva",10:00,11:00,15:00
+129,Itaquera,263,Bloco do Jatobá,31/01/2027,Pré Carnaval,"R. Giácomo Quirino, R.Cesar Domenico, R.Leôncio Gurgel, Av. Nagib Farah Maluf",15:00,16:00,18:00
+130,Itaquera,265,Bloquinho dos Jatobazinhos,14/02/2027,Pós Carnaval,"Av. Nagib Farah Maluf, 1209 ao 1410",15:00,16:00,18:00
+131,Itaquera,311,Bloco Toca Raulzito,06/02/2027,Período Carnaval,"R. Gustavo Geley, R. Coronel Albert de Rochas D’aiglum, R. Estevão Dias Vergara, Av. Luiza Americano, R. Gustavo Geley",13:00,14:00,18:00
+132,Itaquera,471,Cordão Quintal da XIKA,14/02/2027,Pós Carnaval,"Av. Córrego do Jacu, Tv. Teresa Diamante Sisto, Av. Sábado Dangelo, Trav. César Aretusi, Av. Corrego do Jacú",12:00,13:00,17:00
+133,Itaquera,624,Bloco Dalva Rangel,06/02/2027,Período Carnaval,"R. Edward Félix de Moraes, R. Manoel Ribas, R. Nova Petropoles, R. Emidio Campanella,R. Edward Félix de Moraes",13:00,14:00,18:00
+134,Itaquera,780,"BLOCO ""ISSO É TRAP """,09/02/2027,Período Carnaval,"Av. Miguel Inácio Cury, Av. Jean Khoury Farah",15:00,16:00,18:00
+135,Jabaquara,44,Bloco dos Cabeças da Cinco,09/02/2027,Período Carnaval,"R. Sepins, R. Guassatungas,R. Idelbrando Siqueira, R.Cinco de Outubro, R.Leno, R. Waldir Maluf, R. Romana de O. Sales Cunha, R.Deodoro Campos",14:00,15:00,18:00
+136,Jabaquara,132,G.R.Bloco Unidos de Vila Guarani,13/02/2027,Pós Carnaval,Pça. Barão de Japurá,13:00,14:00,17:00
+137,Jabaquara,255,Bloco do Ze Pereira,13/02/2027,Pós Carnaval,"R. Anita Costa, R. Onze de Fevereiro, R. dos Jornalistas, R. Onze de Fevereiro, R. Anita Costa, R. Onze de Fevereiro",14:00,15:00,18:00
+138,Jabaquara,274,Bloco Carnavalesco Seu Bebelier,14/02/2027,Pós Carnaval,"Av. Damasceno Vieira, R. Tianguá, Av. Mascote, Av. Damasceno Vieira",15:00,16:00,18:00
+139,Jabaquara,304,Bloco do Vietnã,14/02/2027,Pós Carnaval,"R. Franklin Magalhaes, R. Guaipeva, R. Rodolfo Garcia, R. Navarra, R. Conselheiro Elias de Carvalho, R. Ten. Amérco Moretti, R. Franklin Magalhaes",13:30,14:30,18:00
+140,Jabaquara,365,Associação Cultural e Social Nova Geração - Breja no Bloco,30/01/2027,Pré Carnaval,"R. Matuim, R. Apace, Av. George Corbisier, R. Carmine de Engenho, R. Jurupari, R. Matuim",15:00,16:00,18:00
+141,Jabaquara,590,Guarani Folia,31/01/2027,Pré Carnaval,"R. Lussanvira, R. Bicudo de Brito, Av. Leonardo da Vinci, Pça. Barão de Japurá",13:00,14:00,18:00
+142,Jabaquara,694,Bloco Patuscada,07/02/2027,Período Carnaval,"R. Leno, 64 ao 46 ( ida e volta)",13:00,14:00,18:00
+143,Jabaquara,752,Afro Carnaval,09/02/2027,Período Carnaval,Pça. Barão de Japurá,12:00,13:00,17:00
+144,Jaçanã/Tremembé,111,Bloco da Cantareira,31/01/2027,Pré Carnaval,"Pça. Mariquinha Sciascia, 26 a 64",12:00,13:00,17:00
+145,Jaçanã/Tremembé,194,Banda Grone's - G.C.E. Grone's,31/01/2027,Pré Carnaval,"R. Manuel Gaya (entre Av. Cel Sezefredo Fagundes e R, dos Coqueiros)",12:00,16:00,18:00
+146,Jaçanã/Tremembé,197,Bloco do Fumaça,13/02/2027,Pós Carnaval,"R. Manuel Gaya (entre Av. Cel Sezefredo Fagundes e R, dos Coqueiros)",13:00,14:00,18:00
+147,Jaçanã/Tremembé,387,CarNaFest Jova York,06/02/2027,Período Carnaval,"R. Antônio Sérgio de Matos, R. João Carlos Calvancanti Reis, R. João Mendes Araújo",13:00,14:00,18:00
+148,Jaçanã/Tremembé,525,Bloco Guerreiro da Comunidade Jova Rural,07/02/2027,Período Carnaval,"R. São Jorge, R. Arley Gilberto de Araújo, R. Irineu Castelan, R. São Jorge",13:00,14:00,18:00
+149,Jaçanã/Tremembé,576,Bloco Caldeirão Sem Fundo,30/01/2027,Pré Carnaval,"R. Tenente Ângelo Zampero, R. Barra da Onça, R. Tenente João Claudino de Melo, R. Arumatéia, R. Itamonte, R. Liliental, R. Tenente Mario Barbedo, R. Jorge Newbery, R. Hintem Martins, R. Barra da Onça, R. Tenente Ângelo Zampero",13:00,14:00,18:00
+150,Jaçanã/Tremembé,628,Banda do Jaça,06/02/2027,Período Carnaval,R. São Geraldino (entre R. Almeida Serra e R. Marques Malheiro),13:00,14:00,18:00
+151,Jaçanã/Tremembé,665,Bloco do Salve,09/02/2027,Período Carnaval,"R. São Luiz Gonzaga, Pça. Comendador Alberto de Sousa, R. São Luiz Gonzaga",13:00,14:00,18:00
+152,Lapa,25,SÚBETE!,14/02/2027,Pós Carnaval,"Av. Marquês de São Vicente, 230 a 658",12:00,13:00,17:00
+153,Lapa,27,Bloco Ultra Carnavibe,14/02/2027,Pós Carnaval,"Av. Marquês de São Vicente, 230 a 658",14:00,15:00,18:00
+154,Lapa,29,Associação Cultural Bloco de Rua Barracão Folia,30/01/2027,Pré Carnaval,"R. Caraíbas, R. João Ramalho, R. Diana, R. Palestra Itália, R. Caraíbas",12:00,17:00,20:00
+155,Lapa,30,Cordão Cheiroso,08/02/2027,Período Carnaval,"R. Catão, R. Apodi, R. Sepetiba",08:00,09:00,13:00
+156,Lapa,40,Bloco Viva Praça!,13/02/2027,Pós Carnaval,R. Eugênio Pinto Moreira,08:00,09:00,13:00
+157,Lapa,79,Bloco Lets Block,07/02/2027,Período Carnaval,"R. Faustolo, 809 ao 63",14:00,15:00,18:00
+158,Lapa,85,Bloco Pinga Ni Mim,30/01/2027,Pré Carnaval,"Av. Marquês de São Vicente, 230 a 658",11:00,12:00,16:00
+159,Lapa,90,Bloco do Furduncinho,14/02/2027,Pós Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+160,Lapa,91,Bloco Camarão Seco,31/01/2027,Pré Carnaval,Pça. Dr. Vicente Tramonte Garcia,11:00,12:00,15:00
+161,Lapa,94,Abacaxi de Irará,13/02/2027,Pós Carnaval,"R. Minerva, R. Itapicuru, R. Ministro Godói, R. Dr. Homem de Mello, R. Minerva",09:00,10:00,14:00
+162,Lapa,102,Passaram a mão na Pompéia,30/01/2027,Pré Carnaval,"R. Ministro Ferreira Alves, R. Caraibas, R. Cel. Melo de Oliveira, R. Cotoxó, R. Ministro Ferreira Alves",13:00,14:00,18:00
+163,Lapa,104,Bloquinho da Miúda,06/02/2027,Período Carnaval,R. Coronel Melo de Oliveira,10:30,11:30,15:00
+164,Lapa,108,Bloco do Adorno,06/02/2027,Período Carnaval,"R. Faustolo, 640 a 360",13:00,14:00,18:00
+165,Lapa,133,Bloco Hoje Só Volto Amanhã,31/01/2027,Pré Carnaval,Pça. Cornélia,13:00,14:00,18:00
+166,Lapa,139,Bloco Unidos do Inconsciente,30/01/2027,Pré Carnaval,Pça. Rio dos Campos,13:00,14:00,18:00
+167,Lapa,153,Bloco da Lexa,31/01/2027,Pré Carnaval,"Av. Marquês de São Vicente, 230 a 658",11:00,12:00,16:00
+168,Lapa,163,Summer Eletro Bloco,07/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",09:00,10:00,13:00
+169,Lapa,167,Bloco Lua Vai,08/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+170,Lapa,188,Bloco do Galo Boxe Vila Anglo,06/02/2027,Período Carnaval,Tv. Roque Adoglio,13:00,14:00,18:00
+171,Lapa,189,Tia eh o Caraleo,07/02/2027,Período Carnaval,Pça. Padre Arnaldo,13:00,14:00,18:00
+172,Lapa,195,Bloco Chinelo de Dedo,30/01/2027,Pré Carnaval,Pça. Dr. Vicente Tramonte Garcia,11:00,12:00,16:00
+173,Lapa,229,Xaranga da Pompeia,30/01/2027,Pré Carnaval,"R. Ministro Sinésio Rocha, Tv. João Matias, Pça. Rio dos Campos, R. Mário Cardoso, R. Epaminondas Lobo, R. Félix Della Rosa, R. Bicudo Cortes, R. Bica de Pedra, R. Mundo Novo, R. Félix Della Rosa, R. Estevam Barbosa, R. Ministro Sinésio Rocha",13:00,14:00,18:00
+174,Lapa,237,Bloquinho Gente Miúda,07/02/2027,Período Carnaval,"Av. Prof. Alfonso Bovero, R. Apinajés, Rua Capital Federal, R. Bruxelas, Av. Prof. Alfonso Bovero",13:00,14:00,17:00
+175,Lapa,244,Bloco Carnavalesco Leopoldina,30/01/2027,Pré Carnaval,"R. Carlos Weber, 988 ao 420",13:00,14:00,18:00
+176,Lapa,246,Bloco do Sueltos,06/02/2027,Período Carnaval,"R. Ministro Sinésio Rocha, Tv. João Matias, Pça. Rio dos Campos, R. Mario Cardoso, R. Daniel Cardoso, Viela Estevam Garcia, R. Ribeiro de Barros, R. Dr. Francisco Figueiredo Barreto.",13:30,14:30,17:30
+177,Lapa,254,Ritaleena,30/01/2027,Pré Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+178,Lapa,277,Ano Passado Eu Morri mas Esse Ano Eu não Morro,08/02/2027,Período Carnaval,"Pça. Jesuíno Bandeira, R. Bárbara Heliodora, Pça. João Salgado Sobrinho",11:00,12:00,16:00
+179,Lapa,284,Bloco não Vai Acabar,07/02/2027,Período Carnaval,"R. Miranda de Azevedo, Tv. Roque Adoglio, R. Professor Ciridião Buarque, R. Mário Cardoso, Pça. Rio dos Campos",14:00,15:00,18:00
+180,Lapa,285,Bloco Sainha de Chita,30/01/2027,Pré Carnaval,Pça. Rio dos Campos,09:00,10:00,14:00
+181,Lapa,301,Bloco Saia de Chita,07/02/2027,Período Carnaval,"Travessa João Matias, R. Pedro Lopes, R. Ministro Sinésio Rocha, R. Estevão Barbosa, R. Félix Della Rosa, R. Daniel Cardoso, R. Dr. Miranda de Azevedo, Travessa Roque Adóglio",09:00,10:00,14:00
+182,Lapa,305,Acadêmicos do Gato Mia,06/02/2027,Período Carnaval,"R. Faustolo, 809 a 63",10:00,11:00,15:00
+183,Lapa,320,Bloco Vacas Profanas,30/01/2027,Pré Carnaval,"Tv. João Matias, R. Pedro Lopes, R. Ministro Sinésio Rocha, R. Estevão Barbosa, R. Félix Della Rosa, R. Daniel Cardoso, R. Doutor Miranda de Azevedo, Tv. Roque Adóglio",13:00,14:00,18:00
+184,Lapa,321,Bloquinho Gente Miúda,31/01/2027,Pré Carnaval,"Av. Prof. Alfonso Bovero, R. Apinajés, Rua Capital Federal, R. Bruxelas, Av. Prof. Alfonso Bovero",10:00,11:00,15:00
+185,Lapa,340,Os Cataratos do Niágara,09/02/2027,Período Carnaval,"R. Monte Alegre, R. Bartira, R. Dr. Franco da Rocha",13:00,14:00,18:00
+186,Lapa,349,Frevo da Vila,13/02/2027,Pós Carnaval,"Pça. Dr. Vicente Tramonte Garcia, R. Ministro Sinésio Rocha, R. General Góis Monteiro, R. Armando Gemi, Tv. João Matias, R. Estevão Barbosa, R. Félix Della Rosa, R. Bicudo Cortêz, R. Bica de Pedra, R. Mundo Novo, R. Armando Gemi, R. General Góis Monteiro, R. Ministro Sinésio Rocha, Pça. Dr. Vicente Tramonte Garcia",14:00,15:00,18:00
+187,Lapa,352,Não Mono Bloco SP,08/02/2027,Período Carnaval,"R.Lavradio, 381 ao 579",14:00,15:00,18:00
+188,Lapa,367,Bloco Flor do Desejo,06/02/2027,Período Carnaval,Pça. Cornélia,09:00,10:00,13:00
+189,Lapa,369,Bagaceira,30/01/2027,Pré Carnaval,"R. Guaricanga, 530 ao 50",13:00,14:00,18:00
+190,Lapa,373,Cordão do Sanatório Geral,31/01/2027,Pré Carnaval,"R. Minerva, R. Itapicuru, R. Ministro Godói, R. Dr. Homem de Mello, R. Minerva",13:00,14:00,18:00
+191,Lapa,378,Bloco do Bagaça,13/02/2027,Pós Carnaval,"Pra. Reverendo Janos Apostol, R. Domingos Rodrigues, R. Albion, R. Dom João V, R. Isaac Anes, Pça. Reverendo Janos Apostol",13:00,14:00,18:00
+192,Lapa,385,Acadêmicos da Cerca Frango,09/02/2027,Período Carnaval,"R. Renata Crespi, R. Antônio Nagib Ibrahim, R. Tenente Lycurgo Lopes da Cruz, R. Cenno Sbrighi, R. Renata Crespi",09:00,10:00,14:00
+193,Lapa,390,Bloco Unidos Venceremos,06/02/2027,Período Carnaval,"R. Tucuna, R. Coronel Melo de Oliveira, R. Caraíbas, Av. Prof. Alfonso Bovero, R. Tucuna",14:00,15:00,18:00
+194,Lapa,498,Bloco do Água Preta,13/02/2027,Pós Carnaval,"Pça. Rio dos Campos, R. Mário Cardoso, R. Prof. Ciridião Buarque, R. Epaminondas Lobo, R. Daniel Cardoso, R. Dr. Miranda de Azevedo, Viela Estevam Garcia, R. Ribeiro de Barros, R. Dr. Francisco Figueiredo Barreto, R. Desembargador do Vale, R. Dr. Miranda de Azevedo, R. José Tavares de Miranda, Pça.Ilza Weltman Hutzler",11:00,12:00,16:00
+195,Lapa,506,Piracema Desvairada,06/02/2027,Período Carnaval,"R. Faustolo, 281 ao 106",15:00,16:00,18:00
+196,Lapa,524,ressaca do belo gole,13/02/2027,Pós Carnaval,"Pça Dr. José Getúlio de Lima, R. Passo da Pátria, R. Barão da Passagem, R. Marquês do Paraná, R. Aliança Liberal, Pça Dr. José Getulio de Lima",13:00,14:00,18:00
+197,Lapa,529,Bloco do Caramuela,08/02/2027,Período Carnaval,"R.Lavradio, 381 ao 579",12:00,13:00,17:00
+198,Lapa,542,Filhos de Plutão,06/02/2027,Período Carnaval,"Pça. Jesuino Bandeira, R. Barbara Heliodora, R. Vespasiano, R. Armando Brussolo, R. Marco Aurélio, Pça. Jesuino Bandeira, R. Barbara Heliodora, R. Vespasiano",10:00,11:00,15:00
+199,Lapa,559,Bloco Emo,06/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+200,Lapa,579,Bloquinho Infantil Fraldinha Molhada,07/02/2027,Período Carnaval,Pça. Rio dos Campos,13:00,14:00,17:00
+201,Lapa,582,Bloquinho Infantil vem neném,07/02/2027,Período Carnaval,Pça. Rio dos Campos,09:00,10:00,13:00
+202,Lapa,592,FRITAÊ,07/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+203,Lapa,635,NU VUCO VUCO,13/02/2027,Pós Carnaval,"Pça. Cornélia, R. Crasso, R. Coriolano",13:00,14:00,18:00
+204,Lapa,650,Bloco Chorando no Bacalhau,08/02/2027,Período Carnaval,"Av. Prof. Alfonso Bovero, R. Apinajés, Rua Capital Federal, R. Bruxelas, Av. Prof. Alfonso Bovero",14:00,15:00,18:00
+205,Lapa,655,Fina Mistura,08/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",12:00,13:00,17:00
+206,Lapa,698,Unides do Chorume,09/02/2027,Período Carnaval,"R. Bica de Pedra, R. Mundo Novo, R. Feli Della Rosa, R. Bicudo Cortês, R. Bica de Pedra",10:00,11:00,15:00
+207,Lapa,699,Sad Bloco,30/01/2027,Pré Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+208,Lapa,721,BLOCO DO PAPAI,06/02/2027,Período Carnaval,"Pça Cornélia, R. Crasso, Pça Tupã, R. Frei Henrique de Coimbra, R. Cláudio, Pça Cornélia",14:00,15:00,18:00
+209,Lapa,747,Bloco Boêmios da Ipojuca,09/02/2027,Período Carnaval,"Pça. São Crispim, Av. Ricardo Medina Filho, Pça. Dr. Cipriano de Moraes",13:00,14:00,18:00
+210,Lapa,750,Banda da Lapa,09/02/2027,Período Carnaval,Pça. Cornélia,13:00,14:00,18:00
+211,Lapa,759,Bloco da Suane,08/02/2027,Período Carnaval,"R. Sousa Lima, R. Barra Funda, Alameda Ribeiro da Silva",13:00,14:00,18:00
+212,Lapa,760,PsyShake,13/02/2027,Pós Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+213,Lapa,765,Bloco A Chacrinha,06/02/2027,Período Carnaval,"R. Aroaba, R. Nagel, R.Froben, R. Baumann, R. Aroaba",13:00,14:00,18:00
+214,Lapa,779,Localiza Ai bebê,08/02/2027,Período Carnaval,R. Higino Pellegrini 59 ao 27,13:00,14:00,18:00
+215,Lapa,787,Bloco da Liga,08/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+216,Lapa,788,Bloco da Liga,09/02/2027,Período Carnaval,"R. Renata Crespi, R. Antônio Nagib Ibrahim, R. Tenente Lycurgo Lopes da Cruz, R. Cenno Sbrighi, R. Renata Crespi",13:00,14:00,18:00
+217,Lapa,843,[M]EIO,06/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",11:00,12:00,15:00
+218,Lapa,392,Bangalafumenga,30/01/2027,Pré Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",09:00,10:00,14:00
+219,Lapa,503,Fico Fei Nunca,06/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+220,Lapa,554,Carnafacul - O Bloco!,07/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",09:00,10:00,14:00
+221,Lapa,557,DIVIRTACIDADE,31/01/2027,Pré Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",13:00,14:00,18:00
+222,Lapa,659,Bloco Eva,09/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",11:00,12:00,16:00
+223,Lapa,671,Bloco Baguncinha,09/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",14:00,15:00,18:00
+224,Lapa,676,Camisa 10 VDT,31/01/2027,Pré Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",11:00,12:00,16:00
+225,Lapa,682,Vou de Funk,07/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",14:00,15:00,18:00
+226,Lapa,89,Bloco Modo Surto,31/01/2027,Pré Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+227,Lapa,689,"Fica, Vai Ter Funk!",07/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,17:00
+228,Lapa,842,Bloco Botecagem,08/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",10:00,11:00,15:00
+229,Lapa,672,Bloco Vai Embrazando,09/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",09:00,10:00,14:00
+230,Lapa,817,Claudia Leitte,06/02/2027,Período Carnaval,"Av. Paulo VI, entre Pça. Marcia Alberti Mammana e Av. Sumaré, 1529",10:00,11:00,15:00
+231,Lapa,802,Bloco do Dilsinho,09/02/2027,Período Carnaval,"Av. Marquês de São Vicente, 230 a 658",13:00,14:00,18:00
+232,M'Boi Mirim,593,Associação de Moradores PSA,08/02/2027,Período Carnaval,"R. Everaldo Viera Lopes, 261 ao 119 (vai e volta)",09:00,10:00,13:00
+233,M'Boi Mirim,829,Bloco do Benzinho,06/02/2027,Período Carnaval,"R. Macajuba, 17 ao 92 ( ida e volta)",09:00,10:00,13:00
+234,M'Boi Mirim,77,Bloco Unidos da Macieira,06/02/2027,Período Carnaval,"R. Macieira do Sul, R. Manuel de Azevedo, R. Macieira do Sul",13:00,14:00,18:00
+235,M'Boi Mirim,223,Bloco Atabatimba,13/02/2027,Pós Carnaval,"Av. Visconde do Rio Grande, R. Andreia Briosco, R. Aglaê Reis, R. Cirilo Machado",13:00,14:00,18:00
+236,M'Boi Mirim,271,ONG Bloco Vai Quem Quer,07/02/2027,Período Carnaval,"R. Bruno Felisberto Cavinato, R. Maria Benedita Rodrigues, R. Mercedes Nasser Sabag, R. Eng. Roberto Barbeta, R. Prof. Horácio Quaglio, R. Jorge de Macedo Vieira, R. Maria Benedita Rodrigues, R. Francisco Ricarte Silva, R. Dermival Bispo dos Santos, R. Bruno Felisberto Cavinato",13:00,14:00,17:00
+237,M'Boi Mirim,275,Bloco do Beco,06/02/2027,Período Carnaval,"R. Salgueiro do Campo, R. João do Espirito Santo, R. Antonio da Cruz Messias, R. Aldeia de Joanes",13:00,14:00,18:00
+238,M'Boi Mirim,280,Bloco das Coleguinhas,30/01/2027,Pré Carnaval,"R. Bento Leite da Silva, R. Cosme da Silveira, Av. Bento de Sousa, Av. Agenor de Oliveira, R. Bento Leite da Silva",14:00,15:00,18:00
+239,M'Boi Mirim,295,Bloco Afro Percussivo Batuquedum,31/01/2027,Pré Carnaval,"R. Gabriel Carozza, R. Simão Caetano Nunes, R. Dr. Osmany Borges Pinto, R. Dr. Geraldo Cardoso de Melo Filho, R. Antônio Fortinho e R. Gabriel Carozza",14:00,15:00,18:00
+240,M'Boi Mirim,323,Bloco do Rei,31/01/2027,Pré Carnaval,"Av. Luiz Gushiken, Vd. Marisa Letícia, Av. Luiz Gushiken",13:00,14:00,18:00
+241,M'Boi Mirim,380,Bloco Nega véia,13/02/2027,Pós Carnaval,"R. José Joaquim Gonçalves R. Maria Amélia Gouveia André; R. Amaro Gomes de Andrade, R. José Joaquim Gonçalves",13:00,14:00,18:00
+242,M'Boi Mirim,382,Bloco Eco Campos Pholia,31/01/2027,Pré Carnaval,"Av. Luiz Gushiken, Vd. Marisa Letícia, Av. Luiz Gushiken",10:00,11:00,15:00
+243,M'Boi Mirim,406,Bloco Afro Dandarayó,06/02/2027,Período Carnaval,"Tv. Jaboatão, R. América Latina, R. Raimunda Franklin de Melo, R. Antônio Carlos Nunes, R. America Latina, Tv. Jaboatão",13:00,14:00,18:00
+244,M'Boi Mirim,428,Bloco do Hercu,07/02/2027,Período Carnaval,"R. Ignácio Limas, R. Luiz Flávio de Almeida, R. Francisco Sacco, Av. Alexandrina Malisano de Lima, R. Ignácio Limas",12:00,13:00,17:00
+245,M'Boi Mirim,466,Bloco Afro é di Santo,08/02/2027,Período Carnaval,"Av. Campo Mourão, Av. Bento de Souza, R. Quetena, Rua Domingos Afonso Sertão, Av. Inglaterra, Av. George Anselmi",13:00,14:00,18:00
+246,M'Boi Mirim,470,Bloco Galera da Rampa,07/02/2027,Período Carnaval,"R. Renato da Cunha, Av. Guarujá, R. Mario Totta, R. Leticia",13:00,14:00,18:00
+247,M'Boi Mirim,485,Bloco Fígado de Aço,08/02/2027,Período Carnaval,"Av. Campo Mourão, Av. Agenor de Oliveira, Av. Bento de Souza, R. Quetena, R. Domingos Afonso Sertão, Av. Inglaterra, Av. Jorge Anselmi, Av. Campo Mourão",13:00,14:00,18:00
+248,M'Boi Mirim,599,Revoada 60mais,08/02/2027,Período Carnaval,"R. Ernesto Pasqualucci, R. Manon,R. Luís Baldinato,R. Ernesto Pasqualucci",13:00,14:00,18:00
+249,M'Boi Mirim,609,ParadAlgia,08/02/2027,Período Carnaval,"R. Bonifacio de Monteferrat, Av. Adilson de Brito, Av. Luiz Gushikem, R Bonifacio Monteferrat",13:00,15:00,18:00
+250,M'Boi Mirim,637,Coletivo Timbalata,08/02/2027,Período Carnaval,"R. Santa Rita Sapucaí, R. Henrique de Meise, R. Bocaina de Minas, R. Claudio Manuel, R. Santa Rita Sapucaí",14:00,14:00,18:00
+251,M'Boi Mirim,770,Bloco Império do Morro,09/02/2027,Período Carnaval,"R. Inácio dias de Oliveira, R. João Meimberg, R. Maurício Pacheco Tavares, R. Domingos Marques, R. Francisco Xavier de Abreu, R. João Meimberg, R. Luíz Grassmann, R. Luiz Grassmann, Tv. Andréa Cima, R. Inácio Dias de Oliveira",13:00,15:00,18:00
+252,Mooca,120,Bloco Vai Que Cola,07/02/2027,Período Carnaval,"R. Serra do Japi, 1146 ao 1220",12:00,13:00,17:00
+253,Mooca,41,Bloco dos Trancos,30/01/2027,Pré Carnaval,"R. Santa Catarina, ( entre R. Santa virginia e R. Santo Elias)",13:00,14:00,18:00
+254,Mooca,141,Boca 36,30/01/2027,Pré Carnaval,"R. Maria José da Costa, 01 ao 100",12:00,13:00,17:00
+255,Mooca,161,Bloco O Pinto do Visconde,30/01/2027,Pré Carnaval,"R. Caetano Pinto, R. Torquato Neto, R. Carneiro Leão, R. Azevedo Júnior, R. Wandenkolk, R. Visconde de Parnaíba, R. Caetano Pinto",17:00,18:00,21:00
+256,Mooca,204,Bloco Partideiros do Maria Zélia,07/02/2027,Período Carnaval,R. José Pinheiro Bezerra,08:00,09:00,12:00
+257,Mooca,224,Bloco Pedra no Rim,30/01/2027,Pré Carnaval,"R. Itapira, 144 ao 204 ( vai e volta)",15:00,16:00,18:00
+258,Mooca,256,Belem Belem Agora eu To de Bem,30/01/2027,Pré Carnaval,"R. Taquari, R. Paraupava, R. Arinaia, R. Sapucaia, R. Taquari",12:00,13:00,17:00
+259,Mooca,260,Batuca- Bresser,30/01/2027,Pré Carnaval,"R. Dr. Almeida Lima, R. Visconde de Parnaíba, Pça. Mário Vicente Pedro Piccoli, R. Ipanema, R. Dr. Almeida Lima",15:00,16:00,18:00
+260,Mooca,294,BLOCO RODA SERTANEJA DO JATOBAH,09/02/2027,Período Carnaval,"R. Juventu, 102 ao 02",13:00,14:00,18:00
+261,Mooca,326,Carna Mooca Beeello,07/02/2027,Período Carnaval,"R. Itabaiana, R. Prof. Cunha Filho, R. Dr. Ernesto Moreira, R. Dr. João Batista de Lacerda, R. Itabaiana",13:00,14:00,18:00
+262,Mooca,430,Carnatorrinha 25 - Os Cabecinhas Tãntricos,13/02/2027,Pós Carnaval,"R. Torrinha, R. Visconde de Pedra Branca",13:00,14:00,18:00
+263,Mooca,463,Bloco da Bene!,30/01/2027,Pré Carnaval,"R. General Argolo, 601 ao 206",13:00,14:00,18:00
+264,Mooca,464,Bloco da Bene!,13/02/2027,Pós Carnaval,"R. General Argolo, 601 ao 206",15:00,16:00,18:00
+265,Mooca,541,Bloco Tatuzinho,06/02/2027,Período Carnaval,"R. Martins Pena, R. Almirante Calheiros, R. Gonçalves Crespo, R. Teixeira de Melo, R. Martins Pena",09:00,10:00,14:00
+266,Mooca,549,Bloco Tatuzinho,07/02/2027,Período Carnaval,"R. Icem, 10 ao 80",13:00,14:00,18:00
+267,Mooca,560,Bloco Tatuapé,06/02/2027,Período Carnaval,"Av. Ver. Abel Ferreira, 1250 ao 1718",13:00,14:00,18:00
+268,Mooca,623,Bloco Carnavalesco Moleque Travesso - Organizada Juventus,07/02/2027,Período Carnaval,"R. Javari, 01 ao 179",13:00,14:00,18:00
+269,Mooca,627,Carna Mooca Beeeelinho,09/02/2027,Período Carnaval,"R. Itabaiana, R. Prof. Cunha Filho, R. Dr. Ernesto Moreira, R. Dr. João Batista de Lacerda, R. Itabaiana",10:00,11:00,15:00
+270,Mooca,649,Fanfarroes do Camaleon,08/02/2027,Período Carnaval,"R. Coelho Lisboa, R. Cantagalo, R. Serra de Jurea, R.Euclides Pacheco, R. Coelho Lisboa",10:00,11:00,15:00
+271,Mooca,668,BLOCO UNIÃO,14/02/2027,Pós Carnaval,"R. Campo Largo,R. Pirassununga,R. Ourinhos,R.Campo Largo",13:00,14:00,18:00
+272,Mooca,700,Moradia E Folia,07/02/2027,Período Carnaval,"R. Vieira Martins, R. Inacio de Araujo, R. do Hipódromo, R. Cavalheiro, R. Gomes Cardim, R. 21 de Abril, R. Bresser, R. Inácio de Araujo",13:00,14:00,18:00
+273,Mooca,719,Guerreiros Tabajaras,14/02/2027,Pós Carnaval,"R. Maria Luísa de Pinho, 113 ao 303 (vai e volta)",12:00,13:00,17:00
+274,Mooca,738,Reino Unidos do Canindé,06/02/2027,Período Carnaval,"Av Bom Jardim,R. Araguaia,Av. Bom Jardim",12:00,13:00,17:00
+275,Mooca,756,Bloco Insuportáveis,06/02/2027,Período Carnaval,"R. Ingu, R. Santo Antonio do Pinhal, R. Uparoba, R. Loanda, Pça. Julio Botelho, R. Ingu",13:00,14:00,17:00
+276,Parelheiros,299,Carnacol Folia,07/02/2027,Período Carnaval,"R. Jackson Pollock, R. Nossa Senhora Aparecida, R. Carlos Rasquinho, R.Miguel Rocumback, R. Jackson Pollock",16:00,17:00,18:00
+277,Parelheiros,322,Cordão das Amoxtradas,13/02/2027,Pós Carnaval,"R. Nazle Mauad Lutfi, R. Dr. Dioracy Nascimento, R. Adão Helfstein Píres, R. Amaro de Pontes, Pça. Júlio Cesar de Campos",13:00,14:00,18:00
+278,Parelheiros,784,Bloco Jardim dos Álamos,07/02/2027,Período Carnaval,"R. das Barcaças, R. Tarcicio Vieira do Nascimento",13:00,14:00,18:00
+279,Parelheiros,790,GRCSAES EXTREMO SUL,09/02/2027,Período Carnaval,"R.Terezinha do Prado Oliveira, 01 ao 100",13:00,14:00,18:00
+280,Penha,692,Bloco Casarão,07/02/2027,Período Carnaval,"R. Bacabal R. Catende, R. Crateús,R.Crato,Av. Esperantina, R. Quixodi, R. Bacabal",14:00,15:00,18:00
+281,Penha,23,Carnaval de Rua da Vila Matilde - Bloco Banda das Cachorras,09/02/2027,Período Carnaval,"R. Gil de Oliveira, 177 ao 81",13:00,14:00,18:00
+282,Penha,172,É Pequeno + Balança,13/02/2027,Pós Carnaval,"R. Mirandinha, R. Graciano Xavier, R. Manuel Oliveira Bueno, R. Panhames, R. Embiruçú, R. Demini, R. Leopoldo de Freitas, R. Celina,R. Atuaí",13:00,14:00,18:00
+283,Penha,176,Bloco da Laluca,30/01/2027,Pré Carnaval,"R. Jordânia, Pça. Porto Ferreira, R. Peiropolis, R. Cristália R. Abadiana, Pça. Nossa Senhora Anunciação",13:00,14:00,18:00
+284,Penha,178,Bloco do Juiz - Imperador,07/02/2027,Período Carnaval,"Estrada de Mogi das Cruzes, R. Constância Asson, R. Antonio Machado, Estrada de Mogi das Cruzes",15:00,16:00,18:00
+285,Penha,180,Bloco do Juiz - Patriarca,09/02/2027,Período Carnaval,"R. Coruripe, Av. Antonio Estevão de Carvalho, R. Cabralia Paulista, R. Itaocara, R. Cachoeira Paulista, Av. Antonio Estevão de Carvalho, R.Coruripe",15:00,16:00,18:00
+286,Penha,181,Bloco do Boteco,09/02/2027,Período Carnaval,"R. Saivá, R. Maria sabá, R. Claudia, R. Etelvina,R. Saivá",15:00,16:00,18:00
+287,Penha,185,Bloco do Chiquinho Social Clube,13/02/2027,Pós Carnaval,"R. Santa Bertila, R. Fernandes Porto Alegre, R. Paes de Linhares, R. Pe. Lourenço, Av. Waldemar Carlos Pereira, R. Fernandes Porto Alegre",14:00,15:00,17:00
+288,Penha,213,Bloco Cacique Social Club,30/01/2027,Pré Carnaval,"R. Santa Bertila, R. Fernandes Porto Alegre, R. Paes de Linhares, R. Pe. Lourenço, Av. Waldemar Carlos Pereira, R. Fernandes Porto Alegre",13:00,14:00,18:00
+289,Penha,240,Familia Sabotagem Sabota,13/02/2027,Pós Carnaval,"R. Angélica da Costa Carvalho, Av. Prof. Xavier de Lima, Av. Eng. Soares de Camargo, R. Palmeirina, R. Embaixador Dias Carneiro, R. Pereira de Vasconcelos, R. José Pinto de Melo, R. Dr. Cândido Dores",13:00,14:00,18:00
+290,Penha,272,Bloco Luziânia,31/01/2027,Pré Carnaval,"R. Luziania, R. Iborepi, Av. Maraial, R. da Padroeira e R. Luziania",13:00,14:00,18:00
+291,Penha,290,Bloco da periferia,07/02/2027,Período Carnaval,"Pça. Barra do Ouro, R. Belarmino Siqueira,R. Prof. Leôncio Corrêa",13:00,14:00,18:00
+292,Penha,298,Tradição do Cangaiba,13/02/2027,Pós Carnaval,"R. dos Professores, Av. Cangaiba, R. Manoel de Barros, R. Pedro de Brito, R. dos Professores",13:00,14:00,18:00
+293,Penha,308,Bloco Carnavalesco Levanta Quem Cai,14/02/2027,Pós Carnaval,"Pça. Serra de Tapes, R. São Florêncio, R. Reduto, R. Julio Rinaldi, Pça. Serra de Tapes",13:00,14:00,18:00
+294,Penha,347,Bloco Santinha é a Mãe,13/02/2027,Pós Carnaval,"R. Maestro Jorge Galati, Av. Souza Bandeira, Av. Professor Edgard dos Santos, R. Coronel Eduardo Lejeune, R. Maestro Jorge Galati, R. Arlindo Marques Junior",13:00,14:00,18:00
+295,Penha,398,Bloco de Rua Ação Voluntária,13/02/2027,Pós Carnaval,"R. Olímpio Brás de Souza, R. Félix Otero, R. Aurélio Pinheiro, R. Olímpio Brás de Souza,",13:00,14:00,18:00
+296,Penha,459,"Batucada de Nego Véio, Velha Guarda de Bamba",31/01/2027,Pré Carnaval,R. Maria Carlota,13:00,14:00,18:00
+297,Penha,490,Bloco de Rua Viva a Paz,13/02/2027,Pós Carnaval,"R. Olímpio Brás de Souza, R. Félix Otero, R. Aurélio Pinheiro, R. Olímpio Brás de Souza,",13:00,14:00,18:00
+298,Penha,496,Bloco do Temperadinho,14/02/2027,Pós Carnaval,"R. Astrogildo Cintra, R. Miguel Garcia, Pça. Santa Marina Virgem, R. Astrogildo Cintra",15:00,16:00,18:00
+299,Penha,534,Cordão da Dona Micaela Vieira,31/01/2027,Pré Carnaval,"R. João Ribeiro, R. Padre João, R. Antônio Lobo, R. Matusalém Matoso, R. Betari, R. Dr. Almeida Nogueira",13:00,14:00,18:00
+300,Penha,589,Bloco do Glorioso,08/02/2027,Período Carnaval,"R. Maestro José Tescari, R. Burapão, R. Maestro José Tescari",11:00,12:00,16:00
+301,Penha,631,Bloco do Morcegão,07/02/2027,Período Carnaval,"R. Padre Manuel Barreto,Pça Dilva Gomes Martins",12:00,13:00,17:00
+302,Penha,634,Comunidade da Vila Favela Chic,31/01/2027,Pré Carnaval,"R. Isabel, 185 ao 506",13:00,14:00,18:00
+303,Penha,727,Arte Transforma Vidas,08/02/2027,Período Carnaval,"R. Paulo Marques, R.Icobé, R. Brasitânia, R. Etelvina, R. Brejo Novo,R. Paulo Marques",13:00,14:00,18:00
+304,Penha,736,Familia 13 Memo,08/02/2027,Período Carnaval,"R. Olímpio Brás de Sousa, R. Benedito Passos, R. Antonieta de Moraes, R.Aurélio Pinheiro, R. Olímpio Brás de Sousa",14:00,15:00,18:00
+305,Penha,740,Bloco da Toco,06/02/2027,Período Carnaval,"Av.Marcondes de Brito, R. Dona Matilde, R. Antônio de Souza Campos, Pça Dom Duarte Leopoldo, R. Dr. Pelágio Marques, Av Marcondes de Brito",13:00,14:00,18:00
+306,Perus,551,Valença Perus,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",19:00,20:00,22:00
+307,Perus,584,Perus Folia,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",18:00,19:00,20:00
+308,Perus,633,Acadêmicos do Samba de Perus,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",14:00,15:00,18:00
+309,Perus,646,Bloco Diversidade Unida,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",14:00,15:00,16:00
+310,Perus,669,Turminha do Bem,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",15:00,16:00,18:00
+311,Perus,696,Bloco BeatRua,08/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",13:00,14:00,17:00
+312,Perus,723,Bloco Carnavrau,09/02/2027,Período Carnaval,"Av. Dr. Sylvio de Campos, Pça. Luiz Nery, 418 ao 202",13:00,14:00,18:00
+313,Perus,771,Bloco Cores e Raizes,06/02/2027,Período Carnaval,"R. Gonçalves de Andrade entre R. Mogeiro e R. Sertão de Canutos, Pça do Samba",10:00,11:00,15:00
+314,Perus,776,Baque das Manas,06/02/2027,Período Carnaval,R. Salvador Albano (entre Estrada Cel. José Gladiador e R. Virgínia Castiglioni),13:00,14:00,18:00
+315,Pinheiros,754,Bloco Osvaldo Sargentelli,06/02/2027,Período Carnaval,"R. Prof. Tamandaré Toledo, 14 ao 178",09:00,10:00,14:00
+316,Pinheiros,26,O Fabuloso Bloco Amelie Pulando,30/01/2027,Pré Carnaval,"R. Vupabussu, R. Padre Carvalho, R. Tucambira, R. Ferreira de Araújo, R. Vupabussu, R. Costa Carvalho",14:00,15:00,18:00
+317,Pinheiros,53,Bloco Quizomba,31/01/2027,Pré Carnaval,"R. Henrique Schaumann, 567 ao 125",09:00,10:00,14:00
+318,Pinheiros,61,Bloco Acorda Madalena,09/02/2027,Período Carnaval,"R. Wisard, R. Fidalga, R. Purpurina, R. Fradique Coutinho, R. Wisard",10:00,11:00,14:00
+319,Pinheiros,67,Gringolôco,06/02/2027,Período Carnaval,"R. Inácio Pereira da Rocha, 385 ao 231",16:00,17:00,18:00
+320,Pinheiros,78,Heavy Bloco,13/02/2027,Pós Carnaval,"R. Simão Alvares, R.Benjamim Egas, R. Mourato Coelho,R. Artur de Azevedo, R Simão Álvares",14:00,15:00,18:00
+321,Pinheiros,82,A Ema Gemeu de Canto a Canto,13/02/2027,Pós Carnaval,"R. Padre Garcia Velho, R. Inácio Pereira da Rocha, R. Girassol R. Aspicuelta, R. Medeiros de Albuquerque, R. Gerard David",14:00,15:00,18:00
+322,Pinheiros,105,Arrianu Suassunga,30/01/2027,Pré Carnaval,"R. Padre Carvalho, R. Tucambira, R. Ferreira de Araújo, R. João Elias Saada, R. Padre Carvalho",09:00,10:00,14:00
+323,Pinheiros,113,Bloco Nois Trupica Mas não Cai,31/01/2027,Pré Carnaval,"R. Belmiro Braga, R. Inácio Pereira da Rocha, R. Girassol",13:00,14:00,18:00
+324,Pinheiros,114,MedPholia,13/02/2027,Pós Carnaval,"R. Cristiano Viana, R. Artur de Azevedo",12:00,13:00,17:00
+325,Pinheiros,129,Bloco Meu Amigo Charlie,06/02/2027,Período Carnaval,"R. Filinto de Almeida, 149 ao 90",13:00,14:00,18:00
+326,Pinheiros,143,Bloco de Pífanos de São Paulo,14/02/2027,Pós Carnaval,"R. Girassol, R. Purpurina, R. Harmonia, R. Aspicuelta, R. Girassol",14:00,15:00,18:00
+327,Pinheiros,146,Tabuleiro,13/02/2027,Pós Carnaval,"R. Mourato Coelho, R. Wisard, R. Fidalga, R. Purpurina, R. Harmonia",12:00,13:00,16:00
+328,Pinheiros,151,BLOCO CHIQUE NO URTIMO,09/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",11:00,12:00,16:00
+329,Pinheiros,154,Bloco Toca,31/01/2027,Pré Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,17:00
+330,Pinheiros,155,Bloco Boca (Antigo Bloco Boca de Veludo),31/01/2027,Pré Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",14:00,15:00,18:00
+331,Pinheiros,162,Os Capoeira,06/02/2027,Período Carnaval,"R. Belmiro Braga, R. Inácio Pereira da Rocha",13:00,14:00,18:00
+332,Pinheiros,166,Bloco do Baligão,30/01/2027,Pré Carnaval,"R. João Moura, 595 ao 769",14:00,15:00,18:00
+333,Pinheiros,168,PHOLIA ABBC,30/01/2027,Pré Carnaval,"R. Prof. Tamandaré Toledo, 14 ao 178",13:00,14:00,18:00
+334,Pinheiros,169,PHOLIA ABBC,31/01/2027,Pré Carnaval,"R. Prof. Tamandaré Toledo, 14 ao 178",14:00,15:00,18:00
+335,Pinheiros,182,Bloco do Futuro,30/01/2027,Pré Carnaval,"R. João Elias Saada, R. Ferreira de Araújo. R. Ferreira de Araújo, R. Atuaú, R. Padre Carvalho, R. João Elias Saada",11:00,12:00,16:00
+336,Pinheiros,187,Filhos de Glande,14/02/2027,Pós Carnaval,"R. Campo Alegre, R. Padre Carvalho, R.a João Elias Saada, R. Ferreira de Araújo, R. Atuaú, R. Padre Carvalho, R. Campo Alegre",14:00,15:00,18:00
+337,Pinheiros,199,Bloco Casa Comigo,30/01/2027,Pré Carnaval,"R. Henrique Schaumann, 567 ao 125",11:00,12:00,16:00
+338,Pinheiros,203,Bloco Chega Mais - Anos 80,14/02/2027,Pós Carnaval,R. Nova Veneza 149 ao 184,10:00,11:00,15:00
+339,Pinheiros,205,Bloco SeJoga!,13/02/2027,Pós Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",12:00,13:00,17:00
+340,Pinheiros,212,Grupo Maracatu Bloco de Pedra,06/02/2027,Período Carnaval,"R. Cipriano Jucá, R. Gerard Davi, R. Medeiros de Albuquerque, R. Aspicuelta, R. Girassol, R. Wizard, R. Harmonia, R. Aspicuelta, R. Medeiros de Albuquerque, R. Gerard Davi, R. Cipriano Jucá",14:00,15:00,18:00
+341,Pinheiros,216,Esquerda Ligera,08/02/2027,Período Carnaval,"R. Antonio Bicudo, R. Navarro de Andrade, R. Simão Alvares, R. Sebastião Velho, R. Antonio Bicudo",13:00,14:00,18:00
+342,Pinheiros,217,Esquerda Ligera,30/01/2027,Pré Carnaval,"R. Antonio Bicudo, R. Navarro de Andrade, R. Simão Alvares, R. Sebastião Velho, R. Antonio Bicudo",00:00,14:00,18:00
+343,Pinheiros,239,Bloco do Abrava,30/01/2027,Pré Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",11:00,12:00,16:00
+344,Pinheiros,243,Banda Carnavalesca Macaco Cansado,13/02/2027,Pós Carnaval,"R. Harmonia, R. Wirzad, R. Girassol, R. Aspicuelta, R. Harmonia",14:00,15:00,18:00
+345,Pinheiros,262,Bloco do Ó,31/01/2027,Pré Carnaval,"R. Horacio Lane, R. Inácio Pereira da Rocha, R. Simão Álvares",11:00,12:00,15:00
+346,Pinheiros,268,Bloco do Binguelo,30/01/2027,Pré Carnaval,"R. Mateus Grou, 645 ao 240",13:00,14:00,18:00
+347,Pinheiros,296,Bloco Bastardo,06/02/2027,Período Carnaval,"R. João Moura, R. Artur de Azevedo, R. Mourato Coelho, R. Sebastião Velho, R. Simão Alvares, Artur de Azevedo, R. João Moura",13:00,14:00,18:00
+348,Pinheiros,297,Bloco Bastardo,07/02/2027,Período Carnaval,"R. João Moura, R. Artur de Azevedo, R. Mourato Coelho, R. Sebastião Velho, R. Simão Alvares, Artur de Azevedo, R. João Moura",13:00,14:00,18:00
+349,Pinheiros,307,Bloco do Escocês,06/02/2027,Período Carnaval,"R. Vupabussu, R. Padre Carvalho, R. Tucambira, R. Ferreira de Araújo",09:00,10:00,14:00
+350,Pinheiros,313,Bloco Bastardo,08/02/2027,Período Carnaval,"R. João Moura, R. Artur de Azevedo, R.Lisboa",13:00,14:00,18:00
+351,Pinheiros,314,Bloco Bastardo,09/02/2027,Período Carnaval,"R. João Moura, R. Artur de Azevedo, R. Mourato Coelho, R. Sebastião Velho, R. Simão Alvares, Artur de Azevedo, R. João Moura",13:00,14:00,18:00
+352,Pinheiros,325,México Pra baixo,30/01/2027,Pré Carnaval,"R. Antonio Bicudo, R. Navarro de Andrade, R. Simão Alvares, R. Sebastião Velho, R. Antonio Bicudo",13:00,14:00,18:00
+353,Pinheiros,327,Bloco BenJores,07/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",11:00,12:00,16:00
+354,Pinheiros,328,Bloco Desliga e Vem,13/02/2027,Pós Carnaval,R. Padre Carvalho 799 ao 18,10:00,11:00,15:00
+355,Pinheiros,329,Bloco do Eugênio - Caça e Caçador,31/01/2027,Pré Carnaval,"R. Vupabussu, R. Padre Carvalho, R. Tucambira, R. Ferreira de Araujo, R. Vupabussu",12:00,13:00,17:00
+356,Pinheiros,330,Bloco Toca Um Samba Aí,30/01/2027,Pré Carnaval,"R. Henrique Schaumann, 567 ao 125",13:00,14:00,18:00
+357,Pinheiros,336,Bloco 89,07/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+358,Pinheiros,338,Se fui triste não me lembro,09/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+359,Pinheiros,354,Bloco do Chuvisco,31/01/2027,Pré Carnaval,"R. Joaquim Antunes,R. Artur de Azevedo,R. Fradique Coutinho",14:00,15:00,18:00
+360,Pinheiros,355,Bloco Dré Tarde,08/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+361,Pinheiros,356,Bloco Te Amo sem Culpa,09/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",11:00,12:00,16:00
+362,Pinheiros,357,Bloco Praieiro - Jammil,13/02/2027,Pós Carnaval,"R. Henrique Schaumann, 567 ao 125",09:00,10:00,14:00
+363,Pinheiros,358,Bloco Se Te Pego não Te Largo,13/02/2027,Pós Carnaval,"R. Henrique Schaumann, 567 ao 125",12:00,13:00,17:00
+364,Pinheiros,360,Bloco Revoada de Carnaval,14/02/2027,Pós Carnaval,"R. Ferreira de Araújo, R. Vupabussu, R. Padre Carvalho, R. Tucambira, R. Ferreira de Araujo, R. Vupabussu",13:00,14:00,18:00
+365,Pinheiros,362,Bloco Go Fun TodaTeen,08/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",13:00,14:00,18:00
+366,Pinheiros,379,Bloco Desculpinha Esfarrapada,14/02/2027,Pós Carnaval,"R. Mateus Grou, R. Belmiro Braga",13:00,14:00,18:00
+367,Pinheiros,384,Bloco Lanterna Prime,31/01/2027,Pré Carnaval,"R. Aspicuelta, R. Girassol, R. Inácio Pereira da Rocha",12:00,13:00,17:00
+368,Pinheiros,386,Bloco Lanterna Prime,14/02/2027,Pós Carnaval,"R. Aspicuelta, R. Girassol, R. Inácio Pereira da Rocha",14:00,15:00,18:00
+369,Pinheiros,389,Bloco Unidos Venceremos,30/01/2027,Pré Carnaval,"R. Girassol, R. Aspicuelta, R. Simpatia, R. Girassol",14:00,15:00,18:00
+370,Pinheiros,391,BLOCO BALACO BACO,06/02/2027,Período Carnaval,"R. Tamandaré Toledo, 190 ao 21",13:00,14:00,18:00
+371,Pinheiros,393,Bloco TBT ( Tins e Bens e Tais),31/01/2027,Pré Carnaval,"R. Wisard, R. Fidalga",13:00,14:00,18:00
+372,Pinheiros,399,A Gente se Vira,30/01/2027,Pré Carnaval,"R. Vitorino de Carvalho, R. Evezu, R. Caraça, R. Cariaçá, R. Vitorino de Carvalho",10:00,11:00,15:00
+373,Pinheiros,400,Bloco Kaya na Gandaia,13/02/2027,Pós Carnaval,"R. Wizard, R. Girassol",14:00,15:00,18:00
+374,Pinheiros,401,Não Serve Mestre,13/02/2027,Pós Carnaval,"R. Joaquim Antunes, R. Artur de Azevedo,R. Fradique Coutinho",11:00,12:00,16:00
+375,Pinheiros,404,Não Serve Mestre,08/02/2027,Período Carnaval,"R. Henrique Schaumann, 567 ao 125",14:00,15:00,18:00
+376,Pinheiros,411,Bloco Batuntã,07/02/2027,Período Carnaval,"R.Fidalga, R. Purpurina, R. Harmonia, R, Wisard, R. Fradique Coutinho, R. Purpurina, R. Fidalga.",14:00,15:00,18:00
+377,Pinheiros,422,Bloco Jegue Elétrico SP,06/02/2027,Período Carnaval,"R. Lisboa , R. Artur de Azevedo,R.Antonio Bicudo, R. Sebastião Velho, R.Simão Alvares, R. Artur de Azevedo, R. Lisboa",13:00,14:00,18:00
+378,Pinheiros,424,Bloco Jegue Elétrico SP,07/02/2027,Período Carnaval,"R. Lisboa , R. Artur de Azevedo,R.Antonio Bicudo, R. Sebastião Velho, R.Simão Alvares, R. Artur de Azevedo, R. Lisboa",13:00,14:00,18:00
+379,Pinheiros,443,Gringolôco,30/01/2027,Pré Carnaval,"R. Inácio Pereira da Rocha, 385 ao 231",09:00,10:00,14:00
+380,Pinheiros,444,Gringolôco,07/02/2027,Período Carnaval,"R. Inácio Pereira da Rocha, 385 ao 231",16:00,17:00,18:00
+381,Pinheiros,445,Gringolôco,13/02/2027,Pós Carnaval,"R. Inácio Pereira da Rocha, 385 ao 231",13:00,14:00,18:00
+382,Pinheiros,460,Bloco Me Lembra Que Eu Vou,08/02/2027,Período Carnaval,"R. Henrique Schaumann, 567 ao 125",09:00,10:00,14:00
+383,Pinheiros,492,Vamo Que Vai Ser Legal!,30/01/2027,Pré Carnaval,"R. Joaquim Antunes, R. Artur de Azevedo, R. Fradique Coutinho,",13:00,14:00,18:00
+384,Pinheiros,501,Bloco ROCK'N KIDS - GoFun Experience,09/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",13:00,14:00,18:00
+385,Pinheiros,505,Cordão Carnavalesco Confraria do Pasmado,31/01/2027,Pré Carnaval,"R. Joaquim Antunes, R. Artur de Azevedo, R. Fradique Coutinho,",11:00,12:00,16:00
+386,Pinheiros,511,Bloco do Rock SP,30/01/2027,Pré Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",13:00,14:00,18:00
+387,Pinheiros,547,Bloco Meu Amigo Charlie,14/02/2027,Pós Carnaval,"R. Caetano Velasco, R. Casa do Ator, R. Alvorada, R. Quatá",13:00,14:00,18:00
+388,Pinheiros,552,Carnafacul - O Bloco!,06/02/2027,Período Carnaval,"R. Francisco Leitão, R. Artur de Azevedo,R. Fradique Coutinho",12:00,13:00,17:00
+389,Pinheiros,555,DIVIRTACIDADE,14/02/2027,Pós Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+390,Pinheiros,556,DIVIRTACIDADE,30/01/2027,Pré Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+391,Pinheiros,561,Bloco TeAmo mas Só como Amigo,13/02/2027,Pós Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",14:00,15:00,18:00
+392,Pinheiros,563,Bloco Bésame Mucho,06/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",10:00,11:00,14:00
+393,Pinheiros,564,Bloco dos Loves,30/01/2027,Pré Carnaval,"R. Anna Campos Mellão, R. Nicolau Gagliardi, R.Vupabussu, R. Costa Carvalho, R. Anna Campos Mellão",12:00,13:00,17:00
+394,Pinheiros,565,Bloco Bateria de Rua,06/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",13:00,14:00,18:00
+395,Pinheiros,566,Bloco Bate Coração,30/01/2027,Pré Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",09:00,10:00,14:00
+396,Pinheiros,569,Bloco Quintas Intenções,13/02/2027,Pós Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",09:00,10:00,14:00
+397,Pinheiros,570,Bloco do Rock SP,07/02/2027,Período Carnaval,"R. Harmonia,R. Purpurina,R. Wisard",13:00,15:00,18:00
+398,Pinheiros,594,CarnaRock,06/02/2027,Período Carnaval,"R. Francisco Leitão, R. Artur de Azevedo,R. Fradique Coutinho",08:00,09:00,13:00
+399,Pinheiros,596,Bora pra Resenha,07/02/2027,Período Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",14:00,15:00,18:00
+400,Pinheiros,608,Bloco Reciclaê,08/02/2027,Período Carnaval,Pça. Cel. Custódio Fernandes Pinheiro,12:00,13:00,17:00
+401,Pinheiros,611,As Leis de Gaga,07/02/2027,Período Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",12:00,13:00,17:00
+402,Pinheiros,617,Cordão Bibitantã,06/02/2027,Período Carnaval,"R.Lopes Neto, 206 ao 155 (ida e volta)",12:00,13:00,17:00
+403,Pinheiros,618,Manuela Alcoforado,06/02/2027,Período Carnaval,"R. da Consolação, Al. Itu, R. Bela Cintra, Al. Jaú",13:00,14:00,18:00
+404,Pinheiros,619,Bloco carnavalesco Volta Amélia,30/01/2027,Pré Carnaval,"R. Original, R. Jericó, R. Purpurina, R. Harmonia",14:00,15:00,18:00
+405,Pinheiros,658,Bloco do Piruka,09/02/2027,Período Carnaval,"R. Filinto de Almeida, 149 ao 90",13:00,14:00,18:00
+406,Pinheiros,661,Pocket do Vou de Táxi,06/02/2027,Período Carnaval,"R. Filinto de Almeida, R. Rodesia, R. Jericó, R. Original, R. Filinto de Almeida",13:00,14:00,18:00
+407,Pinheiros,662,Era Hard Que Faltava,07/02/2027,Período Carnaval,"R. Francisco Leitão, R. Artur de Azevedo, R. Fradique Coutinho",12:00,13:00,17:00
+408,Pinheiros,664,Bloco Carnamauri,31/01/2027,Pré Carnaval,"R. Capitão Francisco Padilha, R. Padre Manuel Chagas, R. Rússia, R. Baviera",12:00,13:00,17:00
+409,Pinheiros,673,Bloco Billboard,08/02/2027,Período Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",11:00,12:00,16:00
+410,Pinheiros,675,Pocket Vou de Táxi,08/02/2027,Período Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",13:00,14:00,18:00
+411,Pinheiros,677,Grêmio Recreativo Bloco Nu Interessa,30/01/2027,Pré Carnaval,"R. Filinto de Almeida, R. Rodesia, R. Jericó, R. Original, R. Filinto de Almeida",13:00,14:00,18:00
+412,Pinheiros,680,Bloco Ordinária,14/02/2027,Pós Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",15:00,16:00,18:00
+413,Pinheiros,686,Os Madalena,13/02/2027,Pós Carnaval,"Rua Fidalga, R. Purpurina, R. Fradique, R. Wisard, R. Fidalga",13:00,15:00,18:00
+414,Pinheiros,695,Bloco Ilariê,30/01/2027,Pré Carnaval,"R. Fidalga, Pça. Eder Sader",13:00,14:00,18:00
+415,Pinheiros,741,Bloco da Massa,06/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",14:00,15:00,18:00
+416,Pinheiros,743,Bloco Eduardo e Mônica,06/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",13:00,14:00,18:00
+417,Pinheiros,746,Bloco dos Vaqueiros,08/02/2027,Período Carnaval,"Av. Prof. Frederico Hermann Júnior, 555 ao 345",12:00,13:00,17:00
+418,Pinheiros,777,BESTA É TU,30/01/2027,Pré Carnaval,"R. Wizard, R. Girassol, R. Purpurina, R. Fradique Coutinho, R. Wizard",13:00,14:00,18:00
+419,Pinheiros,796,BLOCO DO ZIRIGUIDUM,06/02/2027,Período Carnaval,"R. Fidalga, R. Wizard, R. Girassol, R, Purpurina, R. Fidalga",14:00,15:00,18:00
+420,Pinheiros,800,Bloco Eu Vou Chamar O Síndico,07/02/2027,Período Carnaval,"R. Francisco Leitão, R. Artur de Azevedo, R. Fradique Coutinho",14:00,15:00,18:00
+421,Pinheiros,801,Bloco das Marinheiras,06/02/2027,Período Carnaval,"R. Cristiano Viana,R. Artur Azevedo",12:00,13:00,17:00
+422,Pinheiros,808,Bloco dos Motoka,06/02/2027,Período Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",10:00,11:00,16:00
+423,Pinheiros,810,Bloco Burburinho,06/02/2027,Período Carnaval,"R. Caetano Velasco, R. Casa do Ator, R. Alvorada, R. Quatá",13:00,14:00,18:00
+424,Pinheiros,816,Bloco Espia Só,08/02/2027,Período Carnaval,"R. Filinto de Almeida, R. Rodésia, R. Jericó, R. Costa Lobo, R. Filinto de Almeida",13:00,14:00,18:00
+425,Pinheiros,818,Os Inzikáveis,08/02/2027,Período Carnaval,"R. Wisard, R. Girassol, R. Purpurina, R. Fradique Coutinho, R. Wisard",13:00,14:00,18:00
+426,Pinheiros,820,Bloco Todo Mundo Tem Um,06/02/2027,Período Carnaval,"R. Fidalga, R. Wizard, R. Girassol, R, Purpurina, R. Fidalga",09:00,10:00,15:00
+427,Pinheiros,827,Bloco EDM +,07/02/2027,Período Carnaval,"R. Cristiano Viana, R. Artur Azevedo",13:00,14:00,18:00
+428,Pinheiros,834,Ô Nois de Novo,07/02/2027,Período Carnaval,"R. Padre Carvalho, R. Ferreira de Araújo, R. Tucambira, R. Padre Carvalho",12:00,13:00,17:00
+429,Pinheiros,828,edm +,06/02/2027,Período Carnaval,"R. Filinto de Almeida, 149 ao 90",10:00,11:00,16:00
+430,Pinheiros,538,Castelo Rá-Tim-Bloco,30/01/2027,Pré Carnaval,R. Por do Sol entre R. Alpes do Jaraguá,13:00,14:00,18:00
+431,Pinheiros,359,Bloco Quebra Aê,14/02/2027,Pós Carnaval,"R. Henrique Schaumann, 567 ao 125",08:00,09:00,13:00
+432,Pinheiros,844,É o Tcham,13/02/2027,Pós Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",09:00,10:00,14:00
+433,Pinheiros,845,Saulo,13/02/2027,Pós Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",12:00,13:00,17:00
+434,Pinheiros,846,Bloco do Silva,13/02/2027,Pós Carnaval,"Av. Brigadeiro Faria Lima, 4100 ao 4500",14:00,15:00,18:00
+435,Pinheiros,847,Bloco do Pablo,14/02/2027,Pós Carnaval,"R. Henrique Schaumann, 567 ao 125",14:00,15:00,18:00
+436,Pirituba/Jaraguá,103,Bloco dos Zattrevidos,06/02/2027,Período Carnaval,"R. Jenny Bonilha Costivelli, R. Dr. Joy Arruda, Pça. XXV de Novembro, R. Prof. José Lourenço, R.Centenário do Sul, R. Domingos Pereda, R. Dr. Mário Gatt, R. Mons. Manoel Gomes, R. Jenny Bonilha Costivelli",14:00,15:00,18:00
+437,Pirituba/Jaraguá,150,BLOCO CARNAVALESCO ZÉ DA ESKINA,07/02/2027,Período Carnaval,"R. Adalberto Melo Lucena, R. Romão Martins, R. Adalberto Melo Lucena",14:00,15:00,18:00
+438,Pirituba/Jaraguá,309,Bloco Eu Sou do Axé comunidade,13/02/2027,Pós Carnaval,"R. Vicente Amato Sobrinho, 61 ao 828",14:00,15:00,18:00
+439,Pirituba/Jaraguá,363,BLOCO CARNAVALESCO KABRA DA PESTE CORO E KACETE,06/02/2027,Período Carnaval,"R. Vicente Amato Sobrinho, 61 ao 828",14:00,15:00,18:00
+440,Pirituba/Jaraguá,432,Bloco do Gleubs,31/01/2027,Pré Carnaval,"R. Jacintho Pereira, R. Aiuca",13:00,14:00,18:00
+441,Pirituba/Jaraguá,434,Bloco do Gleubs,07/02/2027,Período Carnaval,"R. Jacintho Pereira, R. Aiuca",16:00,17:00,18:00
+442,Pirituba/Jaraguá,436,Bloco do Gleubs,09/02/2027,Período Carnaval,"R. Jacintho Pereira, R. Aiuca",16:00,17:00,18:00
+443,Pirituba/Jaraguá,440,Bloco do Gleubs,14/02/2027,Pós Carnaval,"R. Jacintho Pereira, R. Aiuca",13:00,14:00,18:00
+444,Pirituba/Jaraguá,510,Bloco AYO,07/02/2027,Período Carnaval,R. Nova Era (junto a R. Adele Zarzur) até a Pça. Monsenhor Escrivá.,13:00,14:00,18:00
+445,Pirituba/Jaraguá,621,Mychama q eu vou,14/02/2027,Pós Carnaval,Pça Jardim Felicidade entre R. Padre Guido Del Toro e R. Lino Pinto dos Santos.,13:00,14:00,18:00
+446,Pirituba/Jaraguá,663,Dia de Folia,07/02/2027,Período Carnaval,"R. Joaquim Pimentel, R. da Cooperação.",13:00,14:00,18:00
+447,Pirituba/Jaraguá,666,Os donos da rua,07/02/2027,Período Carnaval,Rua Bernardo Coelho até rua André maia,15:00,16:00,18:00
+448,Pirituba/Jaraguá,684,Bloco Família Sem Valor,07/02/2027,Período Carnaval,"R Angelo da Silva, R. Dois, R. Angelo da Silva,R Três",14:00,15:00,18:00
+449,Pirituba/Jaraguá,733,QUINTAL DO BRONKS,09/02/2027,Período Carnaval,"Travessa Lázaro Merono, R. Laura Godinho, R. João Amado Coutinho, R. Laura Godinh,Travessa Lázaro Merono",12:00,13:00,17:00
+450,Pirituba/Jaraguá,774,Bloco Lero Lero,07/02/2027,Período Carnaval,"R. Nova Era, Pça Monsenhor Escrivá",13:00,14:00,18:00
+451,S. Miguel Paulista,75,Bloco Afro Percussivo Filhas da Mãe África,08/02/2027,Período Carnaval,"R. Cumarú, R. Ribeiro dos Santos, R. Abaitinga, R. Inhabata, R. Cumaru",14:00,15:00,18:00
+452,S. Miguel Paulista,230,BLOCO DO BAIÃO,09/02/2027,Período Carnaval,Av. Dr. José Aristodemos Pinotti,13:00,14:00,18:00
+453,S. Miguel Paulista,315,União da Vila Curuçá,09/02/2027,Período Carnaval,Av. Dr. José Aristodemos Pinotti,13:00,14:00,18:00
+454,S. Miguel Paulista,324,Bloco Belas & Empreendedoras e Mel'S,09/02/2027,Período Carnaval,Pça. Fortunato da Silveira,14:00,15:00,17:00
+455,S. Miguel Paulista,442,Bloco Forróterapia,09/02/2027,Período Carnaval,Pça. Fortunato da Silveira,13:00,14:00,18:00
+456,S. Miguel Paulista,448,Bloco da ACDEM,09/02/2027,Período Carnaval,Pça. Fortunato da Silveira,14:00,15:00,18:00
+457,S. Miguel Paulista,451,Bloco do Mano Veio e Mano Novo,09/02/2027,Período Carnaval,Pça. Fortunato da Silveira,14:00,15:00,18:00
+458,S. Miguel Paulista,512,Bloco Belas & Empreendedoras,09/02/2027,Período Carnaval,Pça. Fortunato da Silveira,14:00,15:00,18:00
+459,S. Miguel Paulista,674,Bloco Afro da Vovó Zulma,09/02/2027,Período Carnaval,"R. Rio do Sono, entre R. Cidade dos Reis e R. Adobê",14:00,15:00,18:00
+460,S. Miguel Paulista,729,Bloco samba do recôncavo,06/02/2027,Período Carnaval,"R. Prof. Alcebíades Sarmento, R. Agenor Rocha,R. Prof. Alcebíades Sarmento",14:00,15:00,18:00
+461,S. Miguel Paulista,749,Bloco de Samba Vamo. Q Vamo,06/02/2027,Período Carnaval,"R. José Ferreira Crespo, R. José de Aguiar ,R. Professor Assis Veloso , Av. Prof. Argemiro Silvestre, R. José Ferreira Crespo",14:00,15:00,18:00
+462,S. Miguel Paulista,762,Negretis Folia,09/02/2027,Período Carnaval,"R. Adão Manoel da Silva, R. da Paz, R. Nova Horizonte, R. Rio Quati, R. Benedito Brandão, R. Principal",10:00,11:00,13:00
+463,S. Miguel Paulista,805,Bloco Samba na Rua,08/02/2027,Período Carnaval,"R. Geraldo Machado,R. Cachoeira do Manganal,R. Salinas do Mossoró, R.Gruta das Princesas, R. Manoel Alves Augustinho Alves,R. Benedito Vicente, R. Cachoeira Mangaval",10:00,11:00,15:00
+464,Santana/Tucuruvi,772,Terapia de Segunda,08/02/2027,Período Carnaval,Av. Eng. Caetano Álvares (entre a R. Meireles Reis e Av. Daniel Malettini),13:00,14:00,18:00
+465,Santana/Tucuruvi,539,Ritaleena,07/02/2027,Período Carnaval,Av. Eng. Caetano Álvares,12:00,13:00,17:00
+466,Santana/Tucuruvi,630,Engenheiro Caetano na Folia,06/02/2027,Período Carnaval,"R. Pedro Romero, Av. Eng. Caetano Álvares",14:00,15:00,18:00
+467,Santana/Tucuruvi,28,Bloco Pracinha,30/01/2027,Pré Carnaval,"R. Santo Egídio, R. Itamarati, R. Santo Egídio",14:00,15:00,18:00
+468,Santana/Tucuruvi,95,Bloco Cultural Carnavalesco Boêmios da Madame,14/02/2027,Pós Carnaval,"Av. Eng. Caetano Álvares, 6600 ao 7000",14:00,15:00,18:00
+469,Santana/Tucuruvi,125,Bloco carnavalesco Todos na Contra mão,30/01/2027,Pré Carnaval,"R. Cel. Lúcio Rosales, R. Macaia Mirim, R. Dr. Cesar, R. Cel. Lúcio Rosales",15:00,16:00,18:00
+470,Santana/Tucuruvi,368,Bloco #VemDançar,31/01/2027,Pré Carnaval,"Av. Eng. Caetano Álvares, 6580 a 7900",13:00,14:00,18:00
+471,Santana/Tucuruvi,394,Viracopo,14/02/2027,Pós Carnaval,"R. Cel. Lúcio Rosales, R. Macaia Mirim, R. Dr. Cesar, R. Cel. Lúcio Rosales",13:00,14:00,18:00
+472,Santana/Tucuruvi,412,Bloco Socanelas,30/01/2027,Pré Carnaval,Av. Eng. Caetano Álvares,12:00,13:00,17:00
+473,Santana/Tucuruvi,416,Gremio Recreativo Bloco do Policarpo Maluco,31/01/2027,Pré Carnaval,Pça. Dr. Policarpo de Magalhães Viotti,14:00,15:00,17:00
+474,Santana/Tucuruvi,450,Bloco Carnavalesco Segunda Sem Lei,13/02/2027,Pós Carnaval,Av. Eng. Caetano Álvares,14:00,15:00,17:30
+475,Santana/Tucuruvi,457,Bloco da Nanda,09/02/2027,Período Carnaval,Av. Eng. Caetano Álvares,14:00,15:00,18:00
+476,Santana/Tucuruvi,482,BumbáBloco,08/02/2027,Período Carnaval,R. Viri,14:00,15:00,18:00
+477,Santana/Tucuruvi,573,Bloco Tradição da Parada Inglesa,14/02/2027,Pós Carnaval,R. Viri,14:00,15:00,18:00
+478,Santana/Tucuruvi,647,Bloco do Pequeno Burguês,13/02/2027,Pós Carnaval,"R. Castro Maia, Parque Domingos Luís, R. Prof. Fábio Fanucchi, Parque Domingos Luís, R. Castro Maia",12:00,13:00,17:00
+479,Santana/Tucuruvi,713,Bloco da Pracinha,06/02/2027,Período Carnaval,"Pça. Dr. Antônio Mercado, 20 ao 66",13:00,14:00,18:00
+480,Santana/Tucuruvi,728,Bloco do Paulicéia,31/01/2027,Pré Carnaval,"Av. Águas de São Pedro, R. Maria do Carmo Sene, R. Professor Alfredo Bresser, R. Julia Lopes de Almeida, Pça. Lions, Av. Águas de São Pedro",14:00,15:00,18:00
+481,Santana/Tucuruvi,815,"Inimigos do Fim, Sou da Madrugada , me respeite.",07/02/2027,Período Carnaval,R. Salete (ida e volta),14:00,15:00,18:00
+482,Santo Amaro,716,TRIO ELÉTRICO BABY DO BRASIL,09/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",12:00,13:00,17:00
+483,Santo Amaro,31,Xeró NuZoi,31/01/2027,Pré Carnaval,"R. Agostino Togneri, (entre R. Arnaldo Magniccaro e Av. Salim Antônio Curiati)",13:00,14:00,18:00
+484,Santo Amaro,152,Sambão,31/01/2027,Pré Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",12:00,13:00,17:00
+485,Santo Amaro,156,ASSOCIACAO RECREATIVA E CULTURAL BLOCO CARNAVALESCO BLOCO LOVE LIFE,31/01/2027,Pré Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",13:00,14:00,18:00
+486,Santo Amaro,303,Bloco Vegas,06/02/2027,Período Carnaval,"R. Dr. Aramis Ataíde, R. Cel. Adriano Machado",13:00,14:00,18:00
+487,Santo Amaro,521,Bloco do Geraldinho,06/02/2027,Período Carnaval,"R. Frei Canisio, 30 ao 169",12:00,13:00,17:00
+488,Santo Amaro,558,Bloco da Paz,07/02/2027,Período Carnaval,"R. da Paz, R. Amaro Guerra, R. Eng. Mesquita Sampaio, R. da Paz",13:00,14:00,18:00
+489,Santo Amaro,574,Bloco Andança,14/02/2027,Pós Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",15:00,16:00,18:00
+490,Santo Amaro,604,Timbalada,08/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",13:00,14:00,18:00
+491,Santo Amaro,614,Carlinhos Brown,09/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",13:00,14:00,18:00
+492,Santo Amaro,622,BLOCO DO GUERRA,06/02/2027,Período Carnaval,"R. Cristóvão Pereira, R. Gabrielle D’Anuzzio, R. Republica do Iraque, R. Edson, R. Conde de Porto Alegre, R. João de Souza Dias, R. Cristóvão Pereira",13:00,14:00,18:00
+493,Santo Amaro,797,Bloco da Paz,06/02/2027,Período Carnaval,"R. da Paz, R. Amaro Guerra, R. Eng. Mesquita Sampaio, R. da Paz",13:00,14:00,17:00
+494,Santo Amaro,832,Fogo nos Ares... Só Vem!!!,08/02/2027,Período Carnaval,"R. República do Iraque, R. João de Souza Dias, R.Cristovão Pereira, R. Gabriele D Annuzio,R. República do Iraque",13:00,14:00,18:00
+495,Santo Amaro,683,Não era Amor era ???,09/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",10:00,11:00,15:00
+496,Santo Amaro,678,MELHOR EU IR no Bloco,13/02/2027,Pós Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",13:00,14:00,18:00
+497,Santo Amaro,812,Bloco do Ne-Yo,08/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",11:00,12:00,16:00
+498,Santo Amaro,814,Bloco da Ana Castela,06/02/2027,Período Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",10:00,11:00,14:00
+499,Santo Amaro,848,Nattanzinho,30/01/2027,Pré Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",09:00,10:00,14:00
+500,Santo Amaro,849,Bloco Vybbe,30/01/2027,Pré Carnaval,"R. Laguna, entre R. Bragança Paulista e R. Castro Verde",13:00,14:00,18:00
+501,São Mateus,282,São Mateus em Movimento,07/02/2027,Período Carnaval,"R. Domiziano Rossi, R. Eduardo de Martino, R. Luis Giudice, Av. Vitaliano Rotellini",13:00,14:00,18:00
+502,São Mateus,405,Bloco de Rua Pode Entrar,30/01/2027,Pré Carnaval,"R. Forte do Triunfo, entre R. Forte do Rio Branco e R. Forte dos Franceses",13:00,14:00,18:00
+503,São Mateus,493,Bloco Carnavalesco Renascer,30/01/2027,Pré Carnaval,"R. Forte do Triunfo, entre R. Forte do Rio Branco e R. Forte dos Franceses",13:00,14:00,18:00
+504,São Mateus,509,Deus me livre de Fofoca,06/02/2027,Período Carnaval,R. Cruzes de Pedra,13:00,14:00,18:00
+505,São Mateus,516,Tantinho do kekere,09/02/2027,Período Carnaval,"Rua Luis Gildice , rua Eduardo de Martinho, rua Cônego José Maria Fernandes, rua Vitorio Azallin e termina rua Luis Gildice 15",13:00,14:00,18:00
+506,São Mateus,520,Bloco das Pretas e dos Foliões do 9,07/02/2027,Período Carnaval,"R. Sebastião de Mendonça, R. Dr. Paulo de Queiroz, R. Sebastião de Mendonça",14:00,15:00,18:00
+507,São Mateus,598,Amigos Solidários,07/02/2027,Período Carnaval,"Travessa Malva Pavão, 67 (entre Travessa Meiri e R. Morro das Pedras)",14:00,15:00,18:00
+508,São Mateus,620,Tantinho Kekere,09/02/2027,Período Carnaval,"R. Luis Gildice, R. Eduardo de Martinho, R. Cônego José Maria Fernandes, R. Vitório Azalin, R. Luis Giudice",12:00,13:00,17:00
+509,São Mateus,724,Grupo Carnavalesco de Chutas e Pepinos e suas Belas Cholitas,09/02/2027,Período Carnaval,"R. de Servidão, R. Lourenço Testa, R. de Servidão",12:00,13:00,16:00
+510,São Mateus,734,ONG NOSSO ESPAÇO,09/02/2027,Período Carnaval,"R. Vercinio Pereira de Souza, R. Joao Gomes Pereira, R. Conego Antonio Dias Pequeno, R.Vercinio Pereira de Souza",13:00,14:00,17:45
+511,São Mateus,782,Bloco Afro Expresso Baianista,06/02/2027,Período Carnaval,"R. Carlos Vivaldi, R. Augusto de Candia, R. Maria Cursi, R. Augusto Giorgio",13:00,14:00,18:00
+512,São Mateus,793,A Estação do Samba,07/02/2027,Período Carnaval,"R. Carlos Vivaldi, R. Augusto de Candia, R. Maria Cursi, R. Augusto Giorgio",13:00,14:00,18:00
+513,Sapopemba,403,Favela folia fest,13/02/2027,Pós Carnaval,"R. Charles Best, entre R. Benjamin de Tudela e R. Domenico Del Pane",13:00,14:00,18:00
+514,Sapopemba,766,Bloco do Prima,07/02/2027,Período Carnaval,R. Estevão de Loreto (entre R. Lopes Benavides e nº 1000 - Rua sem saída),13:00,14:00,18:00
+515,Sapopemba,806,Bloco eu sou fogo você é paixão,09/02/2027,Período Carnaval,R. Dr.Tolstoi de Carvalho ( entre R. Francisco Pereira de Souza e R. Carolina Maria de Jesus,12:00,13:00,17:00
+516,Sapopemba,813,Bloco Tá Suavi,09/02/2027,Período Carnaval,"R. Marcondes Machado, 14 ao 54",12:00,13:00,17:00
+517,Sé,170,Acadêmicos da Barra Funda,06/02/2027,Período Carnaval,"Al. Barão de Limeira, 1524 ao 671",11:00,12:00,16:00
+518,Sé,639,Bloco Lx,09/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",10:00,11:00,15:00
+519,Sé,641,Bloko Conká,09/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",11:00,12:00,16:00
+520,Sé,201,Pipoca da Rainha,14/02/2027,Pós Carnaval,"R. da Consolação, 2101 ao 585",13:00,14:00,18:00
+521,Sé,613,Bloco Presidente,07/02/2027,Período Carnaval,"Al. Barão de Limeira, 1524 ao 671",08:00,09:00,13:00
+522,Sé,22,CARNABLACK,06/02/2027,Período Carnaval,"R. Sete de Abril, R. Dom José de Barros, R. 24 de Maio, Pça. Ramos de Azevedo, R. Barão de Itapetininga, R. Marconi, Pça. Dom José Gaspar",11:00,12:00,16:00
+523,Sé,24,SÚBETE!,09/02/2027,Período Carnaval,"Pça. Dom Orione, R. Rui Barbosa, R. João Passalaqua R. Santo Antonio, R. Luiz Porrio, R. João Passalaqua",13:00,14:00,17:00
+524,Sé,62,Blocos dos Sem Tetos,30/01/2027,Pré Carnaval,"Av. São João, Av. Ipiranga, Av. São Luís, R. Coronel Xavier de Toledo, Pça. Ramos, Av. São João",16:00,17:00,18:00
+525,Sé,34,Bloco da Abolição,30/01/2027,Pré Carnaval,"Pça. General Craveiro Lopes, R. Abolição, R. Humaitá, R. Conselheiro Carrão, R. Treze de Maio, R. Santo Antônio, Pça. General Craveiro Lopes",12:00,13:00,17:00
+526,Sé,36,BLOCO UNIDOS DO BANHO PRA GERAL,09/02/2027,Período Carnaval,"R. Manoel Dutra, R. Rui Barbosa, R.Conselheiro Carrão, R. Treze de Maio, R. Manoel Dutra",11:00,12:00,16:00
+527,Sé,39,Bloco dos Bancários,06/02/2027,Período Carnaval,"R. São Bento, R. Direita, R. José Bonifácio, R. Quintino Bocaiuva, R. Direita, R. São Bento",10:00,11:00,15:00
+528,Sé,43,Bloco Klezmer do Bom Retiro,31/01/2027,Pré Carnaval,"R. Correia de Melo, R. da Graça, R. Lubavitch, R. Guarani, R. Newton Prado, R. Júlio Conceição, R. Mamoré, R. Joaquim Murtinho, R. Correia de Melo",13:00,14:00,18:00
+529,Sé,207,Bloco Bahia Sampa,30/01/2027,Pré Carnaval,"Av. São João, Av. Ipiranga, Pça. da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo",11:00,12:00,16:00
+530,Sé,47,Bloco Otaku,09/02/2027,Período Carnaval,Pça. da Liberdade,13:00,14:00,18:00
+531,Sé,54,Vra power o bloco,06/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça. da República, R. Marquês de Itu, R. Bento Freitas, Lgo. do Arouche",13:00,14:00,18:00
+532,Sé,55,Bloco Boli,31/01/2027,Pré Carnaval,"Pça. Antônio Prado, R. Quinze de Novembro, R. da Quitanda, R. Alvares Penteado, Lgo. do Café",12:00,13:00,17:00
+533,Sé,57,Bota pra Ferver,07/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",12:00,13:00,17:00
+534,Sé,60,Bloco Ressaca do Cambuci,30/01/2027,Pré Carnaval,"Largo do Cambuci, R. Luis Gama, R. Cesário Ramalho, R. Barão de Jaguara, R. Silveira da Mota, R. dos Alpes, R. Jerônimo de Albuquerque, R. Barão de Jaguara, R. Silveira da Mota, R. Luís Gama",14:00,16:30,20:00
+535,Sé,65,Cordão do Samba do Bule,13/02/2027,Pós Carnaval,"R. Matarazzo, R. Barra do Tibagi, R. General Flores, R. Jaraguá, R. Newton Prado",13:00,14:00,18:00
+536,Sé,418,Bloco Carnavalesco tô no Vermelho,30/01/2027,Pré Carnaval,"Largo do Arouche, R. Vieira de Carvalho, Pça. da Republica R. Marques de Itu, Pça. da Republica, Av. Ipiranga",15:00,16:00,18:00
+537,Sé,507,Bloco das Putas Vampiras,30/01/2027,Pré Carnaval,"Largo do Paissandu, Av. São João, Av Ipiranga, R. 24 de Maio, Pça. Ramos de Azevedo (em frente ao Theatro Municipal)",15:00,16:00,18:00
+538,Sé,72,Perdi foi Tudo,30/01/2027,Pré Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça. da República, R. Marques de Itu, R. Bento Freitas, Largo do Arouche, Av. Vieira de Carvalho",14:00,15:00,18:00
+539,Sé,73,Unidos da Barra Funda,31/01/2027,Pré Carnaval,"R. Martim Francisco, R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R.Martim Francisco",15:00,16:00,18:00
+540,Sé,76,Perdi foi Tudo/Big Bear,06/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça. da República, R. Marquês de Itu, R. Bento Freitas, Largo do Arouche",09:00,10:00,14:00
+541,Sé,276,A Madonna Tá Aqui,30/01/2027,Pré Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",11:00,12:00,16:00
+542,Sé,81,Bloco da Salete Campari,09/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",13:00,14:00,18:00
+543,Sé,88,Bloco da Salete Campari,13/02/2027,Pós Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",12:30,13:30,17:30
+544,Sé,92,Sol na Cara!,07/02/2027,Período Carnaval,"R. Quintino Bocaiuva, Lgo. da Misericórdia, R. Direita, R. Senador Feijó, R. Quintino Bocaiuva, R. Benjamin Constant, Pça. da Sé, R. Direita Lgo. da Misericórdia, R. Quintino Bocaiuva",11:00,12:00,15:00
+545,Sé,80,Bloco da Salete Campari,30/01/2027,Pré Carnaval,"Av. São João,Av. Ipiranga, Pça. da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo",13:00,14:00,18:00
+546,Sé,96,Domingo Ela não Vai,07/02/2027,Período Carnaval,"Av. Ipiranga, Av. São João, Pça. da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo",11:00,12:00,16:00
+547,Sé,98,Ezatamentchy,09/02/2027,Período Carnaval,"R. Fortunato, R. Canuto do Val, R. Martins Francisco, R. Frederico Abranches, R. Fortunato",12:00,13:00,17:00
+548,Sé,99,Somos Todos Carmen,08/02/2027,Período Carnaval,"R. Fortunato, R. Canuto do Val, R. Martins Francisco, R. Frederico Abranches, R. Fortunato",12:00,13:00,17:00
+549,Sé,127,Bloco Vez e Voz,30/01/2027,Pré Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",13:00,14:00,18:00
+550,Sé,101,Bloco Dramas de Sapatão,06/02/2027,Período Carnaval,"R. Santa Isabel, R. Bento Freitas, R. Rego Freitas, Largo do Arouche, R. do Arouche, R. Aurora, R. Santa Isabel",12:00,13:00,17:00
+551,Sé,112,Bloco Santa Casa,13/02/2027,Pós Carnaval,"R. Martim Francisco, R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R. Martim Francisco",12:00,13:00,17:00
+552,Sé,115,Espício Geral,07/02/2027,Período Carnaval,"R. General Jardim, R. Dr. Vila Nova, R. Marjor Sertório, R. Cesário Mota, R. General Jardim, R. Dr. Via Nova, R. Major Sertório, Praça Rotary (Monteiro Lobato)",15:00,16:00,18:00
+553,Sé,116,Bloco Siga Bem Caminhoneira,07/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho. Pça.da República, Av. Ipiranga",13:00,14:00,18:00
+554,Sé,119,Vermelhão,06/02/2027,Período Carnaval,"R. Conselheiro Crispiniano, R. Sete de Abril, R. Dom José de Barros, R. 24 de Maio, R. Conselheiro Crispiano, R. Barão de Itapetininga, R. Marconi, R. Sete de Abril, R. Conselheiro Crispiniano",15:00,16:00,18:00
+555,Sé,122,Bloco Segura a Onça,08/02/2027,Período Carnaval,"R. Bento Freitas, Lgo. do Arouche, R. Vieira de Carvalho, Pça. Da República, Av. São Luis, R. Cel. Xavier de Toledo, R. Cons. Crispiniano, Av. São João, Av. Ipiranga, Pça. Da República, R. Marquês de Itu e R. Bento Freitas",13:00,14:00,18:00
+556,Sé,123,Broco da Burocra,30/01/2027,Pré Carnaval,"R. Barão de Limeira, R. Lopes de Oliveira, R. Capistrano de Abreu, R. Souza Lima",10:00,11:00,15:00
+557,Sé,124,Brega Bloco,06/02/2027,Período Carnaval,"R. Treze de Maio, Pça.Dom Orione, R. Rui Barbosa R. Santo Antonio, R. Treze de Maio",13:00,14:00,18:00
+558,Sé,233,Manada,06/02/2027,Período Carnaval,"R. Conselheiro Brotero, R. Capistrano de Abreu, R. Lopes de Oliveira, R. Vitorino Camilo, R. Sousa Lima, R. Camerino, R. Lopes de Oliveira, R. Vitorino Camilo, R. Sousa Lima",08:00,09:00,13:00
+559,Sé,130,Bloco Eu Sou do Axé,08/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",13:00,14:00,18:00
+560,Sé,131,Bloco Preto ZUMBIIDO Afropercussivo,06/02/2027,Período Carnaval,"Largo do Paissandu, Av. São João, Av. Ipiranga, Av. São Luiz, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo, Largo do Paissandu",15:00,16:00,18:00
+561,Sé,134,Bloco Paradinho (antigo Sotero),31/01/2027,Pré Carnaval,R. Aureliano Coutinho,12:00,13:00,17:00
+562,Sé,136,Bloco Vez e Voz,06/02/2027,Período Carnaval,"Pça Dom José Gaspar, R. Bráulio Gomes, R. Cel Xavier de Toledo, Theatro Municipal, R. 24 de maio,R. Dom José de Barros, R. Sete de Abril, Pça. Dom José Gaspar",13:00,14:00,18:00
+563,Sé,138,Acadêmicos do Baixo Augusta,31/01/2027,Pré Carnaval,"R. da Consolação, 2101 ao 585",13:00,14:00,18:00
+564,Sé,140,Bloco Banda do Fuxico,31/01/2027,Pré Carnaval,"Av. Vieira de Carvalho, Pça. da República, Av. São Luís, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo, Teatro Municipal, R. Conselheiro Crispiniano, Lgo. do Paissandu, Av. São João, Av. Ipiranga, Pça. da República, Av. Vieira de Carvalho, Lgo. do Arouche",12:00,18:00,22:00
+565,Sé,164,Bloco Afro Pioneiros do Samba Reggae,07/02/2027,Período Carnaval,"Av. Ipiranga, Pça. da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo.",13:00,14:00,17:00
+566,Sé,171,BrasAfro tô na Rua,07/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luis, R. Cel Xavier de Toledo, Shopping Light, Pça.Ramos de Azevedo, R. Conselheiro Crispiniano, Lgo. do Paissandú",12:00,13:00,17:00
+567,Sé,186,QUé QUE DEU?,08/02/2027,Período Carnaval,"Al. Cleveland, Al. Nothmann, Al. Dino Bueno, Al. Ribeiro da Silva, Al. Cleveland.",14:00,15:00,18:00
+568,Sé,200,Bloco do Saci da Bixiga,06/02/2027,Período Carnaval,"R. São Domingos, R. Santo Antônio, R. Treze de Maio, R. Manoel Dutra, R. Major Diogo, R. São Domingos",15:00,16:00,18:00
+569,Sé,206,Bloco D. Yayá,31/01/2027,Pré Carnaval,"R. Coração da Europa, R. Conselheiro Carrão, R. Treze de Maio, R. Rui Barbosa, R. Manoel Dutra, R. Major Diogo",10:00,11:00,13:00
+570,Sé,63,Queimando a Largada,30/01/2027,Pré Carnaval,"R. Dr. Braulio Gomes, R. Sete de Abril, R. Dom José de Barros, R. 24 de Maio, Pça. Ramos de Azevedo, R. Barão de Itapetininga, R. Marconi, R. Dr. Bráulio Gomes",14:00,15:00,18:00
+571,Sé,209,Bloco Meu Santo é Pop,13/02/2027,Pós Carnaval,"Largo do Arouche, Av. Vieira de Carvalho. Pça.da República, Av. Ipiranga",13:00,14:00,18:00
+572,Sé,210,Trio Sebah Vieira,13/02/2027,Pós Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",12:00,13:00,17:00
+573,Sé,46,Bloco Classe A - Barra Funda,30/01/2027,Pré Carnaval,"R. Dr. Sérgio Meira, R. Souza Lima, R. Barra Funda, Av. Angélica, R. Brigadeiro Galvão, R. Conselheiro Brotero, R. Capistrano de Abreu, R. Souza Lima, R. Dr. Sérgio Meira",14:00,16:00,20:00
+574,Sé,222,Bloco Wadaiko Sho,31/01/2027,Pré Carnaval,"R. Galvão Bueno, R. dos Estudantes, R. Dr.Tomás de Lima, R. Santa Luzia",15:00,16:00,18:00
+575,Sé,227,Cordão Carnavalesco Espalha Torresmo,31/01/2027,Pré Carnaval,"R. Treze de Maio, Pça. Dom Orione",10:00,11:00,15:00
+576,Sé,312,Acadêmicos da Ursal,30/01/2027,Pré Carnaval,"R. Fortunato, Canuto do Val, Martim Francisco, Frederico Abranches, R. Fortunato",13:00,14:00,18:00
+577,Sé,221,Bloco Wadaiko Sho,30/01/2027,Pré Carnaval,"R. Galvão Bueno, R. dos Estudantes, R. Dr.Tomás de Lima, R. Santa Luzia",12:00,13:00,17:00
+578,Sé,100,Bloco Unidos do Acarajé,30/01/2027,Pré Carnaval,"R. Martim Francisco, R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R.Martim Francisco",13:00,14:00,18:00
+579,Sé,238,Bloco Xique Xique do Cairo,13/02/2027,Pós Carnaval,"R. Bento Freitas, Largo do Arouche, Av. Vieira de Carvalho, Pça da Republica, R.Marques de Itu, R. Bento Freitas",14:00,15:00,18:00
+580,Sé,242,ENCRUZILHADAS -FOLIA DO TEATRO ESTUDANTIL,06/02/2027,Período Carnaval,"R. Vitorino Carmilo, R. Apa, R. General Júlio Marcondes Salgado , Pça. Olavo Bilac",10:00,11:00,15:00
+581,Sé,245,Bloco Bahianidade,09/02/2027,Período Carnaval,"R. Rui Barbosa, R. Santo Antônio",11:00,12:00,15:00
+582,Sé,247,Bloco Carnavalesco Cordão do Jamelão,13/02/2027,Pós Carnaval,"R. Maria José, Av. Brigadeiro Luis Antônio, R. Humaitá, R. Martiniano de Carvalho, R. Monsenhor Passalaqua, Av. Brigadeiro Luis Antônio, R. Conselheiro Ramalho, R. Fortaleza, R. Maria José",14:00,15:00,18:00
+583,Sé,249,Explode Coração,07/02/2027,Período Carnaval,"Pça. da República, Av. Ipiranga, Av. São Luis, R. Cel Xavier de Toledo, Shopping Light, Pça.Ramos de Azevedo, R. Conselheiro Crispiniano, Lgo. do Paissandú, Av. São João",13:00,14:00,18:00
+584,Sé,252,Bloco Esfarrapado,08/02/2027,Período Carnaval,"R. Treze de Maio, R. Conselheiro Carrão, R. Marques de Leão, R. Una, R. Rocha, Praça 14 Bis, R. Manuel Dutra, R. Maria José, Av. Brig. Luís Antônio, R. Major Diogo, R. Santo Antônio, R. Treze de Maio, R. Conselheiro Carrão",10:00,14:00,20:00
+585,Sé,267,Bloco Je Treme Mon Amour,06/02/2027,Período Carnaval,"R. Rui Barbosa, R. João Passalaqua, R. Santo Antônio, R. Treze de Maio, Pça. Dom Orione",12:00,13:00,16:00
+586,Sé,455,Quem me viu mentiu,30/01/2027,Pré Carnaval,"R. Martim Francisco, R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R.Martim Francisco",08:00,09:00,13:00
+587,Sé,273,Bloco dos Bonecões,14/02/2027,Pós Carnaval,"R.Quinze de novembro, R. do Tesouro, R. Álvares Penteado, R. Direita, Pça. do Patriarca, R. São Bento, Largo do Café",11:00,12:00,16:00
+588,Sé,269,Cordão Carnavalesco Kolombolo diá Piratininga,30/01/2027,Pré Carnaval,"R. Rui Barbosa, R. Manoel Dutra, R. Maria José, R. Conselheiro Carrão",12:00,13:00,17:00
+589,Sé,278,Bloco Minhoqueens,06/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luis, R. da Consolação, R. Cel. Xavier de Toledo, Shopping Light",13:00,14:00,17:00
+590,Sé,279,Bloco da Mama,09/02/2027,Período Carnaval,"Pça Marechal Deodoro, R. das Palmeiras, R. Sebastião Pereira, Pça. Alfredo Paulino",12:00,13:00,17:00
+591,Sé,289,Cortejo do Menino de Ouro,31/01/2027,Pré Carnaval,"R. Barão de Tatui, R. Jaguaribe, R. Martim Francisco, R. Imaculada Conceição",10:00,11:00,14:00
+592,Sé,292,Bloco do Fuá,07/02/2027,Período Carnaval,"R. Conselheiro Ramalho, R. Fortaleza, R. Rui Barbosa, R. Manuel Dutra, R. Prof. Laerte Ramos de Carvalho, R. Major Diogo, R. Santo Antonio, R. Treze de Maio",14:00,15:00,18:00
+593,Sé,293,Bloco Afro Percussivo Batuquedum,06/02/2027,Período Carnaval,"Pça. da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo",10:00,11:00,15:00
+594,Sé,302,Cordão Carnavalesco Amigos Pratododia,07/02/2027,Período Carnaval,"R. Barra funda, Pça. Olavo Bilac, R. Barra funda",11:00,12:00,16:00
+595,Sé,306,BLOCO TOM,09/02/2027,Período Carnaval,"R. Padre Luis Alves de Siqueira, R. Cruzeiro, R. LuigiI Greco",12:00,13:00,16:30
+596,Sé,310,Banda do Candinho,03/02/2027,Pré Carnaval,"R. Treze de Maio, R. Martinho Prado, R. Martins Fontes, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo, R. Conselheiro Crispiniano, Largo do Paissandu, Av. São João, Av. Ipiranga, Pça. da República, Av. São Luiz, Vd. 9 de Julho, R. Santo Antônio, R. Treze de Maio",19:00,21:00,00:00
+597,Sé,32,Bloco Eletro Afro Muriçoca Soul,30/01/2027,Pré Carnaval,"R. Santo Antônio, R. da Abolição, R. Jaceguai, R. Major Diogo",15:00,16:00,18:00
+598,Sé,317,Bloco Cecílias e Buarques,13/02/2027,Pós Carnaval,"R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R. Martim Francisco, R. Frederico Abranches",13:00,14:00,18:00
+599,Sé,228,Bloco Amor Barato,30/01/2027,Pré Carnaval,"R. Barra Funda, 1071 ao 611",09:00,10:00,14:00
+600,Sé,337,Hormônios* da Garoa,09/02/2027,Período Carnaval,"R. Apa, R. General Julio Marcondes Salgado, Pça. Olavo Bilac, Al. Ribeiro da Silva, R. Vitorino Carmilo, R. Apa",09:00,10:00,14:00
+601,Sé,341,Bloco do Alex,07/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",14:00,15:00,18:00
+602,Sé,342,Bloco da Mamma,13/02/2027,Pós Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",13:00,14:00,18:00
+603,Sé,343,SP Forró,07/02/2027,Período Carnaval,"Av. São João, Av. Ipiranga, Av. São Luis, R.Cel. Xavier de Toledo, Pça. Ramos de Azevedo",14:00,15:00,18:00
+604,Sé,345,Bloco Umes Caras Pintadas,02/02/2027,Pré Carnaval,"R. Rui Barbosa, R. João Passalaqua, R. Santo Antonio, R. 13 de Maio, R. Rui Barbosa",17:00,19:00,22:00
+605,Sé,346,Banda do Trem Elétrico,05/02/2027,Pré Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",18:00,20:00,23:00
+606,Sé,348,Bloco 77 - Os Originais do Punk,06/02/2027,Período Carnaval,"R. Barra Funda, R. Conselheiro Brotero, R. Sergio Meira, R. Lopes Chaves, R. Barra Funda",13:00,14:00,18:00
+607,Sé,335,Bloco do Amor,30/01/2027,Pré Carnaval,"R. Barra Funda, Pça. Olavo Bilac, R. Brigadeiro Galvão, R. Lopes de Oliveira, R. Barra Funda",13:00,14:00,18:00
+608,Sé,364,Bloco Evoé Zé,14/02/2027,Pós Carnaval,"R. Jaceguai, R. Major Diogo, R. Santo Antônio, R. Abolição",13:00,14:00,18:00
+609,Sé,366,CarnaVrah,06/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luís, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo, R. Conselheiro Crispiniano, Av. São João",12:00,13:00,17:00
+610,Sé,371,Bloco Bem Bahia,06/02/2027,Período Carnaval,"R. Conselheiro Ramalho, R. Conselheiro Carrão, R. Rui Barbosa, R. Fortaleza, R. Conselheiro Ramalho",09:00,10:00,14:00
+611,Sé,372,Unidos do Swing,08/02/2027,Período Carnaval,"R. Boa Vista, R. Líbero Badaró, Pça. do Patriarca, Largo São Francisco",13:00,14:00,18:00
+612,Sé,376,Bloco do Divino Prazer (bloco da Gal),13/02/2027,Pós Carnaval,"R. Baronesa de Itu, 42",10:00,11:00,14:00
+613,Sé,377,Bloco da Bateria 013,13/02/2027,Pós Carnaval,"R. Prof. Laerte Ramos de Carvalho, R. Humaitá, R. Conselheiro Carrão, R. Rui Barbosa, R. Manoel Dutra, R. Prof. Laerte Ramos de Carvalho",12:00,13:00,17:00
+614,Sé,381,Bloco Carnavalesco Os Piores,07/02/2027,Período Carnaval,"R. Conselheiro Carrão, R. Rui Barbosa, Pça.Dom Orione, R. Treze de Maio, R. Rui Barbosa R. Manoel Dutra, R. Prof. Laerte Ramos de Carvalho, R. Humaita, R. Conselheiro Carrão",14:00,15:00,18:00
+615,Sé,383,Bloco Carimbolando,06/02/2027,Período Carnaval,"R. Martim Francisco, R. Imaculada Conceição, R. Barão de Tatuí, R. Jaguaribe, R. Martim Francisco",10:00,11:00,15:00
+616,Sé,396,Samby Junior SP,06/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça. da República, Av. Ipiranga (Edifício Copan)",11:00,12:00,16:00
+617,Sé,397,Carnaval Boliviano (Associação Cultural folclórica Bolívia Brasil),31/01/2027,Pré Carnaval,"R. José Paulino, 577 ao 07",12:00,13:00,17:00
+618,Sé,402,Obscênicas,07/02/2027,Período Carnaval,"R. Rocha, R. Una, R. Almirante Marques Leão, R. Santo Antônio",08:00,09:00,13:00
+619,Sé,408,Banda Redonda,01/02/2027,Pré Carnaval,"R. Dr.Teodoro Baima, R. da Consolação, R. Cel. Xavier de Toledo, Pça. Ramos de Azevedo, Teatro Municipal, R. Conselheiro Crispiniano, Lgo. do Paissandu, Av. São João, Av. Ipiranga, Pça. da República, R. Dr.Teodoro Baima",17:30,20:00,23:00
+620,Sé,410,Bloco Diquebra,07/02/2027,Período Carnaval,"Largo do Paissandu, Av. São João, Av. Ipiranga, Av. São Luís, R. da Consolação, R. Cel. Xavier Toledo, Pça. Ramos de Azevedo",12:00,13:00,17:00
+621,Sé,413,Agora Vai!,09/02/2027,Período Carnaval,"Al. Barão de Limeira, 1524 ao 671",14:00,15:00,18:00
+622,Sé,414,Fanfarra Xamego,07/02/2027,Período Carnaval,"R. dos Americanos, R. Conego Vicente Miguel Marino, R. Anhanguera, R. Luigi Greco, R. Cruzeiro, R. Padre Luís Alves de Siqueira",11:00,12:00,16:00
+623,Sé,417,O Bloco Sabbath,09/02/2027,Período Carnaval,"R. Lopes de Oliveira, 610 ao 696 (ida e volta)",14:00,15:00,18:00
+624,Sé,236,Bloco Xique Xique do Cairo,30/01/2027,Pré Carnaval,"R. Pedro Américo, Pça. da República, Av. Vieira de Carvalho, Lgo. do Arouche, Av. Vieira de Carvalho, Pça. da República, R. Pedro Américo",14:00,15:00,18:00
+625,Sé,423,BLOCO AFRIKALIENTE,06/02/2027,Período Carnaval,"R. Apa, 50 ao 105",10:00,11:00,15:00
+626,Sé,426,Bloco Jegue Elétrico SP,08/02/2027,Período Carnaval,"Pça. República, R. Ipiranga, R.Barão de Itapetininga, Theatro Municipal, R. Marconi, Pça. Dom José Gaspar, Av.São Luis, R. Xavier de Toledo, Largo Paissandú",14:00,15:00,18:00
+627,Sé,435,Bloco do Fubá,09/02/2027,Período Carnaval,"R. Dr. Vila Nova, R. Major Sertório, R. Dr. Cesário Mota Junior, R. General Jardim",14:00,15:00,18:00
+628,Sé,449,Skaravana,09/02/2027,Período Carnaval,"R. Treze de Maio, Pça. Dom Orione",13:00,14:00,18:00
+629,Sé,93,BLOCO GOROROBA,30/01/2027,Pré Carnaval,"R. Conselheiro Brotero, R. Barra Funda, R. Lopes de Oliveira, R. Vitorino Carmilo",13:00,14:00,18:00
+630,Sé,458,Chora e Rebola,07/02/2027,Período Carnaval,"R. Rui Barbosa, R. João Passalaqua, Pça. Álvaro de Carvalho Aranha",13:00,14:00,17:00
+631,Sé,461,Bloco Siriricando,08/02/2027,Período Carnaval,"R. Santa Isabel, R. Rego Freitas, Lgo. do Arouche, Av. Vieira de Carvalho",15:00,16:00,18:00
+632,Sé,468,Bloco do Felino,07/02/2027,Período Carnaval,"R. Rui Barbosa, R. Manoel Dutra, R. Maria José",12:00,13:00,17:00
+633,Sé,472,Bloco do Bob,06/02/2027,Período Carnaval,"R. Martin Francisco, R. Bsa. de Itu, R. Br. De Tatuí, R. Jaguaribe, R. Martin Francisco",14:00,15:00,18:00
+634,Sé,473,UNIDOS DO BPM,06/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",13:00,14:00,18:00
+635,Sé,474,O Espetacular Bloco da Charanga do França,08/02/2027,Período Carnaval,"R. Barão de Tatuí, R. Jaguaribe, R. Martim Francisco, R. Frederico Abranches",09:00,10:00,14:00
+636,Sé,475,PvTee 2000. EDM Dance Music,13/02/2027,Pós Carnaval,"R. São Bento, Largo do Café, R.São bento",12:00,13:00,17:00
+637,Sé,486,MistoQuente,08/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça. da República, Av. Ipiranga",10:00,11:00,16:00
+638,Sé,489,Bloco do Risca Fada,31/01/2027,Pré Carnaval,"Al. Barão de Limeira, 1524 ao 671",12:00,13:00,17:00
+639,Sé,500,Bloco éduca,13/02/2027,Pós Carnaval,"Pça. da República, Av. São Luiz, R. Xavier de Toledo, R. Conselheiro Crispiniano, Av. São João, Av. Ipiranga, Pça. da República",13:00,14:00,18:00
+640,Sé,504,Bloco da next,06/02/2027,Período Carnaval,"R. José Paulino, 577 a 07",13:00,14:00,17:30
+641,Sé,528,Bloco Feminista,31/01/2027,Pré Carnaval,"Av. São João, Av. Ipiranga, Av. São Luís, R. Coronel Xavier de Toledo, Pça. Ramos, Av. São João",13:00,14:00,18:00
+642,Sé,530,Polly folia,09/02/2027,Período Carnaval,"Av. Vieira de Carvalho, Pça da República, R. Marquês de Itu,R. Bento Freitas, Av. Vieira de Carvalho, Largo do Arouche",13:00,14:00,18:00
+643,Sé,531,Bloco da Inara Mel,14/02/2027,Pós Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",11:00,12:00,16:00
+644,Sé,532,Bloco Calor da Rua,14/02/2027,Pós Carnaval,"Pça Dom Orione, R. Treze de Maio, R. Rui Barbosa (até a altura da R. Manuel Dutra)",11:00,12:00,16:00
+645,Sé,550,Bloco Paixão Mangueirense,30/01/2027,Pré Carnaval,"Beco dos Aflitos, R. dos Estudantes, R. Helena Zerrener, Pça. Ministro Costa Manso",13:00,14:00,18:00
+646,Sé,535,Pernas de Saracura,06/02/2027,Período Carnaval,"R. Treze de Maio, R. Rui Barbosa R. Conselheiro Carrão, R, Treze de Maio",08:30,09:30,13:30
+647,Sé,536,Bloco Minhoqueens - Desfile Extra,08/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luis, R. da Consolação, R. Cel. Xavier de Toledo, Shopping Light",10:00,11:00,14:00
+648,Sé,537,SE FUI MONO NÃO ME LEMBRO-stereobloco,07/02/2027,Período Carnaval,"Pça Mal. Deodoro, R. das Palmeiras, R. Sebastião Pereira, Pça Alfredo Paulinio",13:00,14:00,18:00
+649,Sé,540,Candombe del Brujo,06/02/2027,Período Carnaval,"Pça Dom Orione, R. Rui Barbosa, R. João Passalaqua, R. Luiz Porrio, R. Treze de Maio",09:00,10:00,14:00
+650,Sé,546,O Samba Canta Histórias,13/02/2027,Pós Carnaval,"R. Roberto Simonsen, Pateo do Collegio, Pça. Padre Manoel da Nobrega, R. General Carneiro, R. Quinze de Novembro, Pça. Antônio prado",12:00,13:00,17:00
+651,Sé,533,Bloco do Treze,30/01/2027,Pré Carnaval,"R. Dr. Vila Nova, R. Maj. Sertorio, R. Dr. Cesario Mota Jr., R. General Jardim, R. Dr. Vila Nova",13:00,14:00,18:00
+652,Sé,567,Charanguinha do França,13/02/2027,Pós Carnaval,"R. Major Sertório, R. Cesário Mota Junior, R. General Jardim, R. Dr. Vila Nova",10:00,11:00,14:00
+653,Sé,575,Bloco Sudaca,08/02/2027,Período Carnaval,"R. Fortaleza, Pça. Dom Orione, R. Treze de Maio, R. Fortaleza",13:00,14:00,18:00
+654,Sé,577,Bloco Afro Ilú Obá de Min,05/02/2027,Pré Carnaval,"Pça.da Republica, Av. Sao Luis, R. da Consolação , R. Cel. Xavier de Toledo, Pça.Ramos, R. Conselheiro Crispiniano, Largo do Paissandu",19:00,20:00,23:00
+655,Sé,578,Bloco Afro Ilú Obá de Min,07/02/2027,Período Carnaval,"R. Conselheiro Brotero, R. Capistrano de Abreu, R. Conselheiro Nébias, Al. Eduardo Prado",14:00,15:00,18:00
+656,Sé,580,BATEKOO - Bloco de Carnaval,13/02/2027,Pós Carnaval,"Largo do Paissandu,Av. São João, Av. Ipiranga, Av. São Luis, R. Cel Xavier Toledo, Theatro Municipal, Av. São João, Largo do Paissandu",12:00,13:00,17:00
+657,Sé,585,BLOCO BOULEVARD SÃO JOÃO - SABORES DO CENTRO,07/02/2027,Período Carnaval,"Av. São João, Av. Ipiranga, Av. São Luis, R.Cel. Xavier de Toledo, Pça. Ramos de Azevedo",09:00,10:00,14:00
+658,Sé,586,Wav3 musics,08/02/2027,Período Carnaval,"R. Boa Vista, R. Líbero Badaró, Pça. do Patriarca, Largo São Francisco",11:00,12:00,16:00
+659,Sé,588,Unides do Grande MEL,06/02/2027,Período Carnaval,"Pça Dom José Gaspar, R. Bráulio Gomes, R. Cel Xavier de Toledo, Theatro Municipal, R. 24 de maio,R. Dom José de Barros, R. Sete de Abril, Pça. Dom José Gaspar",10:00,11:00,15:00
+660,Sé,595,Bloco Bixa Pare,08/02/2027,Período Carnaval,"R. Boa Vista, R. Líbero Badaró, Pça. do Patriarca, Largo São Francisco",15:00,16:00,18:00
+661,Sé,600,La calle Latina,07/02/2027,Período Carnaval,"R. José Paulino, 577 ao 07",13:00,14:00,18:00
+662,Sé,601,Folia Retrô,07/02/2027,Período Carnaval,"Pça. Olavo Bilac, R. Brigadeiro Galvão, R. Dr. Albuquerque Lins, R. Barra Funda, Pça.Olavo Bilac",09:00,10:00,12:00
+663,Sé,602,Bloco Tecnomacumba,09/02/2027,Período Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",11:00,12:00,16:00
+664,Sé,603,Desculpa Qualquer Coisa,30/01/2027,Pré Carnaval,"Al. Barão de Limeira, 1524 ao 671",13:00,14:00,18:00
+665,Sé,605,Bloco da Cabra,07/02/2027,Período Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",14:00,15:00,18:00
+666,Sé,606,Las Lobas y corderitos,08/02/2027,Período Carnaval,"R. General Jardim, R. Cesário Mota, R. Dona Veridiana, R. Maria Antônia, R. Dr. Vila Nova, R. Major Sertório, R. Dr. Cesário Mota, R. General Jardim",09:00,10:00,14:00
+667,Sé,625,Bloco Arrasta Sandália,09/02/2027,Período Carnaval,Largo do Paissandu,09:00,10:00,14:00
+668,Sé,636,Tarado Ni Você,06/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luis, R.Cel. Xavier de Toledo, Theatro Municipal, Pça. Ramos de Azevedo",11:00,12:00,16:00
+669,Sé,638,Bloco Pelvika,06/02/2027,Período Carnaval,"R. Almirante Marques Leão, R. Santo Antônio, R. São Vicente, R. 13 de Maio, Pça. Dom Orione",11:00,12:00,16:00
+670,Sé,643,Bloco Baraki House,06/02/2027,Período Carnaval,"R. João de Barros,R. Brigadeiro Galvão, R. Lavradio,R. Camaragibe, R. João de Barros",09:00,10:00,14:00
+671,Sé,645,Bloco Batucamina,09/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça da República, Av. Ipiranga, Pça. da República",13:00,14:00,18:00
+672,Sé,648,Bloco da Lisa,06/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",11:00,12:00,16:00
+673,Sé,679,Bloco do Baile do Jamaica,07/02/2027,Período Carnaval,"R. Prof. Laerte Ramos de Carvalho, R. Jaceguai, R. Major Diogo, R. São Domingos, R. Abolição, R.Professor Laerte Ramos de Carvalho",08:00,09:00,13:00
+674,Sé,681,Bloco Festival da Primavera,06/02/2027,Período Carnaval,"R. Galvão Bueno, R. dos Estudantes, R. Dr.Tomás de Lima, R. Santa Luzia",14:00,15:00,18:00
+675,Sé,693,Fofão do Maranhão,09/02/2027,Período Carnaval,"Pça. Dom José Gaspar, R. Sete de Abril, R. Dom José de Barros, R. 24 de Maio, R. Conselheiro Crispiniano, R. Barão de Itapetininga, R. Marconi, Pça. Dom José Gaspar",12:00,13:00,17:00
+676,Sé,697,O Menor Trio do Mundo,08/02/2027,Período Carnaval,"R. Jaceguai, R. Major Diogo, R. Santo Antônio, Pça General Craveiro Lopes",12:00,13:00,17:00
+677,Sé,701,Tambor Brasil,08/02/2027,Período Carnaval,"R. Martin Francisco, R. Baronesa de Itu, R. Br. De Tatuí, R. Jaguaribe, R. Martin Francisco",09:00,10:00,14:00
+678,Sé,702,BLOCO SANTA NO SOY,06/02/2027,Período Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",15:00,16:00,18:00
+679,Sé,705,A Night To Remember,08/02/2027,Período Carnaval,"R. Rui Barbosa, R. João Passalaqua, R. Santo Antonio, R. 13 de Maio, R. Rui Barbosa",13:00,14:00,18:00
+680,Sé,706,O Menor Trio do Mundo,06/02/2027,Período Carnaval,"R. Jaceguai, R. Major Diogo, R. Santo Antônio, Pça General Craveiro Lopes",08:00,09:00,13:00
+681,Sé,708,O Menor Trio do Mundo,07/02/2027,Período Carnaval,"R. Jaceguai, R. Major Diogo, R. Santo Antônio, Pça General Craveiro Lopes",14:00,15:00,18:00
+682,Sé,709,O Menor Trio do Mundo,09/02/2027,Período Carnaval,"R. Jaceguai, R. Major Diogo, R. Santo Antônio, Pça General Craveiro Lopes",14:00,15:00,18:00
+683,Sé,711,Bloco Pipoca,08/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luís, R. Cel. Xavier de Toledo, Pça Ramos de Azevedo",13:00,14:00,18:00
+684,Sé,712,Bloco da Iza,09/02/2027,Período Carnaval,"Av. Ipiranga, Av. São João, Pça da República, Av. São Luis, R. Cel Xavier de Toledo, Pça Ramos de Azevedo",09:00,10:00,14:00
+685,Sé,714,Bloco Filhas da Lua,08/02/2027,Período Carnaval,Escadaria do Bexiga,12:00,13:00,17:00
+686,Sé,715,Bloco Babaloo,08/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",12:00,13:00,17:00
+687,Sé,717,Coreto,07/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",11:00,12:00,16:00
+688,Sé,718,Bloco Todo Carnaval Tem Seu Fim,09/02/2027,Período Carnaval,"R. Rui Barbosa, R. João Passalaqua, R. Santo Antonio, R. 13 de Maio, R. Rui Barbosa",11:00,12:00,16:00
+689,Sé,722,Liquidificador,08/02/2027,Período Carnaval,"Pça da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo, Pça Ramos de Azevedo",12:00,13:00,17:00
+690,Sé,735,PERON É FESTA,06/02/2027,Período Carnaval,"Av. Vieira de Carvalho, Pça da República, R. Marquês de Itu,R. Bento Freitas, Av. Vieira de Carvalho, Largo do Arouche",12:00,13:00,17:00
+691,Sé,737,Bloco Lupulolelé,07/02/2027,Período Carnaval,"R. Barra Funda, R. conselheiro Brotero, R. Sérgio Meira, R. Lopes Chaves, R. Barra Dunda",14:00,15:00,18:00
+692,Sé,739,Samba Rock e Serpentina,07/02/2027,Período Carnaval,"R.Camarajibe, R. João de Barros, R. Brigadeiro Galvão, R. Conselheiro Brotero",11:00,12:00,15:00
+693,Sé,745,Bloco Bollywood,06/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",12:00,13:00,17:00
+694,Sé,748,Cordão Carnavalesco Gama ni mim,06/02/2027,Período Carnaval,"R.Hermínio Lemos, R. Teodoreto Souto, R. Senador Carlos Teixeira de Carvalho, R. Gama Cerqueira,R.Hermínio Lemos",14:00,15:00,18:00
+695,Sé,755,Bloco da Sasha,08/02/2027,Período Carnaval,"R. Augusta, 1300 x R. Matias Aires até R. Martins Fontes, 205 x R. Álvaro de Carvalho",11:00,12:00,16:00
+696,Sé,757,Transforma Pride + PEPITA,08/02/2027,Período Carnaval,"Pça da República, Av. São Luís, R. da Consolação, R. Cel. Xavier de Toledo, Pça Ramos de Azevedo",11:00,12:00,16:00
+697,Sé,761,Bloco Clube do Bolinha,07/02/2027,Período Carnaval,"Pça Mal. Deodoro, R. das Palmeiras, R. Sebastião Pereira, Pça Alfredo Paulinio",11:00,12:00,16:00
+698,Sé,763,Folia de Bonequins,08/02/2027,Período Carnaval,"R. Treze de Maio, Pça.Dom Orione, R. Rui Barbosa R. Santo Antonio, R. Treze de Maio",12:00,13:00,17:00
+699,Sé,775,SECOS E SUADOS,09/02/2027,Período Carnaval,"Av. Ipiranga, Av. São João, Pça da República, Av. São Luis, R. Cel Xavier de Toledo, Pça Ramos de Azevedo",14:00,15:00,18:00
+700,Sé,785,Bloco Javali,06/02/2027,Período Carnaval,"Largo do Arouche, Av. Vieira de Carvalho, Pça da República,Av. Ipiranga",13:00,14:00,18:00
+701,Sé,786,Bloco da Santa Gall,08/02/2027,Período Carnaval,"R. São Vicente, R. Treze de Maio, R. Conselheiro Carrão, R. Santo Antônio, R. São Vicente.",10:00,11:00,17:00
+702,Sé,791,Quanto mais cedo melhor,06/02/2027,Período Carnaval,"R. Treze de Maio, Pça. Dom Orione, R. Treze de Maio",09:00,10:00,14:00
+703,Sé,821,Bloco Pipoca na Avenida,06/02/2027,Período Carnaval,"Al. Barão de Limeira, 1524 ao 671",13:00,14:00,18:00
+704,Sé,822,Bloco Pipoca na Consolação,07/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luis, R. da Consolação, R. Cel. Xavier de Toledo, Shopping Light",14:00,15:00,18:00
+705,Sé,823,Bloco Pipoca na Rua,09/02/2027,Período Carnaval,"Av. Ipiranga, Av. São João, Pça da República, Av. São Luis, R. Cel Xavier de Toledo, Pça Ramos de Azevedo",12:00,13:00,17:00
+706,Sé,825,Bloco Fuzuê,09/02/2027,Período Carnaval,"R. Galvão Bueno, R. dos Estudantes, R. Dr.Tomás de Lima, R. Santa Luzia",13:00,14:00,18:00
+707,Sé,831,conselho do samba,06/02/2027,Período Carnaval,"R. General Osorio, R. dos Andradas , R. dos Gusmoes, R. do Triunfo, R. General Osorio",13:00,14:00,18:00
+708,Sé,833,Ursal o Bloco,06/02/2027,Período Carnaval,"R. João de Barros,R. Brigadeiro Galvão, R. Lavradio,R. Camaragibe, R. João de Barros",13:00,14:00,18:00
+709,Sé,835,Bloco Tardes de Emoriô,08/02/2027,Período Carnaval,"Av. Ipiranga, Av. São Luís, R. Cel. Xavier de Toledo, Pça Ramos de Azevedo",15:00,16:00,18:00
+710,Sé,839,No Meio de SP,06/02/2027,Período Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",12:00,13:00,17:00
+711,Sé,840,No Meio,06/02/2027,Período Carnaval,"Pateo do Colegio, R. Boa Vista, R. Libero Badaró, Largo Sao Francisco, R. Benjamin Constant",10:00,11:00,12:00
+712,Sé,841,CASA DE ALICE,07/02/2027,Período Carnaval,"Pça Dom José Gaspar, R. Sete de Abril, R. Dom José de Barros, R. 24 de Maio, R. Conselheiro Crispiniano, R. Barão de Itapetininga, R. Marconi, Pça Dom José Gaspar",13:00,14:00,18:00
+713,Sé,615,BLOCO DAS DANADAS,06/02/2027,Período Carnaval,"R. José Paulino, 577 a 07",12:00,13:00,17:00
+714,Sé,160,Ezatamentchy,13/02/2027,Pós Carnaval,"R. Fortunato, R. Canuto do Val, R. Martins Francisco, R. Frederico Abranches, R. Fortunato",12:00,13:00,17:00
+715,Sé,851,Mega Show Paulista,30/01/2027,Pré Carnaval,Av.Paulista,08:00,09:00,18:00
+716,Vila Maria/Vila Guilherme,70,A Bruxa ta Solta,30/01/2027,Pré Carnaval,"R. Quedas, 500 a 200",14:00,15:00,18:00
+717,Vila Maria/Vila Guilherme,97,Bloco do Chocolatte,14/02/2027,Pós Carnaval,Pça. Dos Trotadores,16:00,17:00,18:00
+718,Vila Maria/Vila Guilherme,462,Forró de Todos,13/02/2027,Pós Carnaval,R. Kobe,14:00,15:00,18:00
+719,Vila Maria/Vila Guilherme,465,TREZEROOTS,13/02/2027,Pós Carnaval,R. Kobe,10:00,11:00,14:00
+720,Vila Maria/Vila Guilherme,616,Bloco Prisioneiros,31/01/2027,Pré Carnaval,R. Amazonas da Silva (entre R. José Bernardo Pinto e R. Cel. Antonio Ferraz,10:00,11:00,15:00
+721,Vila Maria/Vila Guilherme,660,BLOCO DO TROTE,07/02/2027,Período Carnaval,Pça. Dos Trotadores,14:00,15:00,18:00
+722,Vila Maria/Vila Guilherme,769,Bloco Deu Caimbra na Folia,07/02/2027,Período Carnaval,R. Marieta da Silva,13:00,14:00,18:00
+723,Vila Mariana,157,Sambão,30/01/2027,Pré Carnaval,"Av. Helio Pellegrino, 200 a 800",10:00,11:00,15:00
+724,Vila Mariana,690,Tony do Samba de Olho na Mídia,07/02/2027,Período Carnaval,R. Gravi ( entre Av. Jabaquara e Av. Bosque da Saúde),13:00,14:00,18:00
+725,Vila Mariana,691,Tony Produções,06/02/2027,Período Carnaval,"R. Dr. Álvaro Alvim, R. Rio Grande, R. França Pinto, R. Humberto I, R. Dr. Álvaro Alvim",10:00,11:00,15:00
+726,Vila Mariana,653,Bloco do Cha,06/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",12:00,13:00,17:00
+727,Vila Mariana,758,cetadoido eletrico,13/02/2027,Pós Carnaval,"Av. Helio Pellegrino, 200 a 800",14:00,15:00,18:00
+728,Vila Mariana,52,Doentes da Sapucaí KIDS,30/01/2027,Pré Carnaval,"R. Marselhesa, R. Capitão Macedo, R. Napoleão de Barros, R. Gandavo, R. Marselhesa",09:00,10:00,13:00
+729,Vila Mariana,59,Doentes da Sapucaí,30/01/2027,Pré Carnaval,"R. Marselhesa, R. Capitão Macedo, R. Napoleão de Barros, R. Gandavo, R. Marselhesa",13:00,14:00,18:00
+730,Vila Mariana,84,Bloco da Pabllo,08/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",13:00,14:00,18:00
+731,Vila Mariana,86,Bloco da Pocah,07/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",13:00,14:00,18:00
+732,Vila Mariana,87,Agrada Gregos,06/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",13:00,14:00,18:00
+733,Vila Mariana,107,Bloco Elástico,30/01/2027,Pré Carnaval,"R. Desembargador Herótides da Silva Lima, R. Luís Góis, R. Três de Maio, R. Onze de Junho, R. Napolepo de Barros, R. Desembargador Herótides da Silva Lima",11:00,12:00,16:00
+734,Vila Mariana,109,Bloco do Pedal,13/02/2027,Pós Carnaval,Pça. Rosa Alves da Silva,14:00,15:00,18:00
+735,Vila Mariana,110,Berço Eletrico,07/02/2027,Período Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",10:00,11:00,14:00
+736,Vila Mariana,117,Bloco Grande Família,07/02/2027,Período Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",12:00,17:00,18:00
+737,Vila Mariana,128,Bloco Filhos de Gil,08/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",13:00,14:00,18:00
+738,Vila Mariana,144,Bloco de Pífanos de São Paulo,31/01/2027,Pré Carnaval,"Al. dos Guaicanas, Av. Itacira, Al. dos Guaiases, Av. Nhandu, R. Embaixador Sousa Dantas, R. Cornelio Procopio, Al. dos Guatás, Av. José Maria Whitaker",13:00,14:00,18:00
+739,Vila Mariana,145,Bloco Amigos da Vila Mariana,13/02/2027,Pós Carnaval,"R. Caravelas, R. Il Sogno Di Anarello, R. Pelotas, R. Joinville, R. Caravelas",13:00,14:00,18:00
+740,Vila Mariana,147,Bloco da Joaquim,08/02/2027,Período Carnaval,"R. Dr. Álvaro Alvim, R. Rio Grande, R. França Pinto, R. Humberto I, R. Dr. Álvaro Alvim",14:00,15:00,18:00
+741,Vila Mariana,148,Bloquinho dos pequenos Joaquins,08/02/2027,Período Carnaval,"R. Dr. Álvaro Alvim, R. Rio Grande, R. França Pinto, R. Humberto I, R. Dr. Álvaro Alvim",09:00,10:00,14:00
+742,Vila Mariana,149,Bloco Amiguinhos da Vila Mariana,06/02/2027,Período Carnaval,"R. Pelotas, 500 ao 446",09:00,10:00,14:00
+743,Vila Mariana,175,Bloco Amorikids,06/02/2027,Período Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",13:00,14:00,18:00
+744,Vila Mariana,177,Bloco Amoribunda,06/02/2027,Período Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",14:00,15:00,18:00
+745,Vila Mariana,198,Bloco do Síndico,14/02/2027,Pós Carnaval,"Av. Helio Pellegrino, 200 a 800",14:00,15:00,18:00
+746,Vila Mariana,231,Unidos da Ressaca do Diabo,30/01/2027,Pré Carnaval,"Av. Helio Pellegrino, 200 a 800",13:00,14:00,18:00
+747,Vila Mariana,248,BLOCO CARAVIVA,13/02/2027,Pós Carnaval,"Av. Odila, Al. dos Indígenas, R. Joaquim de Almeida",14:00,15:00,18:00
+748,Vila Mariana,319,Bloco Turma do Funil Vila Mariana,30/01/2027,Pré Carnaval,"R. Agostinho Rodrigues Filho, R. Napoleão de Barros, Av. Altino Arantes, R. 3 de Maio, R. Dr. Luiz Azevedo Filho, R. 1º de Março, Av. 11 de Junho, R. Leandro Dupret, R. Agostinho Rodrigues Filho",14:00,15:00,18:00
+749,Vila Mariana,331,Bloco Sertanejinho do Teló,07/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",11:00,12:00,16:00
+750,Vila Mariana,332,Carna Lau,06/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",12:00,13:00,16:00
+751,Vila Mariana,333,Bloco Vou de Táxi,08/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",11:00,12:00,16:00
+752,Vila Mariana,334,Bloco Solteiro não Trai,09/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",11:00,12:00,16:00
+753,Vila Mariana,388,Galo da Madrugada,09/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",09:00,10:00,14:00
+754,Vila Mariana,415,BLOCO CONFRATERNIDADE,14/02/2027,Pós Carnaval,"Av. Jurema, Al. dos Aicás, Av. dos Imarés, Al. dos Anapurus",13:00,14:00,18:00
+755,Vila Mariana,421,FITDANCE,08/02/2027,Período Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",13:00,14:00,17:00
+756,Vila Mariana,425,Bloco da Latinha Mix,09/02/2027,Período Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",13:00,14:00,18:00
+757,Vila Mariana,429,Carnafacul - Vem com o Gigante,14/02/2027,Pós Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",09:00,10:00,14:00
+758,Vila Mariana,433,"Carnafacul - Quem Pede, Pede",30/01/2027,Pré Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",08:00,09:00,13:00
+759,Vila Mariana,481,"Bicho Maluco Beleza, com Alceu Valença",30/01/2027,Pré Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",14:00,15:00,18:00
+760,Vila Mariana,483,Forrozin,30/01/2027,Pré Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",11:00,12:00,15:00
+761,Vila Mariana,484,Quintal dos Prettos,31/01/2027,Pré Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",11:00,12:00,15:00
+762,Vila Mariana,488,Monobloco,31/01/2027,Pré Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",08:00,09:00,13:00
+763,Vila Mariana,491,BaianaSystem,13/02/2027,Pós Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",15:00,16:00,18:00
+764,Vila Mariana,494,Bloco Pipoca,13/02/2027,Pós Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",11:00,12:00,15:00
+765,Vila Mariana,497,Bloco Beats,14/02/2027,Pós Carnaval,"Ibirapuera - Av. Pedro Álvares Cabral, entre Obelisco e Monumento às Bandeiras",13:00,14:00,18:00
+766,Vila Mariana,544,DIVIRTACIDADE,13/02/2027,Pós Carnaval,"Av. Eng. Luiz Gomes Cardim Sangirardi, R. Dona Brigida, Av. Eng. Luiz Gomes Cardim Sangirardi",14:00,15:00,18:00
+767,Vila Mariana,548,Carnafacul - O Bloco!,08/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",10:00,11:00,15:00
+768,Vila Mariana,667,Axézin - Alexandre Peixe,13/02/2027,Pós Carnaval,"Av. Helio Pellegrino, 200 a 800",09:00,10:00,14:00
+769,Vila Mariana,707,Ressaquinha,06/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",13:00,14:00,18:00
+770,Vila Mariana,742,Primeira Voz,06/02/2027,Período Carnaval,"R. Garapeba, Pça Kante, R. Galofre",09:00,10:00,14:00
+771,Vila Mariana,767,Clube Ipe Kids,06/02/2027,Período Carnaval,R. Leopoldo de Bulhões,14:00,15:00,18:00
+772,Vila Mariana,768,Clube Ipe Kids,07/02/2027,Período Carnaval,R. Leopoldo de Bulhões,11:00,12:00,16:00
+773,Vila Mariana,781,Blocão do Toto & HouHouse Dog Club,08/02/2027,Período Carnaval,Pça. Nossa Senhora da Aparecida,14:00,15:00,18:00
+774,Vila Mariana,807,Bloco Pintadinho de Alegria,07/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",09:00,10:00,12:00
+775,Vila Mariana,830,Love Generation,09/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",09:00,10:00,14:00
+776,Vila Mariana,838,AFRIKA VIVA,07/02/2027,Período Carnaval,"Av. Helio Pellegrino, 200 a 800",11:00,12:00,16:00
+777,Vila Mariana,850,Banda Eva,31/01/2027,Pré Carnaval,"Av. Helio Pellegrino, 200 a 800",09:00,10:00,14:00
+778,Vila Prudente,266,Bloco Carnavalesco Búfalos de Vila Prudente,14/02/2027,Pós Carnaval,"R. José dos Reis, Pça. Santa Helena",13:00,14:00,18:00
+779,Vila Prudente,654,Bloco Carnavalesco Morro da Vila Alpina,09/02/2027,Período Carnaval,"R. José dos Reis, Pça. Santa Helena",13:00,14:00,18:00
+780,Vila Prudente,751,AME OU ODEIE,07/02/2027,Período Carnaval,"Av. Ver. Abel Ferreira, 1250 ao 1718",12:30,14:30,17:30
