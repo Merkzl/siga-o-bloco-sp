@@ -244,3 +244,14 @@ details.bairro>summary span{color:var(--mute);font-weight:600;font-size:14px;mar
 .foot{border-top:1px solid var(--line);padding:20px 0;font-size:14px;color:var(--mute)}
 .foot-in{display:flex;gap:12px;align-items:center}
 .foot p{margin:0}
+
+/* compartilhar */
+.share-days{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.share-days legend{font-weight:800;margin-bottom:6px;padding:0}
+.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:12px;font-weight:700;cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--pink)}
+.chk small{color:var(--mute);font-weight:600}
+.share-prev{background:var(--surface2);border-radius:14px;padding:12px;display:grid;place-items:center;gap:8px;margin:8px 0}
+.share-prev img{max-height:48vh;max-width:100%;border-radius:10px;box-shadow:var(--shadow)}
+.share-prev img:not([src]){display:none}
+.share-prev p:empty{display:none}
