@@ -1,4 +1,4 @@
-// Bloco a Bloco SP — aplicação principal
+// Siga o Bloco SP — aplicação principal
 (function () {
 "use strict";
 const CFG = window.BAB_CONFIG || {};

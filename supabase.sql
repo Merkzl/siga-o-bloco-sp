@@ -1,4 +1,4 @@
--- Banco das avaliações do Bloco a Bloco SP (Supabase, plano gratuito).
+-- Banco das avaliações do Siga o Bloco SP (Supabase, plano gratuito).
 -- Cole tudo no SQL Editor do seu projeto Supabase e clique em "Run".
 
 create table if not exists public.avaliacoes (

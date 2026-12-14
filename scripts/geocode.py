@@ -8,7 +8,7 @@ então rodar de novo só busca o que ainda não foi encontrado.
 import csv, json, re, sys, time, os, unicodedata
 import requests
 
-UA = "BlocoABlocoSP-build/1.0 (https://github.com/merkzl)"
+UA = "SigaOBlocoSP-build/1.0 (https://github.com/merkzl)"
 CACHE = os.path.join(os.path.dirname(__file__), "..", "data", "geocache.json")
 SP = dict(s=-24.01, n=-23.35, w=-46.83, e=-46.36)
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
