@@ -802,7 +802,7 @@ function abrirCompartilharBloco(id) {
   $("#share-back").addEventListener("click", () => openBloco(id));
   gerarImagemBloco();
 }
-const linkBloco = id => location.origin + location.pathname + "#bloco-" + id;
+const linkBloco = id => byId[id] && byId[id]._slug ? location.origin + "/bloco/" + byId[id]._slug + "/" : location.origin + location.pathname + "#bloco-" + id;
 async function gerarImagemBloco() {
   const seq = ++genSeq, b = byId[shareSt.bloco];
   const st = $("#share-st"), box = $("#share-imgs");
@@ -1003,6 +1003,10 @@ async function start() {
   const [blocos, transp] = await Promise.all([fetch((CFG.base || "") + "data/blocos.json").then(r => r.json()), fetch((CFG.base || "") + "data/transporte.json").then(r => r.json())]);
   B = blocos.map(b => ({ ...b, _k: b.d + (b.hc || "99") + b.n, _s: norm(b.n + " " + b.l + " " + b.ba + " " + b.t + " " + b.sp) }));
   byId = Object.fromEntries(B.map(b => [b.id, b]));
+  // endereço da página de cada bloco (igual ao scripts/build_pages.py)
+  const slugify = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80) || "bloco";
+  const nSlug = {}; B.forEach(b => { b._slug = slugify(b.n); nSlug[b._slug] = (nSlug[b._slug] || 0) + 1; });
+  B.forEach(b => { if (nSlug[b._slug] > 1) b._slug += "-" + b.id; });
   Transporte.montar(transp);
   for (const b of B) {
     b._h = horaDe(b);
