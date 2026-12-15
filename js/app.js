@@ -854,6 +854,26 @@ async function gerarImagemBloco() {
   ctx.fillStyle = T.acc; ctx.font = `800 ${story ? 52 : 40}px ${TIT}`;
   ctx.fillText(`${diaLongo(b.d)} · ${PERIODOS[b.p][0]}`, 60, y + 40);
   y += story ? 110 : 72;
+  // nota em estrelas (só se o bloco tiver avaliações)
+  const rr = Notas.resumo[b.id];
+  if (rr && rr.n) {
+    const sz = story ? 64 : 52, gap = story ? 10 : 8, estrela = new Path2D("M12 2l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 16.8 6.1 20l1.3-6.5L2.5 8.9l6.6-.8z");
+    const corE = { amarelo: "#C81D5B", creme: "#E3266A", laranja: "#1E2235" }[corImg] || "#FFB70A";
+    for (let i = 0; i < 5; i++) {
+      const sx = 60 + i * (sz + gap), fill = Math.max(0, Math.min(1, rr.m - i));
+      ctx.save(); ctx.translate(sx, y); ctx.scale(sz / 24, sz / 24);
+      ctx.lineWidth = 1.6; ctx.lineJoin = "round"; ctx.strokeStyle = corE; ctx.stroke(estrela);
+      if (fill > 0) { ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 24 * fill, 24); ctx.clip(); ctx.fillStyle = corE; ctx.fill(estrela); ctx.restore(); }
+      ctx.restore();
+    }
+    ctx.fillStyle = T.fg; ctx.font = `800 ${story ? 40 : 34}px ${TXT}`;
+    const tx = 60 + 5 * (sz + gap) + 14;
+    ctx.fillText(rr.m.toFixed(1).replace(".", ","), tx, y + sz * 0.72);
+    const w1 = ctx.measureText(rr.m.toFixed(1).replace(".", ",") + " ").width;
+    ctx.fillStyle = T.sub; ctx.font = `600 ${story ? 30 : 26}px ${TXT}`;
+    ctx.fillText(`· ${rr.n} ${rr.n === 1 ? "avaliação" : "avaliações"}`, tx + w1, y + sz * 0.72);
+    y += sz + (story ? 44 : 30);
+  }
   // horários
   const hs = [["Concentração", b.hc], ["Desfile", b.hi], ["Término", b.hf]];
   const bw = (W - 120 - 40) / 3, bh = story ? 200 : 140;
@@ -871,7 +891,6 @@ async function gerarImagemBloco() {
   if (b._m) tr.push(`Metrô ${b._m.n} · ${dur(Transporte.andar(b._m.d))} a pé`);
   if (b._t) tr.push(`CPTM ${b._t.n} · ${dur(Transporte.andar(b._t.d))} a pé`);
   if (tr.length) linhasInfo.push(["Perto", tr.join("  ·  ")]);
-  if (r && r.n) linhasInfo.push(["Nota", `★ ${r.m.toFixed(1).replace(".", ",")} de 5 · ${r.n} ${r.n === 1 ? "avaliação" : "avaliações"}`]);
   const lim = H - 130 - (story ? 120 : 40), vf = story ? 42 : 30, lf = story ? 30 : 22;
   for (const [lab, val] of linhasInfo) {
     ctx.font = `700 ${vf}px ${TXT}`;
