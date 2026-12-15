@@ -178,6 +178,9 @@ def main(path):
             c=fixes.get("categorias", {}).get(bid) or categorias(nome, r["Trajeto"]),
             r=fixes.get("ritmos", {}).get(bid) or ritmo(nome)))
         b = out[-1]
+        # o circuito do Ibirapuera vira um "bairro" próprio no site
+        if re.match(r"\s*ibirapuera\b", trajeto, re.I) or "pedro álvares cabral" in local.lower():
+            b["ba"] = "Ibirapuera"
         b["pt"] = fixes.get("portes", {}).get(bid) or porte(nome, r["Trajeto"], b["c"], hi, hf)
     out.sort(key=lambda b: (b["d"], b["hc"], b["n"]))
     json.dump(out, open(os.path.join(D, "blocos.json"), "w"), ensure_ascii=False, separators=(",", ":"))
