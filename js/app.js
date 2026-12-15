@@ -568,6 +568,7 @@ function abrirCompartilhar() {
   $("#m-body").innerHTML = `
     <h2 id="m-title">Compartilhar roteiro</h2>
     <p class="meta" style="margin:6px 0 12px">Escolha ${dias.length > 1 ? "os dias que vão na imagem" : "o formato"} e mande para a galera. Postou? Marque o <b>@sigaobloco.sp</b>. Quem segue o bloco, segue a gente.</p>
+    <p class="meta apoio-mini">Curtiu o site? <button type="button" class="linkbtn" data-apoio>Apoie com um Pix</button></p>
     ${dias.length > 1 ? `<fieldset class="share-days"><legend>Dias</legend>${dias.map(d => `<label class="chk"><input type="checkbox" value="${d}" ${shareSt.dias.includes(d) ? "checked" : ""}> ${fd(d)} <small>${paradasDoDia(d).length} ${paradasDoDia(d).length === 1 ? "bloco" : "blocos"}</small></label>`).join("")}</fieldset>` : ""}
     <div class="seg" role="group" aria-label="Formato da imagem" style="margin:10px 0">
       <button type="button" data-fmt="story" aria-pressed="${shareSt.fmt === "story"}">Story (9:16)</button>
@@ -615,6 +616,20 @@ function wrap(ctx, text, maxW, maxLines) {
 }
 function rrect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
 let genSeq = 0;
+const PIX = "00020126580014BR.GOV.BCB.PIX0136199ba08e-dbae-43e1-9429-cadb1350bd7f5204000053039865802BR5925MERQUES RODRIGUES DE LIMA6009SAO PAULO622605222LMWyyoeQxSfQT2PNsHWKn6304E98B";
+function abrirApoio() {
+  $("#m-body").innerHTML = `<h2 id="m-title">Apoie o Siga o Bloco</h2>
+    <p class="meta">O site é aberto, gratuito e sem anúncio. Se ele te ajudou a curtir o Carnaval, qualquer valor via Pix ajuda a manter o projeto no ar. Obrigado! 💛</p>
+    <div class="pix"><img src="assets/pix-qr.svg" width="220" height="220" alt="QR Code do Pix para apoiar o projeto">
+    <div class="pix-txt"><button type="button" class="btn" id="pix-copy">Copiar código Pix</button>
+    <p class="meta"><b>No celular:</b> copie o código, abra o app do seu banco e escolha <b>Pix copia e cola</b>. Você escolhe o valor.</p>
+    <p class="meta"><b>No computador:</b> aponte a câmera do app do banco para o QR Code.</p></div></div>
+    <p class="meta" style="margin-top:10px">O nome que aparece no banco é o do criador do projeto.</p>`;
+  $("#modal").hidden = false; $("#modal").dataset.id = "";
+  $("#pix-copy").addEventListener("click", () => copy(PIX, "Código Pix copiado. Cole no app do banco."));
+  $("#pix-copy").focus();
+}
+document.addEventListener("click", e => { if (e.target.closest("[data-apoio]")) { e.preventDefault(); abrirApoio(); } });
 const IG = "@sigaobloco.sp", IG_URL = "https://instagram.com/sigaobloco.sp";
 async function gerarImagem() {
   const seq = ++genSeq;
