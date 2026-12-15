@@ -321,7 +321,7 @@ $("#modal").addEventListener("click", async e => {
   const v = e.target.closest("[data-ver]");
   if (v) { const b = byId[v.dataset.ver]; closeModal(); location.hash = "#blocos"; showMapMobile(true); setTimeout(() => { map.invalidateSize(); map.setView([b.lat, b.lng], 16); markers[b.id] && cluster.zoomToShowLayer(markers[b.id], () => markers[b.id].openPopup()); }, 80); return; }
   const sh = e.target.closest("[data-share]");
-  if (sh) { const url = location.origin + location.pathname + "#bloco-" + sh.dataset.share; copy(url, "Link do bloco copiado"); }
+  if (sh) abrirCompartilharBloco(sh.dataset.share);
 });
 addEventListener("keydown", e => { if (e.key === "Escape" && !$("#modal").hidden) closeModal(); });
 
@@ -556,7 +556,26 @@ async function trechoInfo(a, b) {
   }
   return { t: pe.t, txt: `${dur(pe.t)} a pé · ${kmTxt(pe.d)}` };
 }
-const shareSt = { dias: [], fmt: "story", blobs: [] };
+const TEMAS = {
+  rosa: { nome: "Rosa", bg: "#E3266A", fg: "#FFF6E6", sub: "#FFE9F0", sp: "#1E2235", acc: "#1E2235", pill: "#1E2235", pillFg: "#FFFFFF", line: "rgba(255,255,255,.55)", box: "rgba(255,255,255,.16)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#FFB70A", "#7B2CDB", "#FF6A1A"] },
+  noite: { nome: "Azul-noite", bg: "#1E2235", fg: "#FFF6E6", sub: "#C9CCE0", sp: "#FF4F8B", acc: "#FFB70A", pill: "#E3266A", pillFg: "#FFFFFF", line: "rgba(255,255,255,.4)", box: "rgba(255,255,255,.09)", foot: "#0F111C", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#FFB70A", "#E3266A", "#7B2CDB"] },
+  creme: { nome: "Creme", bg: "#FFF6E6", fg: "#1E2235", sub: "#5B5F77", sp: "#E3266A", acc: "#C81D5B", pill: "#1E2235", pillFg: "#FFFFFF", line: "rgba(30,34,53,.35)", box: "rgba(30,34,53,.07)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#E3266A", "#FFB70A", "#7B2CDB"] },
+  azul: { nome: "Azul", bg: "#0A7C99", fg: "#FFFFFF", sub: "#E2F6FB", sp: "#1E2235", acc: "#1E2235", pill: "#1E2235", pillFg: "#FFFFFF", line: "rgba(255,255,255,.55)", box: "rgba(255,255,255,.15)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#FFB70A", "#E3266A", "#FF6A1A"] },
+  roxo: { nome: "Roxo", bg: "#7B2CDB", fg: "#FFF6E6", sub: "#EDE3FF", sp: "#FFB70A", acc: "#FFB70A", pill: "#1E2235", pillFg: "#FFFFFF", line: "rgba(255,255,255,.55)", box: "rgba(255,255,255,.14)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#FFB70A", "#E3266A", "#FF6A1A"] },
+  laranja: { nome: "Laranja", bg: "#FF6A1A", fg: "#1E2235", sub: "#3A1A0A", sp: "#FFF6E6", acc: "#1E2235", pill: "#1E2235", pillFg: "#FFF6E6", line: "rgba(30,34,53,.5)", box: "rgba(255,255,255,.2)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#FFB70A", "#E3266A", "#7B2CDB"] },
+  amarelo: { nome: "Amarelo", bg: "#FFB70A", fg: "#1E2235", sub: "#4A3500", sp: "#C81D5B", acc: "#A10E47", pill: "#1E2235", pillFg: "#FFF6E6", line: "rgba(30,34,53,.5)", box: "rgba(255,255,255,.3)", foot: "#1E2235", footFg: "#FFF6E6", footAcc: "#FFB70A", conf: ["#E3266A", "#7B2CDB", "#FF6A1A"] }
+};
+let corImg = store.get("bab-cor", "rosa"); if (!TEMAS[corImg]) corImg = "rosa";
+const seletorCor = () => `<div class="cores" role="radiogroup" aria-label="Cor da imagem"><span class="cores-lbl">Cor</span>${Object.entries(TEMAS).map(([k, t]) => `<button type="button" role="radio" aria-checked="${k === corImg}" aria-label="${t.nome}" title="${t.nome}" data-cor="${k}" style="background:${t.bg}"></button>`).join("")}</div>`;
+function ligarCores(body) {
+  body.querySelectorAll("[data-cor]").forEach(b => b.addEventListener("click", () => {
+    corImg = b.dataset.cor; store.set("bab-cor", corImg);
+    body.querySelectorAll("[data-cor]").forEach(x => x.setAttribute("aria-checked", x === b));
+    gerar();
+  }));
+}
+const gerar = () => shareSt.tipo === "bloco" ? gerarImagemBloco() : gerarImagem();
+const shareSt = { dias: [], fmt: "story", blobs: [], tipo: "roteiro", bloco: null };
 function linkRoteiro(dias) {
   const ids = dias.flatMap(d => paradasDoDia(d).map(b => b.id));
   return location.origin + location.pathname + "?roteiro=" + ids.join(",") + "#roteiro";
@@ -565,6 +584,7 @@ function abrirCompartilhar() {
   const dias = [...new Set(route.map(id => byId[id]).filter(Boolean).map(b => b.d))].sort();
   if (!dias.length) return;
   shareSt.dias = dias.includes(selDay) ? [selDay] : [dias[0]];
+  shareSt.tipo = "roteiro";
   $("#m-body").innerHTML = `
     <h2 id="m-title">Compartilhar roteiro</h2>
     <p class="meta" style="margin:6px 0 12px">Escolha ${dias.length > 1 ? "os dias que vão na imagem" : "o formato"} e mande para a galera. Postou? Marque o <b>@sigaobloco.sp</b>. Quem segue o bloco, segue a gente.</p>
@@ -574,6 +594,7 @@ function abrirCompartilhar() {
       <button type="button" data-fmt="story" aria-pressed="${shareSt.fmt === "story"}">Story (9:16)</button>
       <button type="button" data-fmt="post" aria-pressed="${shareSt.fmt === "post"}">Post (4:5)</button>
     </div>
+    ${seletorCor()}
     <div class="share-prev"><div class="share-imgs" id="share-imgs"></div><p class="ok" id="share-st">Gerando imagem…</p></div>
     <div class="mactions">
       <button type="button" class="btn" id="share-go">Compartilhar imagem</button>
@@ -589,8 +610,9 @@ function abrirCompartilhar() {
   body.querySelectorAll("[data-fmt]").forEach(b => b.addEventListener("click", () => {
     shareSt.fmt = b.dataset.fmt;
     body.querySelectorAll("[data-fmt]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    gerarImagem();
+    gerar();
   }));
+  ligarCores(body);
   $("#share-go").addEventListener("click", enviarImagem);
   $("#share-dl").addEventListener("click", baixarImagem);
   $("#share-link").addEventListener("click", () => copy(linkRoteiro(shareSt.dias.length ? shareSt.dias : dias), "Link do roteiro copiado"));
@@ -645,7 +667,7 @@ async function gerarImagem() {
     dias.push({ d, ps, legs });
   }
   if (seq !== genSeq) return;
-  const W = 1080, H = shareSt.fmt === "story" ? 1920 : 1350;
+  const W = 1080, H = shareSt.fmt === "story" ? 1920 : 1350, T = TEMAS[corImg];
   const story = shareSt.fmt === "story";
   const TIT = "Lexend, Figtree, sans-serif", TXT = "Figtree, system-ui, sans-serif";
   const mc = document.createElement("canvas").getContext("2d");
@@ -679,26 +701,26 @@ async function gerarImagem() {
   for (let k = 0; k < paginas.length; k++) {
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const ctx = c.getContext("2d");
-    ctx.fillStyle = "#E3266A"; ctx.fillRect(0, 0, W, H);
-    const conf = ["#FFB70A", "#7B2CDB", "#FF6A1A"];
+    ctx.fillStyle = T.bg; ctx.fillRect(0, 0, W, H);
+    const conf = T.conf;
     let seed = 7 + k; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
     for (let i = 0, t = 0; i < 26 && t < 500; t++) { const x = rnd() * W, yy = rnd() * H; if (x > 40 && x < W - 40 && yy > 30 && yy < H - 30) continue; i++; ctx.fillStyle = conf[i % 3]; ctx.beginPath(); ctx.arc(x, yy, 5 + rnd() * 6, 0, 7); ctx.fill(); }
     // topo
     const y0 = story ? 110 : 64;
     desenhaLogo(ctx, 110, y0 + 48, 50);
-    ctx.textBaseline = "middle"; ctx.fillStyle = "#FFF6E6"; ctx.font = `800 40px ${TIT}`;
+    ctx.textBaseline = "middle"; ctx.fillStyle = T.fg; ctx.font = `800 40px ${TIT}`;
     ctx.fillText("Siga o Bloco", 182, y0 + 30);
-    const wS = ctx.measureText("Siga o Bloco ").width; ctx.fillStyle = "#1E2235"; ctx.fillText("SP", 182 + wS, y0 + 30);
-    ctx.fillStyle = "#FFE9F0"; ctx.font = `700 28px ${TXT}`; ctx.fillText(IG, 184, y0 + 74);
+    const wS = ctx.measureText("Siga o Bloco ").width; ctx.fillStyle = T.sp; ctx.fillText("SP", 182 + wS, y0 + 30);
+    ctx.fillStyle = T.sub; ctx.font = `700 28px ${TXT}`; ctx.fillText(IG, 184, y0 + 74);
     if (paginas.length > 1) {
       ctx.font = `800 28px ${TXT}`; const t = `${k + 1}/${paginas.length}`, tw = ctx.measureText(t).width + 36;
       ctx.fillStyle = "rgba(30,34,53,.25)"; rrect(ctx, W - 60 - tw, y0 + 26, tw, 46, 23); ctx.fill();
-      ctx.fillStyle = "#FFF6E6"; ctx.textAlign = "center"; ctx.fillText(t, W - 60 - tw / 2, y0 + 50); ctx.textAlign = "left";
+      ctx.fillStyle = T.fg; ctx.textAlign = "center"; ctx.fillText(t, W - 60 - tw / 2, y0 + 50); ctx.textAlign = "left";
     }
     ctx.textBaseline = "alphabetic";
-    ctx.fillStyle = "#FFF6E6"; ctx.font = `800 ${story ? 96 : 80}px ${TIT}`;
+    ctx.fillStyle = T.fg; ctx.font = `800 ${story ? 96 : 80}px ${TIT}`;
     ctx.fillText(k ? "Meu roteiro (cont.)" : "Meu roteiro", 60, y0 + (story ? 230 : 192));
-    ctx.fillStyle = "#FFE9F0"; ctx.font = `600 32px ${TXT}`;
+    ctx.fillStyle = T.sub; ctx.font = `600 32px ${TXT}`;
     ctx.fillText(`${total} ${total === 1 ? "bloco" : "blocos"} · Carnaval de rua de SP 2027`, 62, y0 + (story ? 284 : 240));
     // conteúdo
     let y = top;
@@ -707,34 +729,34 @@ async function gerarImagem() {
         if (y > top) y += FIM_DIA;
         ctx.font = `800 36px ${TIT}`;
         const label = diaLongo(u.d) + (u.cont ? " (cont.)" : ""), lw = ctx.measureText(label).width + 48;
-        ctx.fillStyle = "#1E2235"; rrect(ctx, 60, y, lw, 70, 35); ctx.fill();
-        ctx.fillStyle = "#fff"; ctx.textBaseline = "middle"; ctx.fillText(label, 84, y + 36); ctx.textBaseline = "alphabetic";
+        ctx.fillStyle = T.pill; rrect(ctx, 60, y, lw, 70, 35); ctx.fill();
+        ctx.fillStyle = T.pillFg; ctx.textBaseline = "middle"; ctx.fillText(label, 84, y + 36); ctx.textBaseline = "alphabetic";
         y += DIA_H; continue;
       }
       const p = u.p;
       if (u.leg) {
-        ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]);
+        ctx.strokeStyle = T.line; ctx.lineWidth = 4; ctx.setLineDash([10, 12]);
         ctx.beginPath(); ctx.moveTo(110, y - 10); ctx.lineTo(110, y + LEG_H); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillStyle = "#FFF6E6"; ctx.font = `700 28px ${TXT}`; ctx.fillText("↓  " + u.leg.txt, 170, y + 42);
+        ctx.fillStyle = T.fg; ctx.font = `700 28px ${TXT}`; ctx.fillText("↓  " + u.leg.txt, 170, y + 42);
         y += LEG_H;
       }
       ctx.font = `800 40px ${TXT}`;
       const lines = wrap(ctx, p.n, W - 260, 2), h = 70 + lines.length * 48 + 46;
-      if (u.segue) { ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]); ctx.beginPath(); ctx.moveTo(110, y + 60); ctx.lineTo(110, y + h); ctx.stroke(); ctx.setLineDash([]); }
-      ctx.fillStyle = "#1E2235"; ctx.beginPath(); ctx.arc(110, y + 30, 30, 0, 7); ctx.fill(); ctx.strokeStyle = "#FFF6E6"; ctx.lineWidth = 5; ctx.stroke();
-      ctx.fillStyle = "#fff"; ctx.font = `800 30px ${TXT}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(String(u.num), 110, y + 31);
+      if (u.segue) { ctx.strokeStyle = T.line; ctx.lineWidth = 4; ctx.setLineDash([10, 12]); ctx.beginPath(); ctx.moveTo(110, y + 60); ctx.lineTo(110, y + h); ctx.stroke(); ctx.setLineDash([]); }
+      ctx.fillStyle = T.pill; ctx.beginPath(); ctx.arc(110, y + 30, 30, 0, 7); ctx.fill(); ctx.strokeStyle = T.fg; ctx.lineWidth = 5; ctx.stroke();
+      ctx.fillStyle = T.pillFg; ctx.font = `800 30px ${TXT}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(String(u.num), 110, y + 31);
       ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
-      ctx.fillStyle = "#1E2235"; ctx.font = `800 32px ${TXT}`; ctx.fillText(`${hh(p.hc)} a ${hh(p.hf)}`, 170, y + 42);
-      ctx.fillStyle = "#FFFFFF"; ctx.font = `800 40px ${TXT}`; lines.forEach((l, i) => ctx.fillText(l, 170, y + 96 + i * 48));
-      ctx.fillStyle = "#FFE9F0"; ctx.font = `600 28px ${TXT}`;
+      ctx.fillStyle = T.acc; ctx.font = `800 32px ${TXT}`; ctx.fillText(`${hh(p.hc)} a ${hh(p.hf)}`, 170, y + 42);
+      ctx.fillStyle = T.fg; ctx.font = `800 40px ${TXT}`; lines.forEach((l, i) => ctx.fillText(l, 170, y + 96 + i * 48));
+      ctx.fillStyle = T.sub; ctx.font = `600 28px ${TXT}`;
       ctx.fillText(wrap(ctx, `${p.l} · ${p.ba}`, W - 260, 1)[0], 170, y + 96 + (lines.length - 1) * 48 + 46);
       y += h;
     }
     // rodapé
-    ctx.fillStyle = "#1E2235"; ctx.fillRect(0, H - 130, W, 130);
+    ctx.fillStyle = T.foot; ctx.fillRect(0, H - 130, W, 130);
     ctx.textAlign = "center";
-    ctx.fillStyle = "#FFB70A"; ctx.font = `800 34px ${TXT}`; ctx.fillText("Já que é pra seguir… " + IG, W / 2, H - 76);
-    ctx.fillStyle = "#FFF6E6"; ctx.font = `600 26px ${TXT}`; ctx.fillText("Monte o seu roteiro em " + url, W / 2, H - 36);
+    ctx.fillStyle = T.footAcc; ctx.font = `800 34px ${TXT}`; ctx.fillText("Já que é pra seguir… " + IG, W / 2, H - 76);
+    ctx.fillStyle = T.footFg; ctx.font = `600 26px ${TXT}`; ctx.fillText("Monte o seu roteiro em " + url, W / 2, H - 36);
     ctx.textAlign = "left";
     blobs.push(await new Promise(r => c.toBlob(r, "image/png")));
     if (seq !== genSeq) return;
@@ -746,11 +768,141 @@ async function gerarImagem() {
   $("#share-go").textContent = blobs.length > 1 ? `Compartilhar ${blobs.length} imagens` : "Compartilhar imagem";
   $("#share-dl").textContent = blobs.length > 1 ? `Baixar ${blobs.length} imagens` : "Baixar imagem";
 }
-const arquivos = () => shareSt.blobs.map((bl, i) => new File([bl], `siga-o-bloco-roteiro${shareSt.blobs.length > 1 ? "-" + (i + 1) : ""}.png`, { type: "image/png" }));
+
+function abrirCompartilharBloco(id) {
+  const b = byId[id]; if (!b) return;
+  shareSt.tipo = "bloco"; shareSt.bloco = id;
+  $("#m-body").innerHTML = `
+    <h2 id="m-title">Compartilhar bloco</h2>
+    <p class="meta" style="margin:6px 0 12px">${esc(b.n)} · ${fd(b.d)}. Postou? Marque o <b>@sigaobloco.sp</b>.</p>
+    <div class="seg" role="group" aria-label="Formato da imagem" style="margin:4px 0 10px">
+      <button type="button" data-fmt="story" aria-pressed="${shareSt.fmt === "story"}">Story (9:16)</button>
+      <button type="button" data-fmt="post" aria-pressed="${shareSt.fmt === "post"}">Post (4:5)</button>
+    </div>
+    ${seletorCor()}
+    <div class="share-prev"><div class="share-imgs" id="share-imgs"></div><p class="ok" id="share-st">Gerando imagem…</p></div>
+    <div class="mactions">
+      <button type="button" class="btn" id="share-go">Compartilhar imagem</button>
+      <button type="button" class="btn alt" id="share-dl">Baixar imagem</button>
+      <button type="button" class="btn alt" id="share-link">Copiar link</button>
+      <button type="button" class="btn alt" id="share-back">Voltar ao bloco</button>
+    </div>
+    <p class="meta apoio-mini">Curtiu o site? <button type="button" class="linkbtn" data-apoio>Apoie com um Pix</button></p>`;
+  $("#modal").hidden = false; $("#modal").dataset.id = "";
+  const body = $("#m-body");
+  body.querySelectorAll("[data-fmt]").forEach(x => x.addEventListener("click", () => {
+    shareSt.fmt = x.dataset.fmt;
+    body.querySelectorAll("[data-fmt]").forEach(y => y.setAttribute("aria-pressed", y === x));
+    gerar();
+  }));
+  ligarCores(body);
+  $("#share-go").addEventListener("click", enviarImagem);
+  $("#share-dl").addEventListener("click", baixarImagem);
+  $("#share-link").addEventListener("click", () => copy(linkBloco(id), "Link do bloco copiado"));
+  $("#share-back").addEventListener("click", () => openBloco(id));
+  gerarImagemBloco();
+}
+const linkBloco = id => location.origin + location.pathname + "#bloco-" + id;
+async function gerarImagemBloco() {
+  const seq = ++genSeq, b = byId[shareSt.bloco];
+  const st = $("#share-st"), box = $("#share-imgs");
+  if (!b) return;
+  st.textContent = "Gerando imagem…";
+  try { await Promise.all([document.fonts.load("800 40px Lexend"), document.fonts.load("800 30px Figtree"), document.fonts.load("600 30px Figtree")]); } catch (e) { }
+  if (seq !== genSeq) return;
+  const story = shareSt.fmt === "story", W = 1080, H = story ? 1920 : 1350, T = TEMAS[corImg];
+  const TIT = "Lexend, Figtree, sans-serif", TXT = "Figtree, system-ui, sans-serif";
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const ctx = c.getContext("2d");
+  ctx.fillStyle = T.bg; ctx.fillRect(0, 0, W, H);
+  let seed = 11; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+  for (let i = 0, t = 0; i < 26 && t < 500; t++) { const x = rnd() * W, yy = rnd() * H; if (x > 40 && x < W - 40 && yy > 30 && yy < H - 30) continue; i++; ctx.fillStyle = T.conf[i % 3]; ctx.beginPath(); ctx.arc(x, yy, 5 + rnd() * 6, 0, 7); ctx.fill(); }
+  // topo
+  const y0 = story ? 110 : 64;
+  desenhaLogo(ctx, 110, y0 + 48, 50);
+  ctx.textBaseline = "middle"; ctx.fillStyle = T.fg; ctx.font = `800 40px ${TIT}`;
+  ctx.fillText("Siga o Bloco", 182, y0 + 30);
+  const wS = ctx.measureText("Siga o Bloco ").width; ctx.fillStyle = T.sp; ctx.fillText("SP", 182 + wS, y0 + 30);
+  ctx.fillStyle = T.sub; ctx.font = `700 28px ${TXT}`; ctx.fillText(IG, 184, y0 + 74);
+  // etiquetas
+  let y = y0 + (story ? 240 : 150);
+  const tags = [...b.c.map(k => CATS[k][0]), RITMOS[b.r]];
+  ctx.font = `800 28px ${TXT}`;
+  let x = 60;
+  for (const t of tags) {
+    const w = ctx.measureText(t).width + 40;
+    if (x + w > W - 60) break;
+    ctx.fillStyle = T.pill; rrect(ctx, x, y, w, 56, 28); ctx.fill();
+    ctx.fillStyle = T.pillFg; ctx.fillText(t, x + 20, y + 29);
+    x += w + 12;
+  }
+  ctx.textBaseline = "alphabetic";
+  y += story ? 120 : 86;
+  // nome
+  let fs = story ? 120 : 84, linhas;
+  for (;;) {
+    ctx.font = `800 ${fs}px ${TIT}`;
+    linhas = wrap(ctx, b.n, W - 120, story ? 3 : 2);
+    const cabe = linhas.every(l => ctx.measureText(l).width <= W - 120) && !linhas[linhas.length - 1].endsWith("…");
+    if (cabe || fs <= 52) break;
+    fs -= 6;
+  }
+  ctx.fillStyle = T.fg;
+  linhas.forEach((l, i) => ctx.fillText(l, 60, y + fs * 0.85 + i * fs * 1.02));
+  y += linhas.length * fs * 1.02 + (story ? 40 : 18);
+  // dia
+  ctx.fillStyle = T.acc; ctx.font = `800 ${story ? 52 : 40}px ${TIT}`;
+  ctx.fillText(`${diaLongo(b.d)} · ${PERIODOS[b.p][0]}`, 60, y + 40);
+  y += story ? 110 : 72;
+  // horários
+  const hs = [["Concentração", b.hc], ["Desfile", b.hi], ["Término", b.hf]];
+  const bw = (W - 120 - 40) / 3, bh = story ? 200 : 140;
+  hs.forEach(([lab, v], i) => {
+    const bx = 60 + i * (bw + 20);
+    ctx.fillStyle = T.box; rrect(ctx, bx, y, bw, bh, 28); ctx.fill();
+    ctx.fillStyle = T.sub; ctx.font = `700 ${story ? 30 : 24}px ${TXT}`; ctx.fillText(lab, bx + 26, y + (story ? 60 : 44));
+    ctx.fillStyle = T.fg; ctx.font = `800 ${story ? 72 : 54}px ${TIT}`; ctx.fillText(hh(v) || "–", bx + 24, y + (story ? 150 : 108));
+  });
+  y += bh + (story ? 70 : 36);
+  // informações
+  const r = Notas.resumo[b.id];
+  const linhasInfo = [["Onde", b.l + (b.ap ? " (local aproximado)" : "")], ["Bairro", `${b.ba} · ${ZONAS[b.z]}`], ["Porte", (b.pt === "mega" ? "Megabloco" : PORTES[b.pt]) + " (estimado)"]];
+  const tr = [];
+  if (b._m) tr.push(`Metrô ${b._m.n} · ${dur(Transporte.andar(b._m.d))} a pé`);
+  if (b._t) tr.push(`CPTM ${b._t.n} · ${dur(Transporte.andar(b._t.d))} a pé`);
+  if (tr.length) linhasInfo.push(["Perto", tr.join("  ·  ")]);
+  if (r && r.n) linhasInfo.push(["Nota", `★ ${r.m.toFixed(1).replace(".", ",")} de 5 · ${r.n} ${r.n === 1 ? "avaliação" : "avaliações"}`]);
+  const lim = H - 130 - (story ? 120 : 40), vf = story ? 42 : 30, lf = story ? 30 : 22;
+  for (const [lab, val] of linhasInfo) {
+    ctx.font = `700 ${vf}px ${TXT}`;
+    const vl = wrap(ctx, val, W - 120, 2), rh = lf + 14 + vl.length * (vf + 8) + (story ? 40 : 16);
+    if (y + rh > lim) break;
+    ctx.fillStyle = T.acc; ctx.font = `800 ${lf}px ${TXT}`; ctx.fillText(lab.toUpperCase(), 60, y + lf);
+    ctx.fillStyle = T.fg; ctx.font = `700 ${vf}px ${TXT}`;
+    vl.forEach((l, i) => ctx.fillText(l, 60, y + lf + 14 + vf + i * (vf + 8)));
+    y += rh;
+  }
+  // rodapé
+  const url = (location.host + location.pathname).replace(/\/$/, "");
+  ctx.fillStyle = T.foot; ctx.fillRect(0, H - 130, W, 130);
+  ctx.textAlign = "center";
+  ctx.fillStyle = T.footAcc; ctx.font = `800 34px ${TXT}`; ctx.fillText("Já que é pra seguir… " + IG, W / 2, H - 76);
+  ctx.fillStyle = T.footFg; ctx.font = `600 26px ${TXT}`; ctx.fillText("Veja este e outros blocos em " + url, W / 2, H - 36);
+  ctx.textAlign = "left";
+  const blob = await new Promise(res => c.toBlob(res, "image/png"));
+  if (seq !== genSeq) return;
+  shareSt.blobs = [blob];
+  box.querySelectorAll("img").forEach(i => URL.revokeObjectURL(i.src));
+  box.innerHTML = `<img src="${URL.createObjectURL(blob)}" alt="Imagem do bloco ${esc(b.n)} para compartilhar">`;
+  st.textContent = "";
+  $("#share-go").textContent = "Compartilhar imagem"; $("#share-dl").textContent = "Baixar imagem";
+}
+const slug = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40);
+const arquivos = () => shareSt.blobs.map((bl, i) => new File([bl], shareSt.tipo === "bloco" ? `siga-o-bloco-${slug(byId[shareSt.bloco].n)}.png` : `siga-o-bloco-roteiro${shareSt.blobs.length > 1 ? "-" + (i + 1) : ""}.png`, { type: "image/png" }));
 async function enviarImagem() {
   if (!shareSt.blobs || !shareSt.blobs.length) return;
-  const files = arquivos(), link = linkRoteiro(shareSt.dias);
-  const text = `Meu roteiro de Carnaval 🎉 Monte o seu: ${link}  Siga ${IG}`;
+  const bl = shareSt.tipo === "bloco", files = arquivos(), link = bl ? linkBloco(shareSt.bloco) : linkRoteiro(shareSt.dias);
+  const text = bl ? `Bora? ${byId[shareSt.bloco].n} 🎉 ${link}  Siga ${IG}` : `Meu roteiro de Carnaval 🎉 Monte o seu: ${link}  Siga ${IG}`;
   if (navigator.canShare && navigator.canShare({ files })) {
     try { await navigator.share({ files, text }); } catch (e) { }
   } else { baixarImagem(); copy(link, "Imagens baixadas e link copiado"); }

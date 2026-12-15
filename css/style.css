@@ -354,3 +354,7 @@ details.bairro>summary span{color:var(--mute);font-weight:600;font-size:14px;mar
 .foot-apoio:hover,.foot-apoio:focus-visible{background:var(--pink);color:#fff}
 @media (max-width:520px){.pix{justify-content:center}.pix-txt{align-items:stretch}}
 .pix-txt p{margin:0}
+.cores{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.cores-lbl{font-weight:800;margin-right:4px}
+.cores button{width:30px;height:30px;flex:none;border-radius:50%;border:2px solid var(--line);padding:0;cursor:pointer}
+.cores button[aria-checked=true]{outline:3px solid var(--ink);outline-offset:2px}
