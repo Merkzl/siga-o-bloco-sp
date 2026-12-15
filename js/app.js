@@ -959,7 +959,14 @@ function show() {
   if (v === "roteiro") { if (!rmap) initRMap(); setTimeout(() => { rmap.invalidateSize(); renderRoute(); }, 30); }
   if (h.startsWith("#bloco-")) openBloco(h.slice(7)); else $("#modal").hidden = true;
 }
-addEventListener("hashchange", () => { show(); if (!location.hash.startsWith("#bloco-")) scrollTo(0, 0); });
+function contarVisita() {
+  const h = location.hash || "#blocos", b = h.startsWith("#bloco-") ? byId[h.slice(7)] : null;
+  const path = b ? "/bloco/" + b.id : "/" + h.replace(/^#/, "").split("?")[0];
+  const enviar = () => window.goatcounter.count({ path, title: b ? b.n : document.title });
+  if (window.goatcounter && window.goatcounter.count) enviar();
+  else { let n = 0; const t = setInterval(() => { if (window.goatcounter && window.goatcounter.count) { clearInterval(t); enviar(); } else if (++n > 20) clearInterval(t); }, 500); }
+}
+addEventListener("hashchange", () => { contarVisita(); show(); if (!location.hash.startsWith("#bloco-")) scrollTo(0, 0); });
 
 // ---------- abertura animada ----------
 function abertura() {
@@ -1017,7 +1024,7 @@ async function start() {
   await Notas.carregar();
   renderList();
   $("#cnt").textContent = route.length;
-  show();
+  show(); contarVisita();
 }
 start().catch(e => { console.error(e); $("#out").innerHTML = `<p class="empty">Não foi possível carregar os blocos. Recarregue a página.</p>`; });
 })();
