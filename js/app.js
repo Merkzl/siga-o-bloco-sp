@@ -414,6 +414,7 @@ function initRMap() {
 }
 const gmLink = (a, b, m) => `https://www.google.com/maps/dir/?api=1&origin=${a.lat},${a.lng}&destination=${b.lat},${b.lng}&travelmode=${m === "pe" ? "walking" : "transit"}`;
 let renderSeq = 0;
+const ICO_LIXO = `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg>`;
 async function renderRoute() {
   const seq = ++renderSeq;
   const pts = route.map(id => byId[id]).filter(Boolean).sort((a, b) => a._k.localeCompare(b._k));
@@ -437,8 +438,8 @@ async function renderRoute() {
     const p = g[i];
     html += `<div class="stop"><span class="num">${i + 1}</span><div><h3>${esc(p.n)}</h3>
       <div class="when">${hh(p.hc)} a ${hh(p.hf)}</div><div class="meta">${esc(p.l)} · ${esc(p.ba)}</div>
-      <button type="button" class="rm" data-rrm="${p.id}">Tirar do roteiro</button></div>
-      <div class="ord"><button type="button" data-up="${i}" aria-label="Subir" ${i ? "" : "disabled"}>▲</button><button type="button" data-down="${i}" aria-label="Descer" ${i < g.length - 1 ? "" : "disabled"}>▼</button></div></div>`;
+      </div>
+      <div class="ord"><button type="button" class="rm" data-rrm="${p.id}" aria-label="Remover ${esc(p.n)} do roteiro" title="Remover do roteiro">${ICO_LIXO}</button><button type="button" data-up="${i}" aria-label="Subir" ${i ? "" : "disabled"}>▲</button><button type="button" data-down="${i}" aria-label="Descer" ${i < g.length - 1 ? "" : "disabled"}>▼</button></div></div>`;
     if (g[i + 1]) { html += `<div class="leg" id="leg-${i}"><p class="ok">Calculando caminho…</p></div>`; legs.push([p, g[i + 1], i]); }
   }
   html += `<div class="tools"><button type="button" class="btn" id="share-r">Compartilhar roteiro</button><button type="button" class="btn alt" id="copy-r">Copiar como texto</button><button type="button" class="btn alt" id="clear-r">Limpar roteiro</button></div>`;
@@ -499,7 +500,12 @@ async function renderRoute() {
 $("#days").addEventListener("click", e => { const d = e.target.closest("[data-day]"); if (!d) return; selDay = d.dataset.day; renderRoute(); });
 $("#rlist").addEventListener("click", e => {
   const rm = e.target.closest("[data-rrm]");
-  if (rm) { route = route.filter(x => x !== rm.dataset.rrm); store.set("bab-roteiro", route); renderRoute(); return; }
+  if (rm) {
+    const id = rm.dataset.rrm, pos = route.indexOf(id);
+    route = route.filter(x => x !== id); store.set("bab-roteiro", route); updAdd(id); renderRoute();
+    toast("Removido do roteiro", { txt: "Desfazer", fn: () => { if (!route.includes(id)) { route.splice(Math.min(pos, route.length), 0, id); store.set("bab-roteiro", route); updAdd(id); renderRoute(); } } });
+    return;
+  }
   const up = e.target.closest("[data-up]"), dn = e.target.closest("[data-down]");
   if (up || dn) {
     const ids = [...document.querySelectorAll("#rlist [data-rrm]")].map(x => x.dataset.rrm);
@@ -747,7 +753,11 @@ async function baixarImagem() {
 
 // ---------- utilidades ----------
 let tt;
-function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("show"), 2600); }
+function toast(t, acao) {
+  const el = $("#toast"); el.textContent = t;
+  if (acao) { const b = document.createElement("button"); b.type = "button"; b.textContent = acao.txt; b.onclick = () => { acao.fn(); el.classList.remove("show"); }; el.append(b); }
+  el.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("show"), acao ? 5000 : 2600);
+}
 async function copy(t, msg) {
   try { await navigator.clipboard.writeText(t); toast(msg); }
   catch (e) { if (navigator.share) { try { await navigator.share({ text: t }); } catch (x) { } } else toast("Não deu para copiar neste navegador."); }
