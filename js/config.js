@@ -6,8 +6,8 @@ window.BAB_CONFIG = {
   introSempre: false,
   // Avaliações compartilhadas entre todos os foliões (Supabase, plano gratuito).
   // Deixe vazio para guardar as notas só no aparelho de cada pessoa.
-  supabaseUrl: "",
-  supabaseAnonKey: "",
+  supabaseUrl: "https://gjvnzzdnrjzklnxywqct.supabase.co",
+  supabaseAnonKey: "sb_publishable_f8BCqdzkl0dwBd-_ddonUg_NltYtMMf",
 
   // Serviço de rotas a pé (OpenStreetMap). Troque se ele ficar lento.
   rotaPe: "https://routing.openstreetmap.de/routed-foot/route/v1/foot/",
