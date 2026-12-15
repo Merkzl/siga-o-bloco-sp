@@ -22,7 +22,7 @@ Site estático: HTML, CSS e JavaScript puros, sem etapa de build. Funciona no Gi
 
 1. Suba esta pasta para o repositório `bloco-a-bloco-sp`.
 2. No GitHub: **Settings → Pages → Build and deployment → Deploy from a branch**, escolha `main` e a pasta `/ (root)`.
-3. Em um ou dois minutos o site fica em `https://merkzl.github.io/bloco-a-bloco-sp/`.
+3. O site fica em `https://sigaobloco.com.br` (domínio próprio, configurado no Registro.br e no arquivo `CNAME`).
 
 ## Ligar as avaliações compartilhadas
 
