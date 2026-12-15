@@ -69,7 +69,7 @@ const devId = (() => { let d = store.get("bab-device", ""); if (!d) { d = (crypt
 const Notas = {
   remoto: !!(CFG.supabaseUrl && CFG.supabaseAnonKey),
   resumo: {}, minhas: store.get("bab-notas", {}),
-  h() { return { apikey: CFG.supabaseAnonKey, Authorization: "Bearer " + CFG.supabaseAnonKey, "Content-Type": "application/json" }; },
+  h() { const k = CFG.supabaseAnonKey, o = { apikey: k, "Content-Type": "application/json" }; if (!k.startsWith("sb_")) o.Authorization = "Bearer " + k; return o; },
   async carregar() {
     if (!this.remoto) { this.resumoLocal(); return; }
     try {
