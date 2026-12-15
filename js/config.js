@@ -1,5 +1,9 @@
 // Configuração do site. Veja o README para ligar as avaliações compartilhadas.
 window.BAB_CONFIG = {
+  // pasta onde estão data/ (na prévia, um nível acima)
+  base: "",
+  // mostrar a abertura animada em toda visita (prévia) ou só na primeira (site)
+  introSempre: false,
   // Avaliações compartilhadas entre todos os foliões (Supabase, plano gratuito).
   // Deixe vazio para guardar as notas só no aparelho de cada pessoa.
   supabaseUrl: "",

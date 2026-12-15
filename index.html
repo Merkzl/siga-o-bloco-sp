@@ -10,7 +10,8 @@
 <meta property="og:url" content="https://sigaobloco.com.br/">
 <meta property="og:image" content="https://sigaobloco.com.br/assets/compartilhar.png">
 <meta name="theme-color" content="#E8336D">
-<link rel="icon" href="assets/favicon.png">
+<link rel="icon" href="assets/logo-s.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.png">
 <script>
 // aplica o tema antes de desenhar a página
 try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}
@@ -24,12 +25,20 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="intro" id="intro" hidden aria-hidden="true">
+  <div class="intro-stage">
+    <div class="intro-burst" id="intro-burst"></div>
+    <svg class="intro-s" viewBox="0 0 100 100"><path class="intro-line" d="M70 22H40a14 14 0 0 0 0 28h20a14 14 0 0 1 0 28H28" fill="none" stroke="#FFF6E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle class="intro-d1" cx="76" cy="22" r="10" fill="#FFB70A"/><circle class="intro-d2" cx="24" cy="78" r="10" fill="#1E2235"/></svg>
+  </div>
+  <div class="intro-word">Siga o Bloco <b>SP</b></div>
+  <div class="intro-slogan">Quem segue o bloco, segue a gente.</div>
+</div>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#blocos" aria-label="Siga o Bloco SP, início">
-      <span class="sticker"><img src="assets/logo-mark.png" alt="" width="44" height="44"></span>
+      <svg class="logo-s" viewBox="0 0 100 100" aria-hidden="true"><path d="M70 22H40a14 14 0 0 0 0 28h20a14 14 0 0 1 0 28H28" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="22" r="10" fill="#FFB70A"/><circle cx="24" cy="78" r="10" fill="#E3266A"/></svg>
       <span class="word">Siga o Bloco <b>SP</b></span>
     </a>
     <nav class="nav" aria-label="Principal">
@@ -53,8 +62,8 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
     <div class="wrap hero-in">
       <div>
         <h1><span id="total">780</span> blocos.<br>Um roteiro só seu.</h1>
-        <p>A lista oficial do Carnaval de rua de São Paulo 2027, separada por zona, bairro, categoria e ritmo. Escolha seus blocos e veja como ir de um para o outro a pé ou de metrô e trem.</p>
-        <a class="ig-line" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Siga <b>@sigaobloco.sp</b> para novidades dos blocos</a>
+        <p class="lede">A lista oficial do Carnaval de rua de São Paulo 2027, separada por zona, bairro, categoria e ritmo. Escolha seus blocos e veja como ir de um para o outro a pé ou de metrô e trem.</p>
+        <a class="ig-line" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Na rua, siga o bloco. No Instagram, siga o <b>@sigaobloco.sp</b>.</span></a>
       </div>
     </div>
     <div class="wrap days-in">
@@ -148,7 +157,7 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
   <div class="wrap prose">
     <h1>Sobre o Siga o Bloco SP</h1>
     <p class="lead">Um guia aberto e gratuito dos blocos do Carnaval de rua de São Paulo. Sem cadastro e sem anúncio.</p>
-    <p><a class="ig-line dark" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Acompanhe no Instagram: <b>@sigaobloco.sp</b></a></p>
+    <p><a class="ig-line dark" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Quem segue o bloco, segue a gente: <b>@sigaobloco.sp</b></span></a></p>
 
     <h2>De onde vêm os blocos</h2>
     <p>Da lista de blocos inscritos para o Carnaval de Rua 2027 divulgada pela Prefeitura de São Paulo, com data, trajeto e horários de concentração, início e término. A lista ainda é preliminar e pode mudar: confira o canal oficial do bloco antes de sair de casa.</p>
@@ -177,7 +186,7 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
 
 <footer class="foot">
   <div class="wrap foot-in">
-    <span class="sticker sm"><img src="assets/logo-mark.png" alt="" width="32" height="32"></span>
+    <svg class="logo-s sm" viewBox="0 0 100 100" aria-hidden="true"><path d="M70 22H40a14 14 0 0 0 0 28h20a14 14 0 0 1 0 28H28" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="22" r="10" fill="#FFB70A"/><circle cx="24" cy="78" r="10" fill="#E3266A"/></svg>
     <p>Siga o Bloco SP · dados da Prefeitura de São Paulo (lista de blocos 2027) · mapa © <a href="https://www.openstreetmap.org/copyright">colaboradores do OpenStreetMap</a> · <a href="https://github.com/merkzl/bloco-a-bloco-sp/issues">sugerir correção</a></p>
     <a class="foot-ig" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>instagram.com/sigaobloco.sp</a>
   </div>

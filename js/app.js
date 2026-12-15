@@ -30,7 +30,7 @@ const ICON = {
   cptm: `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="6" fill="#CA016B"/><path d="M8 5h8a2 2 0 0 1 2 2v7a2.5 2.5 0 0 1-2.5 2.5l1.5 2.5h-1.8l-1.4-2.5h-3.6L8.8 19H7l1.5-2.5A2.5 2.5 0 0 1 6 14V7a2 2 0 0 1 2-2zm0 2v4h8V7zm1 6.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zm6 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z" fill="#fff"/></svg>`
 };
 const horaDe = b => { const m = mins(b.hc); return m == null ? "tarde" : m < 720 ? "manha" : m < 1080 ? "tarde" : "noite"; };
-const PERIODOS = { pre: ["Pré-Carnaval", "#0A9FBF"], carnaval: ["Carnaval", "#E3266A"], pos: ["Pós-Carnaval", "#FFB70A"] };
+const PERIODOS = { pre: ["Pré-Carnaval", "#7B2CDB"], carnaval: ["Carnaval", "#FFB70A"], pos: ["Pós-Carnaval", "#FF6A1A"] };
 const WD = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 const pd = s => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
 const fd = s => { const x = pd(s); return WD[x.getDay()] + " " + String(x.getDate()).padStart(2, "0") + "/" + String(x.getMonth() + 1).padStart(2, "0"); };
@@ -524,7 +524,15 @@ $("#stay").addEventListener("change", e => { stay = +e.target.value; store.set("
 
 
 // ---------- compartilhar roteiro como imagem ----------
-const LOGO = new Image(); LOGO.src = "assets/logo-mark.png";
+const S_PATH = new Path2D("M70 22H40a14 14 0 0 0 0 28h20a14 14 0 0 1 0 28H28");
+function desenhaLogo(ctx, cx, cy, r) {
+  ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.fillStyle = "#FFF6E6"; ctx.fill();
+  const k = r * 1.5 / 100; ctx.translate(cx - 50 * k, cy - 50 * k); ctx.scale(k, k);
+  ctx.strokeStyle = "#1E2235"; ctx.lineWidth = 13; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(S_PATH);
+  ctx.fillStyle = "#FFB70A"; ctx.beginPath(); ctx.arc(76, 22, 10, 0, 7); ctx.fill();
+  ctx.fillStyle = "#E3266A"; ctx.beginPath(); ctx.arc(24, 78, 10, 0, 7); ctx.fill();
+  ctx.restore();
+}
 const DIAS_LONGOS = ["Domingo", "Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado"];
 const diaLongo = s => { const x = pd(s); return DIAS_LONGOS[x.getDay()] + ", " + String(x.getDate()).padStart(2, "0") + "/" + String(x.getMonth() + 1).padStart(2, "0"); };
 function paradasDoDia(d) {
@@ -553,7 +561,7 @@ function abrirCompartilhar() {
   shareSt.dias = dias.includes(selDay) ? [selDay] : [dias[0]];
   $("#m-body").innerHTML = `
     <h2 id="m-title">Compartilhar roteiro</h2>
-    <p class="meta" style="margin:6px 0 12px">Escolha ${dias.length > 1 ? "os dias que vão na imagem" : "o formato"} e mande para a galera. No story, marque <b>@sigaobloco.sp</b>!</p>
+    <p class="meta" style="margin:6px 0 12px">Escolha ${dias.length > 1 ? "os dias que vão na imagem" : "o formato"} e mande para a galera. Postou? Marque o <b>@sigaobloco.sp</b>. Quem segue o bloco, segue a gente.</p>
     ${dias.length > 1 ? `<fieldset class="share-days"><legend>Dias</legend>${dias.map(d => `<label class="chk"><input type="checkbox" value="${d}" ${shareSt.dias.includes(d) ? "checked" : ""}> ${fd(d)} <small>${paradasDoDia(d).length} ${paradasDoDia(d).length === 1 ? "bloco" : "blocos"}</small></label>`).join("")}</fieldset>` : ""}
     <div class="seg" role="group" aria-label="Formato da imagem" style="margin:10px 0">
       <button type="button" data-fmt="story" aria-pressed="${shareSt.fmt === "story"}">Story (9:16)</button>
@@ -609,7 +617,6 @@ async function gerarImagem() {
   if (!shareSt.dias.length) { st.textContent = "Escolha pelo menos um dia."; box.innerHTML = ""; return; }
   st.textContent = "Gerando imagem…";
   try { await Promise.all([document.fonts.load("800 40px Lexend"), document.fonts.load("800 30px Figtree"), document.fonts.load("600 30px Figtree")]); } catch (e) { }
-  if (!LOGO.complete) await new Promise(r => { LOGO.onload = r; LOGO.onerror = r; });
   const dias = [];
   for (const d of shareSt.dias.slice().sort()) {
     const ps = paradasDoDia(d), legs = [];
@@ -651,28 +658,26 @@ async function gerarImagem() {
   for (let k = 0; k < paginas.length; k++) {
     const c = document.createElement("canvas"); c.width = W; c.height = H;
     const ctx = c.getContext("2d");
-    ctx.fillStyle = "#1E2235"; ctx.fillRect(0, 0, W, H);
-    const conf = ["#FFB70A", "#0A9FBF", "#E3266A"];
+    ctx.fillStyle = "#E3266A"; ctx.fillRect(0, 0, W, H);
+    const conf = ["#FFB70A", "#7B2CDB", "#FF6A1A"];
     let seed = 7 + k; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
     for (let i = 0, t = 0; i < 26 && t < 500; t++) { const x = rnd() * W, yy = rnd() * H; if (x > 40 && x < W - 40 && yy > 30 && yy < H - 30) continue; i++; ctx.fillStyle = conf[i % 3]; ctx.beginPath(); ctx.arc(x, yy, 5 + rnd() * 6, 0, 7); ctx.fill(); }
     // topo
     const y0 = story ? 110 : 64;
-    ctx.save(); ctx.beginPath(); ctx.arc(110, y0 + 48, 50, 0, 7); ctx.fillStyle = "#fff"; ctx.fill(); ctx.clip();
-    if (LOGO.naturalWidth) ctx.drawImage(LOGO, 62, y0, 96, 96);
-    ctx.restore();
+    desenhaLogo(ctx, 110, y0 + 48, 50);
     ctx.textBaseline = "middle"; ctx.fillStyle = "#FFF6E6"; ctx.font = `800 40px ${TIT}`;
     ctx.fillText("Siga o Bloco", 182, y0 + 30);
-    const wS = ctx.measureText("Siga o Bloco ").width; ctx.fillStyle = "#FF4F86"; ctx.fillText("SP", 182 + wS, y0 + 30);
-    ctx.fillStyle = "#38C6E0"; ctx.font = `700 28px ${TXT}`; ctx.fillText(IG, 184, y0 + 74);
+    const wS = ctx.measureText("Siga o Bloco ").width; ctx.fillStyle = "#1E2235"; ctx.fillText("SP", 182 + wS, y0 + 30);
+    ctx.fillStyle = "#FFE9F0"; ctx.font = `700 28px ${TXT}`; ctx.fillText(IG, 184, y0 + 74);
     if (paginas.length > 1) {
       ctx.font = `800 28px ${TXT}`; const t = `${k + 1}/${paginas.length}`, tw = ctx.measureText(t).width + 36;
-      ctx.fillStyle = "rgba(255,255,255,.12)"; rrect(ctx, W - 60 - tw, y0 + 26, tw, 46, 23); ctx.fill();
+      ctx.fillStyle = "rgba(30,34,53,.25)"; rrect(ctx, W - 60 - tw, y0 + 26, tw, 46, 23); ctx.fill();
       ctx.fillStyle = "#FFF6E6"; ctx.textAlign = "center"; ctx.fillText(t, W - 60 - tw / 2, y0 + 50); ctx.textAlign = "left";
     }
     ctx.textBaseline = "alphabetic";
-    ctx.fillStyle = "#FFB70A"; ctx.font = `800 ${story ? 96 : 80}px ${TIT}`;
+    ctx.fillStyle = "#FFF6E6"; ctx.font = `800 ${story ? 96 : 80}px ${TIT}`;
     ctx.fillText(k ? "Meu roteiro (cont.)" : "Meu roteiro", 60, y0 + (story ? 230 : 192));
-    ctx.fillStyle = "#D9D6E8"; ctx.font = `600 32px ${TXT}`;
+    ctx.fillStyle = "#FFE9F0"; ctx.font = `600 32px ${TXT}`;
     ctx.fillText(`${total} ${total === 1 ? "bloco" : "blocos"} · Carnaval de rua de SP 2027`, 62, y0 + (story ? 284 : 240));
     // conteúdo
     let y = top;
@@ -681,33 +686,33 @@ async function gerarImagem() {
         if (y > top) y += FIM_DIA;
         ctx.font = `800 36px ${TIT}`;
         const label = diaLongo(u.d) + (u.cont ? " (cont.)" : ""), lw = ctx.measureText(label).width + 48;
-        ctx.fillStyle = "#E3266A"; rrect(ctx, 60, y, lw, 70, 35); ctx.fill();
+        ctx.fillStyle = "#1E2235"; rrect(ctx, 60, y, lw, 70, 35); ctx.fill();
         ctx.fillStyle = "#fff"; ctx.textBaseline = "middle"; ctx.fillText(label, 84, y + 36); ctx.textBaseline = "alphabetic";
         y += DIA_H; continue;
       }
       const p = u.p;
       if (u.leg) {
-        ctx.strokeStyle = "rgba(255,255,255,.35)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]);
+        ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]);
         ctx.beginPath(); ctx.moveTo(110, y - 10); ctx.lineTo(110, y + LEG_H); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillStyle = "#38C6E0"; ctx.font = `700 28px ${TXT}`; ctx.fillText("↓  " + u.leg.txt, 170, y + 42);
+        ctx.fillStyle = "#FFF6E6"; ctx.font = `700 28px ${TXT}`; ctx.fillText("↓  " + u.leg.txt, 170, y + 42);
         y += LEG_H;
       }
       ctx.font = `800 40px ${TXT}`;
       const lines = wrap(ctx, p.n, W - 260, 2), h = 70 + lines.length * 48 + 46;
-      if (u.segue) { ctx.strokeStyle = "rgba(255,255,255,.35)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]); ctx.beginPath(); ctx.moveTo(110, y + 60); ctx.lineTo(110, y + h); ctx.stroke(); ctx.setLineDash([]); }
-      ctx.fillStyle = "#E3266A"; ctx.beginPath(); ctx.arc(110, y + 30, 30, 0, 7); ctx.fill(); ctx.strokeStyle = "#fff"; ctx.lineWidth = 5; ctx.stroke();
+      if (u.segue) { ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 4; ctx.setLineDash([10, 12]); ctx.beginPath(); ctx.moveTo(110, y + 60); ctx.lineTo(110, y + h); ctx.stroke(); ctx.setLineDash([]); }
+      ctx.fillStyle = "#1E2235"; ctx.beginPath(); ctx.arc(110, y + 30, 30, 0, 7); ctx.fill(); ctx.strokeStyle = "#FFF6E6"; ctx.lineWidth = 5; ctx.stroke();
       ctx.fillStyle = "#fff"; ctx.font = `800 30px ${TXT}`; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(String(u.num), 110, y + 31);
       ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
-      ctx.fillStyle = "#FFB70A"; ctx.font = `800 32px ${TXT}`; ctx.fillText(`${hh(p.hc)} a ${hh(p.hf)}`, 170, y + 42);
+      ctx.fillStyle = "#1E2235"; ctx.font = `800 32px ${TXT}`; ctx.fillText(`${hh(p.hc)} a ${hh(p.hf)}`, 170, y + 42);
       ctx.fillStyle = "#FFFFFF"; ctx.font = `800 40px ${TXT}`; lines.forEach((l, i) => ctx.fillText(l, 170, y + 96 + i * 48));
-      ctx.fillStyle = "#B9B6D3"; ctx.font = `600 28px ${TXT}`;
+      ctx.fillStyle = "#FFE9F0"; ctx.font = `600 28px ${TXT}`;
       ctx.fillText(wrap(ctx, `${p.l} · ${p.ba}`, W - 260, 1)[0], 170, y + 96 + (lines.length - 1) * 48 + 46);
       y += h;
     }
     // rodapé
-    ctx.fillStyle = "rgba(255,255,255,.08)"; ctx.fillRect(0, H - 130, W, 130);
+    ctx.fillStyle = "#1E2235"; ctx.fillRect(0, H - 130, W, 130);
     ctx.textAlign = "center";
-    ctx.fillStyle = "#FFB70A"; ctx.font = `800 34px ${TXT}`; ctx.fillText("Siga " + IG, W / 2, H - 76);
+    ctx.fillStyle = "#FFB70A"; ctx.font = `800 34px ${TXT}`; ctx.fillText("Já que é pra seguir… " + IG, W / 2, H - 76);
     ctx.fillStyle = "#FFF6E6"; ctx.font = `600 26px ${TXT}`; ctx.fillText("Monte o seu roteiro em " + url, W / 2, H - 36);
     ctx.textAlign = "left";
     blobs.push(await new Promise(r => c.toBlob(r, "image/png")));
@@ -760,6 +765,31 @@ function show() {
 }
 addEventListener("hashchange", () => { show(); if (!location.hash.startsWith("#bloco-")) scrollTo(0, 0); });
 
+// ---------- abertura animada ----------
+function abertura() {
+  const el = $("#intro"); if (!el) return;
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const viu = store.get("bab-intro", false);
+  if (reduz || (viu && !CFG.introSempre)) { el.remove(); return; }
+  store.set("bab-intro", true);
+  const cores = ["#FFB70A", "#FFF6E6", "#1E2235", "#FFB70A", "#7B2CDB", "#FFF6E6"];
+  let h = "";
+  for (let i = 0; i < 34; i++) {
+    const ang = (i / 34) * Math.PI * 2 + (i % 3) * 0.2, dist = 170 + ((i * 53) % 190);
+    const dx = Math.round(Math.cos(ang) * dist), dy = Math.round(Math.sin(ang) * dist * 0.9 + 50);
+    const cor = cores[i % cores.length], delay = (1.05 + (i % 6) * 0.03).toFixed(2), r = (i % 2 ? 1 : -1) * (180 + i * 37);
+    const vars = `--dx:${dx}px;--dy:${dy}px;--r:${r}deg;animation-delay:${delay}s`;
+    if (i % 5 === 0) h += `<i style="${vars}"><svg width="30" height="54" viewBox="0 0 34 60"><path d="M17 58C17 40 4 34 4 20 4 9 11 2 17 2s13 7 13 18c0 14-13 20-13 38z" fill="${cor}"/></svg></i>`;
+    else { const w = 12 + (i % 4) * 5, hh2 = i % 2 ? w : Math.round(w * 0.45); h += `<i style="${vars};width:${w}px;height:${hh2}px;background:${cor};border-radius:${i % 3 === 0 ? "50%" : "2px"}"></i>`; }
+  }
+  $("#intro-burst").innerHTML = h;
+  el.hidden = false;
+  const fim = () => { el.classList.add("out"); setTimeout(() => el.remove(), 500); };
+  const t = setTimeout(fim, 3000);
+  el.addEventListener("click", () => { clearTimeout(t); fim(); });
+}
+abertura();
+
 // ---------- início ----------
 async function start() {
   $("#fx").hidden = true; $("#more").setAttribute("aria-expanded", "false");
@@ -767,7 +797,7 @@ async function start() {
   $("#rating-mode").textContent = Notas.remoto
     ? "As notas são compartilhadas: todo mundo vê a mesma média."
     : "Por enquanto as notas ficam guardadas só no seu aparelho. Quando o banco de avaliações for ligado, elas passam a ser compartilhadas.";
-  const [blocos, transp] = await Promise.all([fetch("data/blocos.json").then(r => r.json()), fetch("data/transporte.json").then(r => r.json())]);
+  const [blocos, transp] = await Promise.all([fetch((CFG.base || "") + "data/blocos.json").then(r => r.json()), fetch((CFG.base || "") + "data/transporte.json").then(r => r.json())]);
   B = blocos.map(b => ({ ...b, _k: b.d + (b.hc || "99") + b.n, _s: norm(b.n + " " + b.l + " " + b.ba + " " + b.t + " " + b.sp) }));
   byId = Object.fromEntries(B.map(b => [b.id, b]));
   Transporte.montar(transp);
