@@ -419,3 +419,5 @@ details.bairro>summary span{color:var(--mute);font-weight:600;font-size:14px;mar
 .ck2 .n{font-size:13px;font-weight:700;opacity:.85;white-space:pre}
 :root[data-theme=dark] .ck2:not(.on){color:var(--ink)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ck2:not(.on){color:var(--ink)}}
+
+.foot-mail{margin-left:0}
