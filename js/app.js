@@ -128,17 +128,23 @@ const Check = {
 };
 const hojeISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 const pessoas = n => `${n} ${n === 1 ? "pessoa" : "pessoas"}`;
-function checkinHtml(b) {
-  const vou = Check.tem(b.id, "vou"), fui = Check.tem(b.id, "fui"), podeFui = hojeISO() >= b.d;
-  const nv = Check.n(b.id, "vou"), nf = Check.n(b.id, "fui");
-  return `<div class="checkin" id="m-check">
-    <button type="button" class="ck${vou ? " on" : ""}" data-ck="vou" aria-pressed="${vou}"><span aria-hidden="true">🙋</span> ${vou ? "Eu vou!" : "Eu vou"}</button>
-    <button type="button" class="ck${fui ? " on" : ""}" data-ck="fui" aria-pressed="${fui}"${podeFui ? "" : " disabled title=\"Libera no dia do bloco\""}><span aria-hidden="true">✅</span> ${fui ? "Eu fui!" : "Eu fui"}</button>
-    <span class="ck-n">${nv || nf ? [nv ? `${pessoas(nv)} ${nv === 1 ? "vai" : "vão"}` : "", nf ? `${pessoas(nf)} ${nf === 1 ? "foi" : "foram"}` : ""].filter(Boolean).join(" · ") : "Seja a primeira pessoa a marcar"}</span>
-    ${podeFui ? "" : `<small class="ck-dica">O “Eu fui” libera no dia do bloco.</small>`}
-  </div>`;
+const tipoCk = b => hojeISO() >= b.d ? "fui" : "vou";
+function ckBtn(b, attr) {
+  const t = tipoCk(b), on = Check.tem(b.id, t), n = Check.n(b.id, t);
+  const txt = t === "vou" ? (on ? "✓ Eu vou" : "🙋 Eu vou") : (on ? "✓ Eu fui" : "✅ Eu fui");
+  return `<button type="button" class="ck2${on ? " on" : ""}" ${attr}="${t}" data-id="${b.id}" aria-pressed="${on}" title="${t === "vou" ? "Marque que você vai a este bloco" : "Marque que você foi a este bloco"}">${txt}${n ? `<span class="n"> · ${n}</span>` : ""}</button>`;
 }
-const checkTxt = id => { const n = Check.n(id, "vou") + Check.n(id, "fui"); return n ? `<span class="ck-sm" title="Marcaram que vão ou foram">🙋 ${n}</span>` : ""; };
+function checkinHtml(b) {
+  const t = tipoCk(b), n = Check.n(b.id, t);
+  return `<div class="checkin" id="m-check">${ckBtn(b, "data-ck")}
+    <span class="ck-n">${n ? `${pessoas(n)} ${t === "vou" ? (n === 1 ? "vai" : "vão") : (n === 1 ? "foi" : "foram")}` : t === "vou" ? "Seja a primeira pessoa a marcar" : "Foi? Marque aqui"}</span></div>`;
+}
+function rateCard(b) {
+  const s = Notas.resumo[b.id], mine = Notas.minhas[b.id] || 0;
+  return `<div class="c-rate"><span class="c-avg">${s && s.n ? `<b>★</b> ${s.m.toFixed(1).replace(".", ",")} <span>(${s.n})</span>` : "Sem notas ainda"}</span>
+    <span class="c-stars" role="radiogroup" aria-label="Sua nota para ${esc(b.n)}">${[1, 2, 3, 4, 5].map(i => `<button type="button" role="radio" aria-checked="${mine === i}" aria-label="${i} ${i === 1 ? "estrela" : "estrelas"}" data-cstar="${i}" data-id="${b.id}" class="${i <= mine ? "on" : ""}">★</button>`).join("")}</span></div>`;
+}
+const refreshCard = id => document.querySelectorAll(`#c-${CSS.escape(id)}`).forEach(el => { el.outerHTML = card(byId[id]); });
 
 const starsTxt = id => { const s = Notas.resumo[id]; return s && s.n ? `<span class="stars-sm" title="${s.n} avaliação(ões)"><b>★</b>${s.m.toFixed(1).replace(".", ",")} <span>(${s.n})</span></span>` : `<span class="stars-sm">sem nota</span>`; };
 
@@ -264,7 +270,8 @@ function card(b) {
     <div class="when">${fd(b.d)} · ${hh(b.hc)} a ${hh(b.hf)}</div>
     <div class="meta">${esc(b.l)} · ${esc(b.ba)}${dist}${b.ap ? ` <span class="approx">· local aproximado</span>` : ""}</div>
     <div class="facts"><span class="pfact"><span class="porte p-${b.pt}" aria-hidden="true"></span>${b.pt === "mega" ? "Megabloco" : "Porte " + PORTES[b.pt].toLowerCase()}</span>${acesso(b)}</div>
-    <div class="card-foot"><span class="foot-l">${starsTxt(b.id)}${checkTxt(b.id)}</span><button type="button" class="add" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Roteiro"}</button></div>
+    ${rateCard(b)}
+    <div class="card-foot">${ckBtn(b, "data-ckc")}<button type="button" class="add" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Roteiro"}</button></div>
   </article>`;
 }
 function acesso(b, longo) {
@@ -358,7 +365,7 @@ $("#modal").addEventListener("click", async e => {
     const r = Notas.resumo[id];
     $("#m-avg").textContent = r && r.n ? `Média ${r.m.toFixed(1).replace(".", ",")} de ${r.n} ${r.n === 1 ? "avaliação" : "avaliações"}` : "";
     toast(ok ? `Nota ${n} registrada. Obrigado!` : "Não deu para enviar agora. Tente de novo.");
-    document.querySelectorAll(`#c-${CSS.escape(id)} .stars-sm`).forEach(x => x.outerHTML = starsTxt(id));
+    refreshCard(id);
     return;
   }
   const ck = e.target.closest("[data-ck]");
@@ -366,7 +373,7 @@ $("#modal").addEventListener("click", async e => {
     const id = $("#modal").dataset.id, t = ck.dataset.ck;
     const ok = await Check.alternar(id, t);
     $("#m-check").outerHTML = checkinHtml(byId[id]);
-    document.querySelectorAll(`#c-${CSS.escape(id)} .foot-l`).forEach(x => x.innerHTML = starsTxt(id) + checkTxt(id));
+    refreshCard(id);
     if (!ok) toast("Não deu para enviar agora. Tente de novo.");
     else if (Check.tem(id, t)) toast(t === "vou" ? "Marcado! Bom bloco 🎉" : "Que bom que você foi! Dá uma nota pro bloco ⭐");
     return;
@@ -382,6 +389,20 @@ addEventListener("keydown", e => { if (e.key === "Escape" && !$("#modal").hidden
 document.addEventListener("click", e => {
   const a = e.target.closest("[data-add]"); if (a) { toggleRoute(a.dataset.add); return; }
   const o = e.target.closest("[data-open]"); if (o) { openBloco(o.dataset.open); return; }
+  const cs = e.target.closest("[data-cstar]");
+  if (cs) {
+    const id = cs.dataset.id, n = +cs.dataset.cstar;
+    cs.parentElement.querySelectorAll("[data-cstar]").forEach(x => x.classList.toggle("on", +x.dataset.cstar <= n));
+    Notas.dar(id, n).then(ok => { refreshCard(id); toast(ok ? `Nota ${n} registrada. Obrigado!` : "Não deu para enviar agora. Tente de novo."); });
+    return;
+  }
+  const ck = e.target.closest("[data-ckc]");
+  if (ck) {
+    const id = ck.dataset.id, t = ck.dataset.ckc;
+    Check.alternar(id, t).then(ok => { refreshCard(id); if (!ok) toast("Não deu para enviar agora. Tente de novo."); else if (Check.tem(id, t)) toast(t === "vou" ? "Marcado! Bom bloco 🎉" : "Que bom que você foi! 🎉"); });
+    refreshCard(id);
+    return;
+  }
 });
 $("#filters").addEventListener("click", e => {
   const z = e.target.closest("[data-z]"), c = e.target.closest("[data-c]"), r = e.target.closest("[data-rm]");
