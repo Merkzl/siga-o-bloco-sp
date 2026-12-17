@@ -22,7 +22,7 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
 <link rel="stylesheet" href="vendor/leaflet.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.css">
 <link rel="stylesheet" href="vendor/MarkerCluster.Default.css">
-<link rel="stylesheet" href="css/style.css?v=202612152034">
+<link rel="stylesheet" href="css/style.css?v=202612171104">
 </head>
 <body>
 <div class="intro" id="intro" hidden aria-hidden="true">
@@ -44,6 +44,7 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
     <nav class="nav" aria-label="Principal">
       <a href="#blocos" data-nav="blocos">Blocos</a>
       <a href="#roteiro" data-nav="roteiro"><span class="long">Meu roteiro</span><span class="short">Roteiro</span> <span class="badge" id="cnt">0</span></a>
+      <a href="#musica" data-nav="musica"><span aria-hidden="true">🎵</span> <span class="long">Música do Carnaval</span><span class="short">Música</span></a>
       <a href="#sobre" data-nav="sobre">Sobre</a>
     </nav>
     <a class="icon-btn ig-btn" href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener" aria-label="Instagram @sigaobloco.sp"><svg viewBox="0 0 24 24" aria-hidden="true" class="ig-ic"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a>
@@ -152,6 +153,26 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
   </div>
 </section>
 
+<!-- ========== MÚSICA DO CARNAVAL ========== -->
+<section id="v-musica" class="view" hidden>
+  <div class="mus-hero">
+    <div class="wrap">
+      <p class="mus-kicker">Votação dos foliões</p>
+      <h1>Qual é a música do Carnaval 2027?</h1>
+      <p class="lede">Vote na sua. Um voto por pessoa, e dá pra trocar quando quiser. Não achou a música na lista? Cole o link do Spotify e ela entra na disputa.</p>
+    </div>
+  </div>
+  <div class="wrap mus-wrap">
+    <form class="mus-add" id="mus-add" autocomplete="off">
+      <label for="mus-link"><b>Adicionar uma música</b> <span>Cole o link da música no Spotify (Compartilhar → Copiar link)</span></label>
+      <div class="mus-add-row"><input id="mus-link" type="url" inputmode="url" placeholder="https://open.spotify.com/track/…" required><button type="submit" class="btn">Adicionar e votar</button></div>
+      <p class="mus-msg" id="mus-msg" role="status"></p>
+    </form>
+    <ol class="mus-list" id="mus-list" aria-live="polite"><li class="empty">Carregando a votação…</li></ol>
+    <p class="note" id="mus-note">Resultado parcial, atualizado a cada visita. No fim do Carnaval a gente anuncia a campeã no Instagram <a href="https://instagram.com/sigaobloco.sp" target="_blank" rel="noopener">@sigaobloco.sp</a>.</p>
+  </div>
+</section>
+
 <!-- ========== SOBRE ========== -->
 <section id="v-sobre" class="view" hidden>
   <div class="wrap prose">
@@ -178,6 +199,12 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
     <p>Qualquer pessoa pode dar de 1 a 5 estrelas para um bloco, uma vez por aparelho, e mudar a nota quando quiser. A média aparece no card do bloco.</p>
     <p class="note" id="rating-mode"></p>
 
+    <h2>“Eu vou” e “Eu fui”</h2>
+    <p>No card de cada bloco você pode marcar que vai e, a partir do dia do bloco, que foi. O site mostra quantas pessoas marcaram. É anônimo: ninguém vê quem marcou.</p>
+
+    <h2>Música do Carnaval</h2>
+    <p>Na aba <a href="#musica">Música</a>, cada pessoa vota em uma música e pode trocar o voto. Se a sua não estiver lá, cole o link do Spotify: o nome e a capa vêm do próprio Spotify.</p>
+
     <h2>Apoie o projeto</h2>
     <p>O Siga o Bloco SP é feito de forma independente, sem patrocínio e sem anúncio. Se o site te ajudou, você pode apoiar com um Pix de qualquer valor.</p>
     <p><button type="button" class="btn" data-apoio>💛 Apoiar com Pix</button></p>
@@ -189,6 +216,12 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
 </section>
 </main>
 
+<div class="mus-pop" id="mus-pop" hidden role="dialog" aria-labelledby="mus-pop-t">
+  <button type="button" class="mus-pop-x" id="mus-pop-x" aria-label="Fechar">×</button>
+  <span class="mus-pop-ic" aria-hidden="true">🎵</span>
+  <div><b id="mus-pop-t">Qual é a música do Carnaval 2027?</b><span>Vote na sua ou adicione pelo Spotify.</span></div>
+  <a class="btn" href="#musica" id="mus-pop-go">Votar</a>
+</div>
 <footer class="foot">
   <div class="wrap foot-in">
     <svg class="logo-s sm" viewBox="0 0 100 100" aria-hidden="true"><path d="M70 22H40a14 14 0 0 0 0 28h20a14 14 0 0 1 0 28H28" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="22" r="10" fill="#FFB70A"/><circle cx="24" cy="78" r="10" fill="#E3266A"/></svg>
@@ -210,8 +243,8 @@ try{const t=localStorage.getItem('bab-tema');if(t)document.documentElement.datas
 <script data-goatcounter="https://sigaobloco.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
 <script src="vendor/leaflet.js"></script>
 <script src="vendor/leaflet.markercluster.js"></script>
-<script src="js/config.js?v=202612152034"></script>
-<script src="js/transporte.js?v=202612152034"></script>
-<script src="js/app.js?v=202612152034"></script>
+<script src="js/config.js?v=202612171104"></script>
+<script src="js/transporte.js?v=202612171104"></script>
+<script src="js/app.js?v=202612171104"></script>
 </body>
 </html>

@@ -98,6 +98,48 @@ const Notas = {
     } catch (e) { return false; }
   }
 };
+// ---------- check-in: "eu vou" e "eu fui" ----------
+const rpc = (fn, body) => fetch(CFG.supabaseUrl + "/rest/v1/rpc/" + fn, { method: "POST", headers: Notas.h(), body: JSON.stringify(body) });
+const Check = {
+  remoto: !!(CFG.supabaseUrl && CFG.supabaseAnonKey),
+  resumo: {}, meus: store.get("bab-checkins", {}),
+  async carregar() {
+    if (!this.remoto) return this.local();
+    try {
+      const r = await fetch(CFG.supabaseUrl + "/rest/v1/resumo_checkins?select=bloco_id,vou,fui", { headers: Notas.h() });
+      if (!r.ok) throw new Error(r.status);
+      this.resumo = {};
+      for (const x of await r.json()) this.resumo[x.bloco_id] = { vou: +x.vou, fui: +x.fui };
+    } catch (e) { this.remoto = false; this.local(); }
+  },
+  local() { this.resumo = {}; for (const [k, v] of Object.entries(this.meus)) this.resumo[k] = { vou: v.vou ? 1 : 0, fui: v.fui ? 1 : 0 }; },
+  tem(id, t) { return !!(this.meus[id] && this.meus[id][t]); },
+  n(id, t) { return (this.resumo[id] && this.resumo[id][t]) || 0; },
+  async alternar(id, t) {
+    const on = !this.tem(id, t);
+    const m = this.meus[id] || (this.meus[id] = {});
+    m[t] = on; store.set("bab-checkins", this.meus);
+    const s = this.resumo[id] || (this.resumo[id] = { vou: 0, fui: 0 });
+    s[t] = Math.max(0, s[t] + (on ? 1 : -1));
+    if (!this.remoto) return true;
+    try { const r = await rpc("marcar_checkin", { p_bloco: id, p_device: devId, p_tipo: t, p_on: on }); if (!r.ok) throw new Error(r.status); return true; }
+    catch (e) { m[t] = !on; store.set("bab-checkins", this.meus); s[t] = Math.max(0, s[t] + (on ? -1 : 1)); return false; }
+  }
+};
+const hojeISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const pessoas = n => `${n} ${n === 1 ? "pessoa" : "pessoas"}`;
+function checkinHtml(b) {
+  const vou = Check.tem(b.id, "vou"), fui = Check.tem(b.id, "fui"), podeFui = hojeISO() >= b.d;
+  const nv = Check.n(b.id, "vou"), nf = Check.n(b.id, "fui");
+  return `<div class="checkin" id="m-check">
+    <button type="button" class="ck${vou ? " on" : ""}" data-ck="vou" aria-pressed="${vou}"><span aria-hidden="true">🙋</span> ${vou ? "Eu vou!" : "Eu vou"}</button>
+    <button type="button" class="ck${fui ? " on" : ""}" data-ck="fui" aria-pressed="${fui}"${podeFui ? "" : " disabled title=\"Libera no dia do bloco\""}><span aria-hidden="true">✅</span> ${fui ? "Eu fui!" : "Eu fui"}</button>
+    <span class="ck-n">${nv || nf ? [nv ? `${pessoas(nv)} ${nv === 1 ? "vai" : "vão"}` : "", nf ? `${pessoas(nf)} ${nf === 1 ? "foi" : "foram"}` : ""].filter(Boolean).join(" · ") : "Seja a primeira pessoa a marcar"}</span>
+    ${podeFui ? "" : `<small class="ck-dica">O “Eu fui” libera no dia do bloco.</small>`}
+  </div>`;
+}
+const checkTxt = id => { const n = Check.n(id, "vou") + Check.n(id, "fui"); return n ? `<span class="ck-sm" title="Marcaram que vão ou foram">🙋 ${n}</span>` : ""; };
+
 const starsTxt = id => { const s = Notas.resumo[id]; return s && s.n ? `<span class="stars-sm" title="${s.n} avaliação(ões)"><b>★</b>${s.m.toFixed(1).replace(".", ",")} <span>(${s.n})</span></span>` : `<span class="stars-sm">sem nota</span>`; };
 
 // ---------- mapa principal ----------
@@ -222,7 +264,7 @@ function card(b) {
     <div class="when">${fd(b.d)} · ${hh(b.hc)} a ${hh(b.hf)}</div>
     <div class="meta">${esc(b.l)} · ${esc(b.ba)}${dist}${b.ap ? ` <span class="approx">· local aproximado</span>` : ""}</div>
     <div class="facts"><span class="pfact"><span class="porte p-${b.pt}" aria-hidden="true"></span>${b.pt === "mega" ? "Megabloco" : "Porte " + PORTES[b.pt].toLowerCase()}</span>${acesso(b)}</div>
-    <div class="card-foot">${starsTxt(b.id)}<button type="button" class="add" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Roteiro"}</button></div>
+    <div class="card-foot"><span class="foot-l">${starsTxt(b.id)}${checkTxt(b.id)}</span><button type="button" class="add" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Roteiro"}</button></div>
   </article>`;
 }
 function acesso(b, longo) {
@@ -297,6 +339,7 @@ function openBloco(id) {
       <dt>Trajeto</dt><dd>${esc(b.t)}</dd></dl>
     <div class="rate"><span><b>Sua nota</b></span><div class="stars" role="radiogroup" aria-label="Sua nota para ${esc(b.n)}">${[1, 2, 3, 4, 5].map(i => `<button type="button" role="radio" aria-checked="${mine === i}" aria-label="${i} ${i === 1 ? "estrela" : "estrelas"}" data-star="${i}" class="${i <= mine ? "on" : ""}">★</button>`).join("")}</div>
       <span class="avg" id="m-avg">${s && s.n ? `Média ${s.m.toFixed(1).replace(".", ",")} de ${s.n} ${s.n === 1 ? "avaliação" : "avaliações"}` : "Ainda sem avaliações"}</span></div>
+    ${checkinHtml(b)}
     <div class="mactions"><button type="button" class="btn" data-add="${b.id}" aria-pressed="${on}">${on ? "✓ No roteiro" : "+ Adicionar ao roteiro"}</button>
       <button type="button" class="btn alt" data-ver="${b.id}">Ver no mapa</button>
       <a class="btn alt" href="${gm}" target="_blank" rel="noopener">Como chegar ↗</a>
@@ -316,6 +359,16 @@ $("#modal").addEventListener("click", async e => {
     $("#m-avg").textContent = r && r.n ? `Média ${r.m.toFixed(1).replace(".", ",")} de ${r.n} ${r.n === 1 ? "avaliação" : "avaliações"}` : "";
     toast(ok ? `Nota ${n} registrada. Obrigado!` : "Não deu para enviar agora. Tente de novo.");
     document.querySelectorAll(`#c-${CSS.escape(id)} .stars-sm`).forEach(x => x.outerHTML = starsTxt(id));
+    return;
+  }
+  const ck = e.target.closest("[data-ck]");
+  if (ck) {
+    const id = $("#modal").dataset.id, t = ck.dataset.ck;
+    const ok = await Check.alternar(id, t);
+    $("#m-check").outerHTML = checkinHtml(byId[id]);
+    document.querySelectorAll(`#c-${CSS.escape(id)} .foot-l`).forEach(x => x.innerHTML = starsTxt(id) + checkTxt(id));
+    if (!ok) toast("Não deu para enviar agora. Tente de novo.");
+    else if (Check.tem(id, t)) toast(t === "vou" ? "Marcado! Bom bloco 🎉" : "Que bom que você foi! Dá uma nota pro bloco ⭐");
     return;
   }
   const v = e.target.closest("[data-ver]");
@@ -937,6 +990,91 @@ async function baixarImagem() {
   }
 }
 
+// ---------- música do Carnaval ----------
+const Musica = {
+  lista: [], meu: store.get("bab-voto-musica", null), carregou: false,
+  remoto() { return !!(CFG.supabaseUrl && CFG.supabaseAnonKey); },
+  async carregar() {
+    if (!this.remoto()) { $("#mus-list").innerHTML = `<li class="empty">A votação ainda não está ligada.</li>`; return; }
+    try {
+      const [r, v] = await Promise.all([
+        fetch(CFG.supabaseUrl + "/rest/v1/ranking_musicas?select=id,spotify_id,titulo,artista,capa,votos", { headers: Notas.h() }),
+        rpc("meu_voto_musica", { p_device: devId })
+      ]);
+      if (!r.ok) throw new Error(r.status);
+      this.lista = await r.json();
+      if (v.ok) { const id = await v.json().catch(() => null); this.meu = id || null; store.set("bab-voto-musica", this.meu); }
+      this.carregou = true; this.render();
+    } catch (e) { $("#mus-list").innerHTML = `<li class="empty">Não deu para carregar a votação agora. Recarregue a página.</li>`; }
+  },
+  render() {
+    const L = this.lista, tot = L.reduce((a, m) => a + +m.votos, 0), max = Math.max(1, ...L.map(m => +m.votos));
+    if (!L.length) { $("#mus-list").innerHTML = `<li class="empty">Nenhuma música ainda. Cole um link do Spotify acima e abra a votação!</li>`; return; }
+    $("#mus-list").innerHTML = L.map((m, i) => {
+      const eu = this.meu === m.id, pct = tot ? Math.round(100 * m.votos / tot) : 0;
+      return `<li class="mus${eu ? " meu" : ""}" style="--w:${Math.round(100 * m.votos / max)}%">
+        <span class="mus-pos">${i + 1}</span>
+        ${m.capa ? `<img src="${esc(m.capa)}" alt="" loading="lazy" width="56" height="56">` : `<span class="mus-cap" aria-hidden="true">🎵</span>`}
+        <div class="mus-txt"><b>${esc(m.titulo)}</b>${m.artista ? `<span>${esc(m.artista)}</span>` : ""}
+          <div class="mus-bar"><i></i></div><small>${m.votos} ${+m.votos === 1 ? "voto" : "votos"} · ${pct}%</small></div>
+        <div class="mus-acts"><button type="button" class="btn${eu ? "" : " alt"}" data-votar="${m.id}" aria-pressed="${eu}">${eu ? "✓ Seu voto" : "Votar"}</button>
+          <button type="button" class="linkbtn" data-ouvir="${esc(m.spotify_id)}" aria-expanded="false">▶ Ouvir</button></div>
+        <div class="mus-play" hidden></div>
+      </li>`;
+    }).join("");
+  },
+  async votar(id) {
+    if (this.meu === id) return;
+    const antes = this.meu;
+    try {
+      const r = await rpc("votar_musica", { p_device: devId, p_musica: id });
+      if (!r.ok) throw new Error(r.status);
+      for (const m of this.lista) { if (m.id === antes) m.votos = +m.votos - 1; if (m.id === id) m.votos = +m.votos + 1; }
+      this.meu = id; store.set("bab-voto-musica", id); store.set("bab-pop-musica", "votou");
+      this.lista.sort((a, b) => b.votos - a.votos); this.render();
+      toast(antes ? "Voto trocado! 🎶" : "Voto registrado! 🎶");
+    } catch (e) { toast("Não deu para votar agora. Tente de novo."); }
+  },
+  async adicionar(link) {
+    const msg = $("#mus-msg");
+    const m = link.match(/track[/:]([A-Za-z0-9]{22})/);
+    if (!m) { msg.textContent = /spotify\.link|spoti\.fi/.test(link) ? "Esse é um link curto. Abra a música no Spotify, toque em Compartilhar → Copiar link da música e cole de novo." : "Isso não parece um link de música do Spotify. Ele começa com open.spotify.com/track/…"; return; }
+    const ja = this.lista.find(x => x.spotify_id === m[1]);
+    if (ja) { msg.textContent = "Essa música já está na lista. Votei nela pra você!"; await this.votar(ja.id); return; }
+    msg.textContent = "Buscando a música no Spotify…";
+    try {
+      const r = await rpc("adicionar_musica", { p_spotify_id: m[1], p_device: devId });
+      if (!r.ok) { const e = await r.json().catch(() => ({})); throw new Error(e.message || r.status); }
+      this.meu = await r.json(); store.set("bab-voto-musica", this.meu); store.set("bab-pop-musica", "votou");
+      $("#mus-link").value = ""; msg.textContent = "Música adicionada e seu voto foi pra ela! 🎉";
+      await this.carregar();
+    } catch (e) { msg.textContent = /limite|inválido|não encontrada|não pode/.test(e.message) ? e.message.charAt(0).toUpperCase() + e.message.slice(1) + "." : "Não deu para adicionar agora. Tente de novo."; }
+  }
+};
+$("#mus-add").addEventListener("submit", e => { e.preventDefault(); Musica.adicionar($("#mus-link").value.trim()); });
+$("#mus-list").addEventListener("click", e => {
+  const v = e.target.closest("[data-votar]"); if (v) return Musica.votar(+v.dataset.votar);
+  const o = e.target.closest("[data-ouvir]");
+  if (o) {
+    const box = o.closest("li").querySelector(".mus-play"), abrir = box.hidden;
+    box.hidden = !abrir; o.setAttribute("aria-expanded", abrir); o.textContent = abrir ? "■ Fechar" : "▶ Ouvir";
+    box.innerHTML = abrir ? `<iframe title="Tocar no Spotify" src="https://open.spotify.com/embed/track/${o.dataset.ouvir}?utm_source=generator" width="100%" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>` : "";
+  }
+});
+// convite para votar: aparece uma vez, depois de alguns segundos, e some por 7 dias se fechado
+function convidarMusica() {
+  if (!Musica.remoto()) return;
+  const p = store.get("bab-pop-musica", 0);
+  if (p === "votou" || (typeof p === "number" && Date.now() - p < 7 * 864e5)) return;
+  setTimeout(async () => {
+    if ((location.hash || "").startsWith("#musica") || !$("#modal").hidden || $("#intro")) return;
+    try { const r = await fetch(CFG.supabaseUrl + "/rest/v1/ranking_musicas?select=id&limit=1", { headers: Notas.h() }); if (r.ok) $("#mus-pop").hidden = false; } catch (e) { }
+  }, 9000);
+}
+const fecharPop = () => { $("#mus-pop").hidden = true; if (store.get("bab-pop-musica", 0) !== "votou") store.set("bab-pop-musica", Date.now()); };
+$("#mus-pop-x").addEventListener("click", fecharPop);
+$("#mus-pop-go").addEventListener("click", fecharPop);
+
 // ---------- utilidades ----------
 let tt;
 function toast(t, acao) {
@@ -952,8 +1090,9 @@ async function copy(t, msg) {
 // ---------- rotas por hash ----------
 function show() {
   const h = location.hash || "#blocos";
-  const v = h.startsWith("#roteiro") ? "roteiro" : h.startsWith("#sobre") ? "sobre" : "blocos";
-  for (const id of ["blocos", "roteiro", "sobre"]) $("#v-" + id).hidden = id !== v;
+  const v = h.startsWith("#roteiro") ? "roteiro" : h.startsWith("#sobre") ? "sobre" : h.startsWith("#musica") ? "musica" : "blocos";
+  for (const id of ["blocos", "roteiro", "musica", "sobre"]) $("#v-" + id).hidden = id !== v;
+  if (v === "musica") { $("#mus-pop").hidden = true; Musica.carregar(); }
   document.querySelectorAll("[data-nav]").forEach(a => a.dataset.nav === v ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (v === "blocos") { setTimeout(() => map.invalidateSize(), 30); }
   if (v === "roteiro") { if (!rmap) initRMap(); setTimeout(() => { rmap.invalidateSize(); renderRoute(); }, 30); }
@@ -1025,10 +1164,10 @@ async function start() {
   }
   route = route.filter(id => byId[id]);
   fillFilters();
-  await Notas.carregar();
+  await Promise.all([Notas.carregar(), Check.carregar()]);
   renderList();
   $("#cnt").textContent = route.length;
-  show(); contarVisita();
+  show(); contarVisita(); convidarMusica();
 }
 start().catch(e => { console.error(e); $("#out").innerHTML = `<p class="empty">Não foi possível carregar os blocos. Recarregue a página.</p>`; });
 })();
