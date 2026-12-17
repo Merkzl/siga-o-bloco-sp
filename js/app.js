@@ -715,7 +715,7 @@ let genSeq = 0;
 const PIX = "00020126580014BR.GOV.BCB.PIX0136199ba08e-dbae-43e1-9429-cadb1350bd7f5204000053039865802BR5925MERQUES RODRIGUES DE LIMA6009SAO PAULO622605222LMWyyoeQxSfQT2PNsHWKn6304E98B";
 function abrirApoio() {
   $("#m-body").innerHTML = `<h2 id="m-title">Apoie o Siga o Bloco</h2>
-    <p class="meta">O site é aberto, gratuito e sem anúncio. Se ele te ajudou a curtir o Carnaval, qualquer valor via Pix ajuda a manter o projeto no ar. Obrigado! 💛</p>
+    <p class="meta">O site é aberto e gratuito. Se ele te ajudou a curtir o Carnaval, qualquer valor via Pix ajuda a manter o projeto no ar. Obrigado! 💛</p>
     <div class="pix"><img src="assets/pix-qr.svg" width="220" height="220" alt="QR Code do Pix para apoiar o projeto">
     <div class="pix-txt"><button type="button" class="btn" id="pix-copy">Copiar código Pix</button>
     <p class="meta"><b>No celular:</b> copie o código, abra o app do seu banco e escolha <b>Pix copia e cola</b>. Você escolhe o valor.</p>
