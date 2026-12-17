@@ -1046,7 +1046,8 @@ const Musica = {
       const r = await rpc("adicionar_musica", { p_spotify_id: m[1], p_device: devId });
       if (!r.ok) { const e = await r.json().catch(() => ({})); throw new Error(e.message || r.status); }
       this.meu = await r.json(); store.set("bab-voto-musica", this.meu); store.set("bab-pop-musica", "votou");
-      $("#mus-link").value = ""; msg.textContent = "Música adicionada e seu voto foi pra ela! 🎉";
+      const jaTinha = this.lista.some(x => x.id === this.meu);
+      $("#mus-link").value = ""; msg.textContent = jaTinha ? "Essa música já estava na lista (em outra versão). Seu voto foi pra ela! 🎶" : "Música adicionada e seu voto foi pra ela! 🎉";
       await this.carregar();
     } catch (e) { msg.textContent = /limite|inválido|não encontrada|não pode/.test(e.message) ? e.message.charAt(0).toUpperCase() + e.message.slice(1) + "." : "Não deu para adicionar agora. Tente de novo."; }
   }
